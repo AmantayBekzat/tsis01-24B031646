@@ -1,4 +1,4 @@
-URL: https://
-Commit: v1.0
-Test credentials: see submission form / not required
-Known limitations:
+URL: https://bekzat-amantay.freedev.app/
+Commit: not released; final v1.0 pending
+Test credentials: not required (no authentication)
+Known limitations: work in progress; provider placeholder only; portfolio upload and verified final release pending. See docs/06_deployment.md and submission.json.

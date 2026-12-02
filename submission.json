@@ -2,7 +2,7 @@
   "student_id": "24B031646",
   "full_name": "Amantay Bekzat",
   "group": "Thu, 14 - 17",
-  "site_url": "https://",
+  "site_url": "https://bekzat-amantay.freedev.app/",
   "repo_url": "https://github.com/AmantayBekzat/tsis01-24B031646",
   "release_tag": "v1.0",
   "vibe_platform": "Bolt.new",
@@ -13,5 +13,10 @@
     "en"
   ],
   "has_auth": false,
-  "known_limitations": []
+  "known_limitations": [
+    "Work in progress: the public URL currently shows the hosting provider placeholder; portfolio upload is pending.",
+    "Confirmed first-version translation/controller issues await the free Bolt quota.",
+    "Owner translation review and testing by another person are not yet recorded.",
+    "No teacher supervision checkpoints have been conducted yet, according to the owner."
+  ]
 }

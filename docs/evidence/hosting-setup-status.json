@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-02",
+  "provider": "InfinityFree",
+  "plan": "Free",
+  "domain": "bekzat-amantay.freedev.app",
+  "canonicalUrl": "https://bekzat-amantay.freedev.app/",
+  "observedUrl": "https://bekzat-amantay.freedev.app/?i=1",
+  "hostingAccountCreated": true,
+  "hostingAccountStatus": "Active",
+  "httpsProviderPageVerified": true,
+  "observedHeading": "Your domain is ready!",
+  "observedDocumentRoot": "/htdocs",
+  "websiteUploaded": false,
+  "portfolioDeploymentVerified": false,
+  "credentialsRecorded": false,
+  "meaning": "Hosting readiness only; the public page is still the provider placeholder, not the submitted portfolio."
+}
