@@ -1,0 +1,18 @@
+sequenceDiagram
+    actor Visitor
+    participant UI as Personal website
+    participant Content as Local translations and profile
+    participant Storage as Browser preference
+    Visitor->>UI: Open public HTTPS URL
+    UI->>Storage: Read guarded language preference
+    Storage-->>UI: Supported code or fallback
+    UI->>Content: Select kk/ru/en content
+    Content-->>UI: Labels, profile, metadata, messages
+    UI-->>Visitor: Render page with matching html lang
+    Visitor->>UI: Select another language
+    UI->>Content: Load selected language
+    UI->>Storage: Best-effort save preference
+    UI-->>Visitor: Update copy and preserve section context
+    Visitor->>UI: Search subject code/name
+    UI->>Content: Literal local filter
+    UI-->>Visitor: Matching subjects and localized feedback

@@ -1,0 +1,44 @@
+id,type,parent,text,priority,iteration
+FR-01,FR,,Provide the eight required public profile sections with accurate owner-supplied content.,high,1
+FR-02,FR,,"Provide complete kk/ru/en content, controls, feedback and metadata with explicit language selectors.",high,1
+FR-03,FR,,Preserve current section context when the visitor changes language.,high,1
+FR-04,FR,,Provide usable desktop navigation and an operable mobile menu.,high,1
+FR-05,FR,,Filter completed subjects locally by code or translated name and allow resetting the filter.,high,1
+FR-06,FR,,Describe the Java University System project using verified facts and publish only usable project links.,high,1
+FR-07,FR,,Provide the approved public GitHub contact without collecting personal contact data.,high,1
+FR-08,FR,,Present a short privacy statement and omit private academic/personal data.,high,1
+FR-09,FR,,Recover from invalid or unavailable browser language storage without breaking the page.,high,1
+FR-10,FR,,Present ML as current learning and a future direction without invented awards or proficiency scores.,high,1
+NFR-01,NFR,,Remain usable at 375 px and desktop widths without horizontal document overflow.,high,1
+NFR-02,NFR,,"Use semantic headings, keyboard access, visible focus, labeled controls and meaningful alternatives.",high,1
+NFR-03,NFR,,"Exclude grades, GPA, academic totals, private documents, secrets and unapproved contacts from public source/history.",high,2
+NFR-04,NFR,,"Use safe text rendering, literal search, validated language choices and no unnecessary external integrations.",high,2
+NFR-05,NFR,,Keep the static payload small using local assets/system fonts without required application dependencies.,high,2
+NFR-06,NFR,,"Separate content/translations, presentation and behaviour and document local commands and structure.",high,1
+NFR-07,NFR,,Check browser compatibility in the actual available browsers and state the tested scope.,high,2
+NFR-08,NFR,,Use UTF-8 and correct html lang/title/description for each complete language version.,high,1
+NFR-09,NFR,,Serve the released site over HTTPS on InfinityFree with working essential links and assets.,high,2
+US-01,US,FR-01,As a visitor I want to understand the owner and education so I can assess the learning profile.,high,1
+US-02,US,FR-02,As a visitor I want my preferred language so I can read and operate the complete site.,high,1
+US-03,US,FR-04,As a mobile or keyboard visitor I want usable navigation so I can reach all sections.,high,1
+US-04,US,FR-05,As a visitor I want to find a subject by code/name so I can explore the course portfolio.,high,1
+US-05,US,FR-06,As a visitor I want an accurate project description and usable link so I can inspect the work.,high,1
+US-06,US,FR-07,As a visitor I want a clear GitHub contact so I can reach the approved professional profile.,high,1
+US-07,US,FR-08,As the owner I want controlled public content so private academic/personal data is not published.,high,1
+US-08,US,FR-09,As a visitor I want the static page to recover from preference errors so I can keep browsing.,high,1
+AC-01,AC,US-01,"Given the loaded home page, When I browse the profile, Then all eight marked content sections and accurate education/ML-learning information are available.",high,1
+AC-02,AC,US-02,"Given any supported current language, When I select KK/RU/EN, Then all essential content, controls, feedback, html lang, title and description match the selected language.",high,1
+AC-03,AC,US-02,"Given a current section, When I switch language, Then I remain at the same section with working navigation.",high,1
+AC-04,AC,US-03,"Given a narrow layout, When I open the menu, use a link or press Escape, Then the menu state and accessible expanded state update correctly.",high,1
+AC-05,AC,US-04,"Given 21 unique subjects, When I search a known course code or translated name, Then only matching actual subjects are displayed.",high,1
+AC-06,AC,US-04,"Given a query with no matches, When I clear it, Then localized no-result feedback is replaced by the full subject list.",high,1
+AC-07,AC,US-05,"Given the projects section, When I inspect the Java project and any enabled link, Then its claims match verified facts and the link is usable.",high,2
+AC-08,AC,US-07,"Given public source, output and history, When private-data checks run, Then no raw transcript, grade, GPA, credit total, credential or private contact is present.",high,2
+AC-09,AC,US-03,"Given keyboard-only navigation, When I use Tab, Enter, Space and Escape, Then the skip link, language/menu/search controls and links are operable with visible focus.",high,2
+AC-10,AC,US-03,"Given a 375 px viewport, When I visit each section in all three languages, Then the document has no horizontal overflow and controls remain reachable.",high,2
+AC-11,AC,US-03,"Given a desktop viewport, When I browse all sections and switch language, Then content remains readable with no overlaps or missing controls.",high,2
+AC-12,AC,US-08,"Given unsupported saved language or unavailable localStorage, When I load/switch language, Then a valid fallback or selected language renders without an uncaught failure.",high,2
+AC-13,AC,US-08,"Given the released public URL, When I open the site and its essential assets/links, Then HTTPS and the hosted functions work in the actual environment.",high,2
+AC-14,AC,US-06,"Given the contact section, When I follow its link, Then I reach the approved AmantayBekzat GitHub profile without a personal-data form.",high,1
+AC-15,AC,US-02,"Given all three translation drafts, When the owner reviews them, Then actual feedback and corrections are recorded before claiming owner approval.",high,2
+AC-16,AC,US-01,"Given a usable prototype, When at least one other person performs the recorded tasks, Then real observations, defects and corrections are recorded.",high,2

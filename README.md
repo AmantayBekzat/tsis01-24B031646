@@ -1,0 +1,37 @@
+# TSIS #01 personal website
+
+## Student
+Amantay Bekzat, 24B031646. Group: Thu, 14 - 17.
+
+## Links
+Public site and Bolt project: to be recorded after actual creation/deployment.
+GitHub profile: https://github.com/AmantayBekzat
+
+## Scope
+An original personal portfolio in Kazakh, Russian and English for a third-year
+Information Systems student at KBTU who is learning machine learning.
+It presents education, 21 completed subject names/codes, a Java OOP course project,
+interests, future plans, GitHub contact and a privacy statement.
+No authentication, backend, payment, analytics, academic marks or private contact data.
+
+## How to run
+The static website will live in src/. Local serving and checks will be documented
+when the first usable implementation is saved. Upload src/ contents to htdocs.
+
+## Repository map
+- src/: the public deployable website.
+- docs/: requirements, privacy/design/testing/review/deployment sources and reflection.
+- docs/diagrams/: editable Mermaid diagrams, sitemap and wireframes.
+- docs/evidence/: actual evidence, initial prompts and first usable output provenance.
+- ai/: exact prompts and complete real responses, with evaluation.
+- submission/: the five required final submission files.
+- submission.json: the unchanged course-schema submission manifest.
+
+## Current status
+Requirements/content/design baseline is being prepared before code generation.
+No teacher checkpoints have occurred, according to the owner on 2 December 2026.
+External-user testing, owner translation review, public hosting and final submission
+have not yet been recorded. Blank template evidence files are not completed work.
+
+The public repository must contain no secrets or private data, including history.
+All hosting platforms, public URLs and fetched assets must use HTTPS.

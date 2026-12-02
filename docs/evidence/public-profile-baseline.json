@@ -1,0 +1,278 @@
+{
+  "name": {
+    "ru": "Бекзат Амантай",
+    "kk": "Бекзат Амантай",
+    "en": "Bekzat Amantay"
+  },
+  "formFullName": "Amantay Bekzat",
+  "education": {
+    "university": "KBTU",
+    "major": {
+      "ru": "Информационные системы",
+      "kk": "Ақпараттық жүйелер",
+      "en": "Information Systems"
+    },
+    "year": 3,
+    "school": {
+      "ru": "Гимназия №140 имени Мукагали Макатаева, Алматы",
+      "kk": "Мұқағали Мақатаев атындағы №140 гимназия, Алматы",
+      "en": "Gymnasium No. 140 named after Mukagali Makatayev, Almaty"
+    }
+  },
+  "about": {
+    "ru": "Я учусь на третьем курсе КБТУ по специальности «Информационные системы». Сейчас изучаю машинное обучение и рассматриваю его как будущее профессиональное направление. Мне интересно, как программирование, математика и данные помогают решать практические задачи.",
+    "kk": "Мен ҚБТУ-да «Ақпараттық жүйелер» мамандығы бойынша үшінші курста оқимын. Қазір машиналық оқытуды үйреніп жүрмін және осы бағытта кәсіби дамуды ойластырып жүрмін. Программалау, математика мен деректердің практикалық мәселелерді шешуге қалай көмектесетіні маған қызық.",
+    "en": "I am a third-year Information Systems student at KBTU. I am currently learning machine learning and considering it as a future career direction. I am interested in how programming, mathematics and data can help solve practical problems."
+  },
+  "skills": [
+    "Python",
+    "SQL",
+    "C++",
+    "Java"
+  ],
+  "subjects": [
+    {
+      "code": "LAN1196",
+      "name": {
+        "ru": "Иностранный язык: английский, базовый A2",
+        "kk": "Шет тілі: ағылшын тілі, базалық A2",
+        "en": "Foreign Language: English, Basic A2"
+      },
+      "category": "languages"
+    },
+    {
+      "code": "INFT1101",
+      "name": {
+        "ru": "Информационно-коммуникационные технологии",
+        "kk": "Ақпараттық-коммуникациялық технологиялар",
+        "en": "Information and Communication Technologies"
+      },
+      "category": "systems"
+    },
+    {
+      "code": "HUM1101",
+      "name": {
+        "ru": "История Казахстана",
+        "kk": "Қазақстан тарихы",
+        "en": "History of Kazakhstan"
+      },
+      "category": "general"
+    },
+    {
+      "code": "MAT1245",
+      "name": {
+        "ru": "Исчисление I",
+        "kk": "Математикалық талдау I",
+        "en": "Calculus I"
+      },
+      "category": "math"
+    },
+    {
+      "code": "MATH1203",
+      "name": {
+        "ru": "Линейная алгебра для инженеров",
+        "kk": "Инженерлерге арналған сызықтық алгебра",
+        "en": "Linear Algebra for Engineers"
+      },
+      "category": "math"
+    },
+    {
+      "code": "CSCI1103",
+      "name": {
+        "ru": "Принципы программирования I",
+        "kk": "Программалау принциптері I",
+        "en": "Programming Principles I"
+      },
+      "category": "programming"
+    },
+    {
+      "code": "CSCI1102",
+      "name": {
+        "ru": "Дискретные структуры",
+        "kk": "Дискретті құрылымдар",
+        "en": "Discrete Structures"
+      },
+      "category": "math"
+    },
+    {
+      "code": "MAT1246",
+      "name": {
+        "ru": "Исчисление II",
+        "kk": "Математикалық талдау II",
+        "en": "Calculus II"
+      },
+      "category": "math"
+    },
+    {
+      "code": "HUM1141",
+      "name": {
+        "ru": "Модуль социально-политических знаний: политология, социология, культурология, психология",
+        "kk": "Әлеуметтік-саяси білім модулі: саясаттану, әлеуметтану, мәдениеттану, психология",
+        "en": "Social and Political Studies: Political Science, Sociology, Cultural Studies and Psychology"
+      },
+      "category": "general"
+    },
+    {
+      "code": "CSCI1204",
+      "name": {
+        "ru": "Принципы программирования II",
+        "kk": "Программалау принциптері II",
+        "en": "Programming Principles II"
+      },
+      "category": "programming"
+    },
+    {
+      "code": "CSCI2105",
+      "name": {
+        "ru": "Алгоритмы и структуры данных",
+        "kk": "Алгоритмдер мен деректер құрылымдары",
+        "en": "Algorithms and Data Structures"
+      },
+      "category": "programming"
+    },
+    {
+      "code": "CSCI3115",
+      "name": {
+        "ru": "Архитектура компьютерных систем",
+        "kk": "Компьютерлік жүйелер архитектурасы",
+        "en": "Computer Systems Architecture"
+      },
+      "category": "systems"
+    },
+    {
+      "code": "CSCI2104",
+      "name": {
+        "ru": "Базы данных",
+        "kk": "Деректер базасы",
+        "en": "Databases"
+      },
+      "category": "programming"
+    },
+    {
+      "code": "LAN1119",
+      "name": {
+        "ru": "Русский язык",
+        "kk": "Орыс тілі",
+        "en": "Russian Language"
+      },
+      "category": "languages"
+    },
+    {
+      "code": "STAT2201",
+      "name": {
+        "ru": "Статистика",
+        "kk": "Статистика",
+        "en": "Statistics"
+      },
+      "category": "math"
+    },
+    {
+      "code": "PHE108",
+      "name": {
+        "ru": "Физическая культура",
+        "kk": "Дене шынықтыру",
+        "en": "Physical Education"
+      },
+      "category": "general"
+    },
+    {
+      "code": "INFT2205",
+      "name": {
+        "ru": "Web-разработка",
+        "kk": "Веб-әзірлеу",
+        "en": "Web Development"
+      },
+      "category": "programming"
+    },
+    {
+      "code": "INFT2102",
+      "name": {
+        "ru": "ИТ-инфраструктура и компьютерные сети",
+        "kk": "АТ-инфрақұрылымы және компьютерлік желілер",
+        "en": "IT Infrastructure and Computer Networks"
+      },
+      "category": "systems"
+    },
+    {
+      "code": "CSCI1403",
+      "name": {
+        "ru": "Игровой дизайн I",
+        "kk": "Ойын дизайны I",
+        "en": "Game Design I"
+      },
+      "category": "programming"
+    },
+    {
+      "code": "CSCI2106",
+      "name": {
+        "ru": "Объектно-ориентированное программирование и дизайн",
+        "kk": "Объектіге бағытталған программалау және жобалау",
+        "en": "Object-Oriented Programming and Design"
+      },
+      "category": "programming"
+    },
+    {
+      "code": "LAN1176",
+      "name": {
+        "ru": "Профессиональный казахский язык C2",
+        "kk": "Кәсіби қазақ тілі C2",
+        "en": "Professional Kazakh Language C2"
+      },
+      "category": "languages"
+    }
+  ],
+  "projects": [
+    {
+      "title": "University System",
+      "technology": [
+        "Java"
+      ],
+      "context": {
+        "ru": "Учебный проект по объектно-ориентированному программированию.",
+        "kk": "Объектіге бағытталған программалау пәні бойынша оқу жобасы.",
+        "en": "A course project in object-oriented programming."
+      },
+      "url": "https://github.com/AmantayBekzat/OOP-Project",
+      "featureClaims": "Repository URL supplied by owner; inspect actual README/source before adding feature claims."
+    }
+  ],
+  "interests": {
+    "ru": [
+      "Спорт",
+      "Музыка",
+      "Учусь играть на гитаре",
+      "Чтение",
+      "Прогулки с друзьями"
+    ],
+    "kk": [
+      "Спорт",
+      "Музыка",
+      "Гитарада ойнауды үйрену",
+      "Кітап оқу",
+      "Достармен серуендеу"
+    ],
+    "en": [
+      "Sport",
+      "Music",
+      "Learning guitar",
+      "Reading",
+      "Walking with friends"
+    ]
+  },
+  "future": {
+    "ru": "Хочу развиваться в машинном обучении: укреплять знания математики и программирования и постепенно переходить к практическим задачам с данными.",
+    "kk": "Машиналық оқыту бағытында дамығым келеді: математика мен программалау білімімді нығайтып, деректермен практикалық жұмыс істеуге біртіндеп көшуді жоспарлаймын.",
+    "en": "I want to grow in machine learning by strengthening my mathematics and programming foundations and gradually taking on practical work with data."
+  },
+  "github": "https://github.com/AmantayBekzat",
+  "awards": [],
+  "photo": null,
+  "contentPolicy": {
+    "publishGrades": false,
+    "publishAcademicTotals": false,
+    "inventAwards": false,
+    "inventProjectFeatures": false,
+    "publishContact": "GitHub only",
+    "publicUserConsent": "User supplied these public profile facts and requested course names/codes only."
+  }
+}

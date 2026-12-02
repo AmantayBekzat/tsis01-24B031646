@@ -1,0 +1,46 @@
+# Design
+
+## Sitemap and wireframes
+Single-page navigation: intro, education, subjects, activities, projects, plans,
+contact and privacy. Every block has the exact data-section marker.
+Editable planning sources are in docs/diagrams/. Desktop and mobile wireframes
+describe content hierarchy before implementation.
+
+## UML diagrams
+Use docs/diagrams/sequence.mmd and component.mmd. They are editable Mermaid source,
+not screenshots substituted for diagram source.
+
+## Architecture and page structure
+Buildless semantic HTML, plain CSS and JavaScript. Separate translations/public
+content from behaviour. Static files are uploaded directly to InfinityFree htdocs.
+Use system fonts and original assets to avoid unnecessary third-party dependencies.
+
+## Navigation
+Sticky readable header, main-section links, skip link, visible language controls,
+mobile menu with aria-expanded and Escape handling. Respect reduced motion and
+provide scroll margins for headings. No false download/contact-submit buttons.
+
+## Language switching
+Three explicit selectors: data-testid lang-kk/lang-ru/lang-en. Keep them available
+on the single main page at narrow widths. Update html lang, title, description,
+navigation, content, form labels and result messages. Preserve the current section.
+Default to Kazakh; validate any saved preference and recover if storage is blocked.
+
+## Storage
+No server storage, user account, personal-data form, API key or database. Only the
+language preference may be stored in localStorage, with a guarded fallback.
+Subject filtering is local, literal and rendered with safe text operations.
+
+## Design decisions and trade-offs
+| Decision | Benefit | Trade-off / mitigation |
+| --- | --- | --- |
+| One-page section navigation | Consistent language switching and a compact personal story | Longer page; section anchors, clear headings and subject search |
+| Buildless static site | Portable upload to InfinityFree; small dependency surface | No backend features; explicitly exclude login and contact submission |
+| Content/translation separation | Easier completeness checks and consistent terminology | JS needed to switch language; initial HTML remains a meaningful default page |
+| Light, calm visual direction | Matches the owner's preference; readable profile and portfolio | Keep muted text/borders sufficiently contrasting and focus states distinct |
+
+## Reused components
+No third-party UI component is required. Record actual generated/reused dependencies
+after inspecting the first Bolt output; this document is a design baseline, not
+proof that a future export already satisfies it.
+

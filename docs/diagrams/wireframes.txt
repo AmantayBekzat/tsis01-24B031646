@@ -1,0 +1,42 @@
+LOW-FIDELITY PLANNING SOURCES - BEFORE IMPLEMENTATION
+
+DESKTOP
++---------------------------------------------------------------------+
+| Name / monogram | Section navigation                  | KK | RU | EN |
++---------------------------------------------------------------------+
+| Introduction: name, KBTU, year 3            | Learning focus / skills |
+| Short factual ML-learning introduction     | No invented metrics      |
++---------------------------------------------------------------------+
+| Education: KBTU / Information Systems      | Previous school         |
++---------------------------------------------------------------------+
+| Completed subjects | Search by code or name | Clear | Result count   |
+| Course code        | Translated subject name                         |
+| ...21 unique entries...                                             |
++---------------------------------------------------------------------+
+| Interests / activities                    | University System project|
++---------------------------------------------------------------------+
+| Future ML learning plans                                            |
++---------------------------------------------------------------------+
+| GitHub contact | Privacy and language-preference explanation         |
++---------------------------------------------------------------------+
+
+MOBILE - 375 PX TARGET, ONE COLUMN, NO DOCUMENT OVERFLOW
++-----------------------------------+
+| Name/monogram | KK RU EN | Menu    |
+| Expandable section navigation     |
++-----------------------------------+
+| Introduction and learning focus   |
+| Skills                           |
+| Education / school               |
+| Subject search / clear / count   |
+| Code                             |
+| Translated subject name          |
+| ...                              |
+| Activities                       |
+| University System                |
+| Future plans                     |
+| GitHub / Privacy                 |
++-----------------------------------+
+
+Language controls remain visible independently of the menu. All interactive
+controls have visible labels/focus. The content can grow in any of the languages.
