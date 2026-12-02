@@ -1,0 +1,32 @@
+**Assessment: TSIS 01 Portfolio — Bekzat Amantay**
+
+The requirements are complete and internally consistent. The static-file constraint (plain HTML/CSS/JS, uploadable to InfinityFree htdocs, no database, no login, no external APIs) supersedes the default suggestion to use a database here — no Bolt Database is needed or appropriate; all content lives in a single data source file, keeping public content separate from styling and behaviour. The eight required blocks, three full languages with `data-testid` controls and matching `html lang`, responsive 375px/desktop layout, keyboard operability, and literal subject search are all achievable with semantic HTML, plain CSS, and a small vanilla JS layer. Content boundaries are clear: only confirmed facts (education path, four technologies, one verified project described strictly by its public README — Java console app with UML use-case/class diagrams), GitHub as the sole contact, no photo, awards, or invented metrics.
+
+**Plan — Iteration 1: Structure, content, languages**
+
+- Build the single-page layout with the eight sections in order (intro, education, subjects, activities, projects, plans, contact, privacy), semantic landmarks, system fonts, and a calm light original design.
+- Create one separate data file holding all public text in Kazakh, Russian, and English; the language switcher updates visible text and the page language attribute, with `data-testid` values `lang-kk`, `lang-ru`, `lang-en`.
+- Add the subject list (all 21 real course codes/names, no grades or credits) and a local search box that filters it by literal text match.
+- Write the projects section using only the confirmed University System facts; contact section links to GitHub only; privacy section states what is and is not published.
+- Keep the repository structure from the course template intact, with README, AGENTS, license files, and meaningful commit messages. Nothing is published during this work.
+
+**Plan — Iteration 2: Behaviour, polish, verification**
+
+- Make the layout responsive (verified at 375px and desktop), ensure full keyboard operability of the switcher, search, and any menu.
+- Add page metadata (title, descriptions) in the three languages; optional simple navigation menu.
+- Run an accessibility and responsiveness pass, then have the owner review translations and a second person test the page — these checks are still outstanding and must not be presumed done.
+
+**Main risks and trade-offs**
+
+- Translation quality: kk/ru/en content must be reviewed by the owner; machine-drafted wording risks inaccuracy in a graded work.
+- Search scope: a literal match is simple and reliable but won't tolerate typos or transliteration — acceptable given the requirement.
+- Static hosting limits: language switching and search must be client-side only; this constrains future features but guarantees the InfinityFree deployment works.
+- Single-file vs multi-file: keeping all sections on one page is required, so the page will grow; a clear section order and optional menu mitigate this.
+
+**Missing facts**
+
+- No photo, awards, GPA, grades, or private contact details — these stay out unless the owner later supplies them.
+- Whether the optional navigation menu is wanted is undecided.
+- No teacher checkpoint has occurred yet; nothing here constitutes approval or a test report.
+
+Next step: switch to build mode (or use "Implement this plan") to start Iteration 1 — no code has been written in this planning exchange.

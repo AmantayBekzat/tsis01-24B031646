@@ -4,7 +4,9 @@
 Amantay Bekzat, 24B031646. Group: Thu, 14 - 17.
 
 ## Links
-Public site and Bolt project: to be recorded after actual creation/deployment.
+Public site: not deployed yet.
+Bolt project: https://bolt.new/~/sb1-zt7dbhm2
+Repository: https://github.com/AmantayBekzat/tsis01-24B031646
 GitHub profile: https://github.com/AmantayBekzat
 
 ## Scope

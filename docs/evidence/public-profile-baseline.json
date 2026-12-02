@@ -228,12 +228,12 @@
         "Java"
       ],
       "context": {
-        "ru": "Учебный проект по объектно-ориентированному программированию.",
-        "kk": "Объектіге бағытталған программалау пәні бойынша оқу жобасы.",
-        "en": "A course project in object-oriented programming."
+        "ru": "Командный учебный проект по ООП: Java-консольное приложение, UML-диаграммы вариантов использования и классов.",
+        "kk": "Объектіге бағытталған программалау бойынша топтық оқу жобасы: Java консольдік қосымшасы, UML қолдану нұсқалары мен кластар диаграммалары.",
+        "en": "A team OOP course project: a Java console application with UML use-case and class diagrams."
       },
       "url": "https://github.com/AmantayBekzat/OOP-Project",
-      "featureClaims": "Repository URL supplied by owner; inspect actual README/source before adding feature claims."
+      "featureClaims": "Public README inspected on 2026-12-02; console application and use-case/class diagrams confirmed. Portfolio must identify it as a team project; do not name other people or invent the owner contribution."
     }
   ],
   "interests": {
