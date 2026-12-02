@@ -1,0 +1,17 @@
+I'll start Iteration 1: check the current project state, then build the static portfolio files.
+
+Iteration 1 is built. Root-deployable files: `index.html`, `styles.css`, `content.js`, `app.js`, `app-core.js`, `favicon.svg` (plus `checks/run-checks.mjs`). Nothing was published and no services were connected.
+
+**What was built**
+
+- One page with the eight exact blocks (`data-section` and matching IDs: intro, education, subjects, activities, projects, plans, contact, privacy), semantic landmarks, skip link, focus states, and a mobile menu (`data-testid=menu`, Escape/link close, `aria-expanded`).
+- Trilingual kk/ru/en throughout, including buttons, search feedback, counts and metadata. Language buttons carry `data-testid=lang-kk/lang-ru/lang-en`, default kk, visible at 375px; the page language, title and description follow the choice, and a guarded localStorage preference is reused only when valid.
+- All 21 subjects rendered with literal case-insensitive search by code or selected-language name, a labeled clear button, localized count/no-result messages, and `textContent`-only rendering. Long names wrap, so no horizontal scroll at 375px.
+- Content strictly matches the baseline: team-project wording for University System, Java console app plus UML diagrams only, GitHub-only contact, no grades, awards, photo or invented claims.
+- Light blue-gray/white/navy editorial design, system body fonts with Georgia headings, body text 16px+, varied section compositions, reduced-motion respected.
+
+**Checks actually run**
+
+`node checks/run-checks.mjs` — 43 passed, 0 failed (translation-key parity, all subject data, known searches, empty/no-result, `.*` / `<script>` literal-query safety, invalid-language fallback, count formats). No real browser testing, owner translation review, or testing by another person has happened — those remain separate later steps.
+
+One fix during checking: a stray empty translation key made two coverage checks fail; removing it brought the suite fully green.

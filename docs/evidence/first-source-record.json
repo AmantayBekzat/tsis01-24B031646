@@ -1,0 +1,21 @@
+{
+  "stage": "Actual first Bolt generated export before source edits",
+  "date": "2026-12-02",
+  "archiveSha256": "d5b3257a5e1d7026dee94d03df088fa08c83f3d0f84948d16ad8c5b42c390ebc",
+  "files": {
+    "index.html": "8e65e1bf0121425d539a7f1d7ca17e309ebbf66fc9119e065a8b958d14e2132c",
+    "styles.css": "135d482958ec9371d05ce61db42cc5d75eebf287124b7866b7b491b73ec0cfb2",
+    "content.js": "bbfa137e3f9fcdc50d80948eab73e70c20397aac58fea7ed16f0932f799e2763",
+    "app.js": "6e4a457f1b22c0993e524de021db660044b3418847d0fc14ff155ffadcadd710",
+    "app-core.js": "57bf2398113e8d890a69361a57c20740eda9b6592eaf3f4be90fa45ece3f5a3d",
+    "favicon.svg": "c5a0462f5dfdc6bacef18f35fd1f3a027c43bee6160c0d4411ca428a5f6bc665"
+  },
+  "independentInitialPureChecks": {
+    "node": "24.22.3",
+    "command": "node checks/run-checks.mjs in actual first export",
+    "passed": 43,
+    "failed": 0,
+    "exitCode": 0
+  },
+  "browserStatus": "Not yet run; source inspection suggests translation wiring and count errors. Do not equate pure checks with UI success."
+}
