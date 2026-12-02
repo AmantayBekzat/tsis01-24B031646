@@ -1,0 +1,45 @@
+I'll inspect the current files to verify the reported failure and review the wiring.
+
+Root cause reproduced without a browser: the lookup helper works, but `app.js` calls it with the wrong root object. Here is the review.
+
+# TSIS 01 Code Review (read-only)
+
+## Confirmed findings
+
+**F1 — Translation lookup ignores the language (root cause). CONFIRMED.**
+`app.js` lines 13–19: `t(path, lang)` calls `core.lookupPath(content.ui, path)`, but the UI object is nested per language (`content.ui.kk.title`, not `content.ui.title`). The `lang` parameter is never used. Reproduced in Node: `lookupPath(content.ui, 'subjects.count')` → `undefined`; with the correct root (`content.ui.en`) it returns the template. Every `data-i18n` element therefore gets `undefined` and is skipped — exactly matching the browser evidence (h1, about, nav, title stay Kazakh), while subject names switch because `renderSubjects` reads `subject.name[lang]` directly (line 54).
+*Smallest fix:* `core.lookupPath(content.ui[lang], path)`.
+
+**F2 — Status line crash cascade. CONFIRMED.**
+With F1, `t('subjects.count', lang)` is `undefined`, so `pickCountTemplate` (`app-core.js` lines 54–56) throws "reading 'other'" at `app.js` lines 63–64 (and 72–73). Because the list rows are appended first (lines 43–59), you see 21 rows with a blank status. The throw also aborts `applyLang` before line 139, so the language preference is never saved. The 43 pure checks pass because they call the helpers with the correct root directly — a genuine test blind spot, not a false pass of this wiring.
+
+**F3 — Title/description never update. CONFIRMED (consequence of F1).**
+`app.js` lines 26–34: `t('title', lang)` / `t('description', lang)` return `undefined`, so the `typeof` guards skip them. Matches the reported "title remains Kazakh". Fixed by F1; no separate edit needed.
+
+**F4 — Menu aria-label can become the literal string "undefined". CONFIRMED by code path, browser-unverified.**
+`app.js` lines 173 and 180 call `menuToggle.setAttribute('aria-label', t('menu.open'|'menu.close', …))` with **no** `typeof` guard, unlike every other i18n site. With F1, `t(...)` is `undefined`, which stringifies to `"undefined"` in the accessibility label. Smallest fix: reuse the same `typeof value === 'string'` guard used elsewhere.
+
+**F5 — Injected external meta tags in deployable file. CONFIRMED.**
+`index.html` lines 10–12: `og:image` / `twitter:image` pointing to `https://bolt.new/static/og_default.png`. This is the one real failure from the testing-stage static check. It violates the no-external-calls constraint and leaks a Bolt preview asset into a course deliverable. Smallest fix: delete lines 10–12.
+
+## Plausible / unverified
+
+**F6 — 375px layout, focus order, menu keyboard behavior.** `styles.css` uses fluid clamp() sizing, `overflow-wrap: anywhere` on subject names, and visible `:focus-visible` states; Escape/link-close logic exists (`app.js` 168–190). Structurally sound, but no real-browser or screen-reader evidence exists — classification: plausible, unverified. Not claimable as passed.
+
+**F7 — localStorage under strict browsers (Safari lock-down mode).** `readStoredLang`/`writeStoredLang` (`app-core.js` 19–34) are try/catch-guarded, so failure degrades gracefully. Unverified in an actual restricted browser.
+
+**Rejected as defects:** the literal search is genuinely plain-text — `filterSubjects` (`app-core.js` 38–48) uses `indexOf` only; calling queries "regex injection" would be wrong. `textContent` is used everywhere; no `innerHTML`. University System content (`content.js` 267–275) is a team project with only README-verified facts and the exact URL — accurate. Privacy text (line 208) correctly describes localStorage-only preference and makes no host cookie claims.
+
+## AI-statement corrections
+
+1. The earlier plan's "missing facts (grades/GPA) stay out unless the owner supplies them" is **overruled by the course rules**: the content policy sets `publishGrades: false`, so they must never be published even if supplied. Supply would not change the rule.
+2. "Static client-side architecture guarantees InfinityFree deployment works" was an overclaim. What actually passed: local Node checks and static file review. Unverified: hosted HTTPS, MIME behavior for `.js`/`.svg`, all assets resolving at the deployed path, runtime behavior on the host. Deployment must be confirmed by testing the live URL, not asserted.
+
+## Prioritized proposed fixes (none applied)
+
+1. F1 — one-line language-aware lookup root (`app.js:14–16`); resolves F2, F3, and most of F4's trigger.
+2. F5 — remove the three injected meta lines (`index.html:10–12`).
+3. F4 — add the `typeof` guard before the two menu `aria-label` writes (`app.js:173, 180`).
+4. Add an integration check exercising `app.js`'s `t()` path (with a DOM stub) so the test suite can no longer pass while wiring is broken.
+
+Summary: one root-cause wiring bug (lookup root missing the language) explains the whole browser evidence pattern; one real external-asset leak; the rest are guards and unverified browser claims that must stay unclaimed.

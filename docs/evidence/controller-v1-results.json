@@ -1,0 +1,94 @@
+{
+  "ranAt": "2026-12-02T14:44:00.628Z",
+  "node": "v24.22.3",
+  "method": "Actual scripts executed with an in-memory DOM contract; not browser/layout/human testing",
+  "source": "/Users/bekzatamantay/Documents/ChatGPT/Software/tsis01/tsis01-24B031646/docs/evidence/first-generated-output",
+  "cases": [
+    {
+      "id": "C-01",
+      "name": "Actual controller boots in default Kazakh",
+      "pass": false,
+      "error": "TypeError: Cannot read properties of undefined (reading 'other')",
+      "stack": "app-core.js:55\n    return count === 1 ? templates.one : templates.other;\n                                                   ^\n\nTypeError: Cannot read properties of undefined (reading 'other')\n    at Object.pickCountTemplate (app-core.js:55:52)\n    at renderSubjects (app.js:64:14)\n    at applyLang (app.js:137:5)\n    at app.js:198:3\n    at app.js:199:3\n    at Script.runInContext (node:vm:149:12)\n    at Object.runInContext (node:vm:301:6)\n    at setup (file:///Users/bekzatamantay/Documents/ChatGPT/Software/tsis01/tsis01-24B031646/tools/check-controller.mjs:51:61)\n    at file:///Users/bekzatamantay/Documents/ChatGPT/Software/tsis01/tsis01-24B031646/tools/check-controller.mjs:57:71\n    at check (file:///Users/bekzatamantay/Documents/ChatGPT/Software/tsis01/tsis01-24B031646/tools/check-controller.mjs:56:33)"
+    },
+    {
+      "id": "C-02",
+      "name": "Default metadata and profile are rendered",
+      "pass": false,
+      "error": "TypeError: Cannot read properties of undefined (reading 'other')",
+      "stack": "app-core.js:55\n    return count === 1 ? templates.one : templates.other;\n                                                   ^\n\nTypeError: Cannot read properties of undefined (reading 'other')\n    at Object.pickCountTemplate (app-core.js:55:52)\n    at renderSubjects (app.js:64:14)\n    at applyLang (app.js:137:5)\n    at app.js:198:3\n    at app.js:199:3\n    at Script.runInContext (node:vm:149:12)\n    at Object.runInContext (node:vm:301:6)\n    at setup (file:///Users/bekzatamantay/Documents/ChatGPT/Software/tsis01/tsis01-24B031646/tools/check-controller.mjs:51:61)\n    at file:///Users/bekzatamantay/Documents/ChatGPT/Software/tsis01/tsis01-24B031646/tools/check-controller.mjs:58:71\n    at check (file:///Users/bekzatamantay/Documents/ChatGPT/Software/tsis01/tsis01-24B031646/tools/check-controller.mjs:56:33)"
+    },
+    {
+      "id": "C-03",
+      "name": "English button updates complete controller outputs",
+      "pass": false,
+      "error": "TypeError: Cannot read properties of undefined (reading 'other')",
+      "stack": "app-core.js:55\n    return count === 1 ? templates.one : templates.other;\n                                                   ^\n\nTypeError: Cannot read properties of undefined (reading 'other')\n    at Object.pickCountTemplate (app-core.js:55:52)\n    at renderSubjects (app.js:64:14)\n    at applyLang (app.js:137:5)\n    at app.js:198:3\n    at app.js:199:3\n    at Script.runInContext (node:vm:149:12)\n    at Object.runInContext (node:vm:301:6)\n    at setup (file:///Users/bekzatamantay/Documents/ChatGPT/Software/tsis01/tsis01-24B031646/tools/check-controller.mjs:51:61)\n    at file:///Users/bekzatamantay/Documents/ChatGPT/Software/tsis01/tsis01-24B031646/tools/check-controller.mjs:59:80\n    at check (file:///Users/bekzatamantay/Documents/ChatGPT/Software/tsis01/tsis01-24B031646/tools/check-controller.mjs:56:33)"
+    },
+    {
+      "id": "C-04",
+      "name": "Russian button updates labels and profile",
+      "pass": false,
+      "error": "TypeError: Cannot read properties of undefined (reading 'other')",
+      "stack": "app-core.js:55\n    return count === 1 ? templates.one : templates.other;\n                                                   ^\n\nTypeError: Cannot read properties of undefined (reading 'other')\n    at Object.pickCountTemplate (app-core.js:55:52)\n    at renderSubjects (app.js:64:14)\n    at applyLang (app.js:137:5)\n    at app.js:198:3\n    at app.js:199:3\n    at Script.runInContext (node:vm:149:12)\n    at Object.runInContext (node:vm:301:6)\n    at setup (file:///Users/bekzatamantay/Documents/ChatGPT/Software/tsis01/tsis01-24B031646/tools/check-controller.mjs:51:61)\n    at file:///Users/bekzatamantay/Documents/ChatGPT/Software/tsis01/tsis01-24B031646/tools/check-controller.mjs:60:71\n    at check (file:///Users/bekzatamantay/Documents/ChatGPT/Software/tsis01/tsis01-24B031646/tools/check-controller.mjs:56:33)"
+    },
+    {
+      "id": "C-05",
+      "name": "Saved valid language is applied to real controller",
+      "pass": false,
+      "error": "TypeError: Cannot read properties of undefined (reading 'other')",
+      "stack": "app-core.js:55\n    return count === 1 ? templates.one : templates.other;\n                                                   ^\n\nTypeError: Cannot read properties of undefined (reading 'other')\n    at Object.pickCountTemplate (app-core.js:55:52)\n    at renderSubjects (app.js:64:14)\n    at applyLang (app.js:137:5)\n    at app.js:198:3\n    at app.js:199:3\n    at Script.runInContext (node:vm:149:12)\n    at Object.runInContext (node:vm:301:6)\n    at setup (file:///Users/bekzatamantay/Documents/ChatGPT/Software/tsis01/tsis01-24B031646/tools/check-controller.mjs:51:61)\n    at file:///Users/bekzatamantay/Documents/ChatGPT/Software/tsis01/tsis01-24B031646/tools/check-controller.mjs:61:80\n    at check (file:///Users/bekzatamantay/Documents/ChatGPT/Software/tsis01/tsis01-24B031646/tools/check-controller.mjs:56:33)"
+    },
+    {
+      "id": "C-06",
+      "name": "Unsupported saved language uses valid fallback",
+      "pass": false,
+      "error": "TypeError: Cannot read properties of undefined (reading 'other')",
+      "stack": "app-core.js:55\n    return count === 1 ? templates.one : templates.other;\n                                                   ^\n\nTypeError: Cannot read properties of undefined (reading 'other')\n    at Object.pickCountTemplate (app-core.js:55:52)\n    at renderSubjects (app.js:64:14)\n    at applyLang (app.js:137:5)\n    at app.js:198:3\n    at app.js:199:3\n    at Script.runInContext (node:vm:149:12)\n    at Object.runInContext (node:vm:301:6)\n    at setup (file:///Users/bekzatamantay/Documents/ChatGPT/Software/tsis01/tsis01-24B031646/tools/check-controller.mjs:51:61)\n    at file:///Users/bekzatamantay/Documents/ChatGPT/Software/tsis01/tsis01-24B031646/tools/check-controller.mjs:62:76\n    at check (file:///Users/bekzatamantay/Documents/ChatGPT/Software/tsis01/tsis01-24B031646/tools/check-controller.mjs:56:33)"
+    },
+    {
+      "id": "C-07",
+      "name": "Throwing localStorage getter cannot break startup",
+      "pass": false,
+      "error": "Error: storage property denied",
+      "stack": "file:///Users/bekzatamantay/Documents/ChatGPT/Software/tsis01/tsis01-24B031646/tools/check-controller.mjs:49\n Object.defineProperty(window,'localStorage',{get(){if(mode==='getter-throws')throw new Error('storage property denied');return storage;}});\n                                                                              ^\n\nError: storage property denied\n    at Object.get (file:///Users/bekzatamantay/Documents/ChatGPT/Software/tsis01/tsis01-24B031646/tools/check-controller.mjs:49:85)\n    at app.js:196:32\n    at app.js:199:3\n    at Script.runInContext (node:vm:149:12)\n    at Object.runInContext (node:vm:301:6)\n    at setup (file:///Users/bekzatamantay/Documents/ChatGPT/Software/tsis01/tsis01-24B031646/tools/check-controller.mjs:51:61)\n    at file:///Users/bekzatamantay/Documents/ChatGPT/Software/tsis01/tsis01-24B031646/tools/check-controller.mjs:63:79\n    at check (file:///Users/bekzatamantay/Documents/ChatGPT/Software/tsis01/tsis01-24B031646/tools/check-controller.mjs:56:33)\n    at file:///Users/bekzatamantay/Documents/ChatGPT/Software/tsis01/tsis01-24B031646/tools/check-controller.mjs:63:1\n    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)"
+    },
+    {
+      "id": "C-08",
+      "name": "Denied getItem still gives usable default content",
+      "pass": false,
+      "error": "TypeError: Cannot read properties of undefined (reading 'other')",
+      "stack": "app-core.js:55\n    return count === 1 ? templates.one : templates.other;\n                                                   ^\n\nTypeError: Cannot read properties of undefined (reading 'other')\n    at Object.pickCountTemplate (app-core.js:55:52)\n    at renderSubjects (app.js:64:14)\n    at applyLang (app.js:137:5)\n    at app.js:198:3\n    at app.js:199:3\n    at Script.runInContext (node:vm:149:12)\n    at Object.runInContext (node:vm:301:6)\n    at setup (file:///Users/bekzatamantay/Documents/ChatGPT/Software/tsis01/tsis01-24B031646/tools/check-controller.mjs:51:61)\n    at file:///Users/bekzatamantay/Documents/ChatGPT/Software/tsis01/tsis01-24B031646/tools/check-controller.mjs:64:79\n    at check (file:///Users/bekzatamantay/Documents/ChatGPT/Software/tsis01/tsis01-24B031646/tools/check-controller.mjs:56:33)"
+    },
+    {
+      "id": "C-09",
+      "name": "Denied setItem does not break language switching",
+      "pass": false,
+      "error": "TypeError: Cannot read properties of undefined (reading 'other')",
+      "stack": "app-core.js:55\n    return count === 1 ? templates.one : templates.other;\n                                                   ^\n\nTypeError: Cannot read properties of undefined (reading 'other')\n    at Object.pickCountTemplate (app-core.js:55:52)\n    at renderSubjects (app.js:64:14)\n    at applyLang (app.js:137:5)\n    at app.js:198:3\n    at app.js:199:3\n    at Script.runInContext (node:vm:149:12)\n    at Object.runInContext (node:vm:301:6)\n    at setup (file:///Users/bekzatamantay/Documents/ChatGPT/Software/tsis01/tsis01-24B031646/tools/check-controller.mjs:51:61)\n    at file:///Users/bekzatamantay/Documents/ChatGPT/Software/tsis01/tsis01-24B031646/tools/check-controller.mjs:65:78\n    at check (file:///Users/bekzatamantay/Documents/ChatGPT/Software/tsis01/tsis01-24B031646/tools/check-controller.mjs:56:33)"
+    },
+    {
+      "id": "C-10",
+      "name": "Input event reaches search and localized count",
+      "pass": false,
+      "error": "TypeError: Cannot read properties of undefined (reading 'other')",
+      "stack": "app-core.js:55\n    return count === 1 ? templates.one : templates.other;\n                                                   ^\n\nTypeError: Cannot read properties of undefined (reading 'other')\n    at Object.pickCountTemplate (app-core.js:55:52)\n    at renderSubjects (app.js:64:14)\n    at applyLang (app.js:137:5)\n    at app.js:198:3\n    at app.js:199:3\n    at Script.runInContext (node:vm:149:12)\n    at Object.runInContext (node:vm:301:6)\n    at setup (file:///Users/bekzatamantay/Documents/ChatGPT/Software/tsis01/tsis01-24B031646/tools/check-controller.mjs:51:61)\n    at file:///Users/bekzatamantay/Documents/ChatGPT/Software/tsis01/tsis01-24B031646/tools/check-controller.mjs:66:76\n    at check (file:///Users/bekzatamantay/Documents/ChatGPT/Software/tsis01/tsis01-24B031646/tools/check-controller.mjs:56:33)"
+    },
+    {
+      "id": "C-11",
+      "name": "Literal no-result query and clear control work",
+      "pass": false,
+      "error": "TypeError: Cannot read properties of undefined (reading 'other')",
+      "stack": "app-core.js:55\n    return count === 1 ? templates.one : templates.other;\n                                                   ^\n\nTypeError: Cannot read properties of undefined (reading 'other')\n    at Object.pickCountTemplate (app-core.js:55:52)\n    at renderSubjects (app.js:64:14)\n    at applyLang (app.js:137:5)\n    at app.js:198:3\n    at app.js:199:3\n    at Script.runInContext (node:vm:149:12)\n    at Object.runInContext (node:vm:301:6)\n    at setup (file:///Users/bekzatamantay/Documents/ChatGPT/Software/tsis01/tsis01-24B031646/tools/check-controller.mjs:51:61)\n    at file:///Users/bekzatamantay/Documents/ChatGPT/Software/tsis01/tsis01-24B031646/tools/check-controller.mjs:67:76\n    at check (file:///Users/bekzatamantay/Documents/ChatGPT/Software/tsis01/tsis01-24B031646/tools/check-controller.mjs:56:33)"
+    },
+    {
+      "id": "C-12",
+      "name": "Menu state changes and Escape closes it",
+      "pass": false,
+      "error": "TypeError: Cannot read properties of undefined (reading 'other')",
+      "stack": "app-core.js:55\n    return count === 1 ? templates.one : templates.other;\n                                                   ^\n\nTypeError: Cannot read properties of undefined (reading 'other')\n    at Object.pickCountTemplate (app-core.js:55:52)\n    at renderSubjects (app.js:64:14)\n    at applyLang (app.js:137:5)\n    at app.js:198:3\n    at app.js:199:3\n    at Script.runInContext (node:vm:149:12)\n    at Object.runInContext (node:vm:301:6)\n    at setup (file:///Users/bekzatamantay/Documents/ChatGPT/Software/tsis01/tsis01-24B031646/tools/check-controller.mjs:51:61)\n    at file:///Users/bekzatamantay/Documents/ChatGPT/Software/tsis01/tsis01-24B031646/tools/check-controller.mjs:68:69\n    at check (file:///Users/bekzatamantay/Documents/ChatGPT/Software/tsis01/tsis01-24B031646/tools/check-controller.mjs:56:33)"
+    }
+  ],
+  "passed": 0,
+  "failed": 12
+}

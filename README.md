@@ -30,7 +30,11 @@ when the first usable implementation is saved. Upload src/ contents to htdocs.
 - submission.json: the unchanged course-schema submission manifest.
 
 ## Current status
-Requirements/content/design baseline is being prepared before code generation.
+Requirements/content/design baseline was committed before code generation.
+Four real Bolt exchanges are saved. The first generated source is frozen.
+Independent testing found a translation/controller initialization defect; the
+43 pure helper checks do not establish UI correctness. Source repairs are pending
+the free Bolt quota, as chosen by the owner. No final release is claimed.
 No teacher checkpoints have occurred, according to the owner on 2 December 2026.
 External-user testing, owner translation review, public hosting and final submission
 have not yet been recorded. Blank template evidence files are not completed work.

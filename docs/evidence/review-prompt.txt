@@ -1,0 +1,9 @@
+READ-ONLY code review for TSIS 01. Inspect the actual current website files and requirements from this project; do not edit, install, publish or connect anything. This is the review stage, not a repair request.
+
+Independent real-browser evidence from the unmodified first export: initial html lang=kk, empty subject status,21 rows; after clicking lang-en, html lang=en and subject names become English, but h1/about/navigation/title remain Kazakh and status is still blank. Console reports TypeError: Cannot read properties of undefined (reading 'other') at app-core.js pickCountTemplate, app.js renderSubjects/applyLang. The43 pure checks really pass, but do not cover this integration failure. Preserve this distinction.
+
+Review translation lookup/render wiring and metadata; preference/error handling; navigation/focus/375px layout; public-content accuracy/privacy; static hosting/preview startup; safe DOM usage and maintainability. Investigate at least5 candidate findings with IDs, exact file/line locations, concrete evidence/trigger, classification (confirmed, plausible/unverified or unsupported), impact and smallest justified correction. Do not invent defects, call every stylistic choice a bug or claim browser tests you did not run. A literal-search implementation must not be called regex injection without evidence. The University System content must remain a team project with only verified README facts.
+
+Also assess two earlier AI statements: the plan suggested grades/GPA could be supplied later, whereas the course excludes their publication; and it said a static client-side architecture guarantees InfinityFree deployment works, which still needs actual hosted HTTPS/assets/function checks. Explain an evidence-based correction or rejection rather than treating AI advice as authority.
+
+Return the review itself and prioritized proposed fixes; apply NONE. Keep final response under900words, with enough source detail to verify important findings.

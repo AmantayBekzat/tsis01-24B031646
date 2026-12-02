@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-02",
+  "source": "Actual browser of unchanged exported V1 files; direct UI click on lang-en",
+  "initial": {
+    "about": "Мен ҚБТУ-да «Ақпараттық жүйелер» мамандығы бойынша үшінші курста оқимын.",
+    "heading": "Бекзат Амантай",
+    "lang": "kk",
+    "status": "",
+    "subjectCount": 21,
+    "title": "Бекзат Амантай — жеке парақ"
+  },
+  "afterEnglish": {
+    "about": "Мен ҚБТУ-да «Ақпараттық жүйелер» мамандығы бойынша үшінші курста оқимын.",
+    "heading": "Бекзат Амантай",
+    "lang": "en",
+    "status": "",
+    "subjectCount": 21,
+    "subjectsHeading": "Пәндер",
+    "title": "Бекзат Амантай — жеке парақ"
+  },
+  "consoleErrors": [
+    {
+      "level": "error",
+      "message": "TypeError: Cannot read properties of undefined (reading 'other')\n    at Object.pickCountTemplate (http://127.0.0.1:1891/app-core.js:55:52)\n    at renderSubjects (http://127.0.0.1:1891/app.js:64:14)\n    at applyLang (http://127.0.0.1:1891/app.js:137:5)\n    at http://127.0.0.1:1891/app.js:198:3\n    at http://127.0.0.1:1891/app.js:199:3",
+      "timestamp": "2026-12-02T14:38:55.132Z",
+      "url": "http://127.0.0.1:1891/app-core.js"
+    },
+    {
+      "level": "error",
+      "message": "TypeError: Cannot read properties of undefined (reading 'other')\n    at Object.pickCountTemplate (http://127.0.0.1:1891/app-core.js:55:52)\n    at renderSubjects (http://127.0.0.1:1891/app.js:64:14)\n    at applyLang (http://127.0.0.1:1891/app.js:137:5)\n    at HTMLButtonElement.<anonymous> (http://127.0.0.1:1891/app.js:147:7)",
+      "timestamp": "2026-12-02T14:39:15.687Z",
+      "url": "http://127.0.0.1:1891/app-core.js"
+    }
+  ]
+}

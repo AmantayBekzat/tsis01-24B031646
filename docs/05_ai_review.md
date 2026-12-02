@@ -19,3 +19,20 @@ choices, not test passes. Its suggestion that grades/GPA could be supplied later
 is rejected for publication because the course privacy rule excludes them.
 The later code review and accepted/corrected/rejected table must use actual source
 and verified findings; this planning note is not a completed code review.
+
+## Actual read-only code review and independent evaluation
+The complete Bolt review is preserved in ai/exchange-04.md. This was a completed
+review before the free quota was exhausted. No website repair has been applied.
+
+| ID | Suggestion | Decision | Reason | Evidence (commit, file, test) |
+| --- | --- | --- | --- | --- |
+| R-01 | Repair language-aware UI lookup and resulting count/metadata failures | accepted | Actual English click leaves Kazakh copy/title and triggers a TypeError | v1-browser-failure.json; app.js:13-19; controller V1 failures |
+| R-02 | Remove default Bolt social-image metadata from deployable HTML | accepted | Unexpected platform metadata is not part of the original personal portfolio | index.html:10-12; Bolt static checker real failure |
+| R-03 | Add controller integration regressions beyond pure helper tests | accepted | The43 pure tests pass while the actual page initialization fails | tools/check-controller.mjs; controller-v1-results.json; real browser evidence |
+| R-04 | One-line UI-root change alone resolves every translation symptom | corrected | Localized profile paths also need prefix/value resolution; a UI-root-only correction is incomplete | app.js t() and profile.* bindings in index.html |
+| R-05 | Storage helpers guarantee graceful failure | corrected | window.localStorage is evaluated before the helper catch; a throwing property getter breaks startup | controller-v1-results.json C-07; app.js initial call and persist call |
+| R-06 | Grades/GPA could be supplied later for the profile | rejected | The earlier planning suggestion conflicts with the course privacy rule; only course names/codes are publishable | exchange-01 complete response; docs/02_content_privacy.md |
+| R-07 | Static architecture guarantees successful hosting | corrected | Portability is a design property; HTTPS/assets/MIME and public runtime still require actual deployment checks | exchange-01; exchange-04; deployment not yet performed |
+
+Accepted means selected for correction, not already implemented. The owner chose
+to wait for the free Bolt quota on2 December2026. No other agent was authorized.
