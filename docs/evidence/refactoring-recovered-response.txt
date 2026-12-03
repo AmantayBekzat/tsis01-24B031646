@@ -1,0 +1,7 @@
+All evidence reviewed. Applying the refactor now — shared resolver in app-core first.
+
+Now the HTML changes: submit handler, localized labels for brand/aside, and Kazakh typos.
+
+The fixture's `classList.toggle` ignores the force argument, and the contract is frozen — so `syncMenu` must set classes explicitly instead of relying on toggle-force semantics.
+
+[✗ Streaming failed before any output: You've hit the free plan's token limit for this month.]

@@ -1,0 +1,892 @@
+{
+  "method": "Each actual HTML translation path resolved against current source for all three languages; source contract only",
+  "source": "/Users/bekzatamantay/Documents/ChatGPT/Software/tsis01/tsis01-24B031646/src",
+  "ranAt": "2026-12-03T10:20:42.794Z",
+  "uniqueBindings": 49,
+  "cases": [
+    {
+      "attribute": "data-i18n",
+      "path": "skip",
+      "lang": "kk",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "skip",
+      "lang": "ru",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "skip",
+      "lang": "en",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n-text",
+      "path": "profile.name",
+      "lang": "kk",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n-text",
+      "path": "profile.name",
+      "lang": "ru",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n-text",
+      "path": "profile.name",
+      "lang": "en",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n-aria-label",
+      "path": "menu.open",
+      "lang": "kk",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n-aria-label",
+      "path": "menu.open",
+      "lang": "ru",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n-aria-label",
+      "path": "menu.open",
+      "lang": "en",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n-aria-label",
+      "path": "menu.label",
+      "lang": "kk",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n-aria-label",
+      "path": "menu.label",
+      "lang": "ru",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n-aria-label",
+      "path": "menu.label",
+      "lang": "en",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "nav.intro",
+      "lang": "kk",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "nav.intro",
+      "lang": "ru",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "nav.intro",
+      "lang": "en",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "nav.education",
+      "lang": "kk",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "nav.education",
+      "lang": "ru",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "nav.education",
+      "lang": "en",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "nav.subjects",
+      "lang": "kk",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "nav.subjects",
+      "lang": "ru",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "nav.subjects",
+      "lang": "en",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "nav.activities",
+      "lang": "kk",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "nav.activities",
+      "lang": "ru",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "nav.activities",
+      "lang": "en",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "nav.projects",
+      "lang": "kk",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "nav.projects",
+      "lang": "ru",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "nav.projects",
+      "lang": "en",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "nav.plans",
+      "lang": "kk",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "nav.plans",
+      "lang": "ru",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "nav.plans",
+      "lang": "en",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "nav.contact",
+      "lang": "kk",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "nav.contact",
+      "lang": "ru",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "nav.contact",
+      "lang": "en",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "nav.privacy",
+      "lang": "kk",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "nav.privacy",
+      "lang": "ru",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "nav.privacy",
+      "lang": "en",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n-aria-label",
+      "path": "langGroupLabel",
+      "lang": "kk",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n-aria-label",
+      "path": "langGroupLabel",
+      "lang": "ru",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n-aria-label",
+      "path": "langGroupLabel",
+      "lang": "en",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "intro.greeting",
+      "lang": "kk",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "intro.greeting",
+      "lang": "ru",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "intro.greeting",
+      "lang": "en",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "intro.role",
+      "lang": "kk",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "intro.role",
+      "lang": "ru",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "intro.role",
+      "lang": "en",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n-text",
+      "path": "profile.about",
+      "lang": "kk",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n-text",
+      "path": "profile.about",
+      "lang": "ru",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n-text",
+      "path": "profile.about",
+      "lang": "en",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "intro.cta.projects",
+      "lang": "kk",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "intro.cta.projects",
+      "lang": "ru",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "intro.cta.projects",
+      "lang": "en",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "intro.cta.contact",
+      "lang": "kk",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "intro.cta.contact",
+      "lang": "ru",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "intro.cta.contact",
+      "lang": "en",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n-aria-label",
+      "path": "intro.skillsLabel",
+      "lang": "kk",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n-aria-label",
+      "path": "intro.skillsLabel",
+      "lang": "ru",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n-aria-label",
+      "path": "intro.skillsLabel",
+      "lang": "en",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "intro.skillsLabel",
+      "lang": "kk",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "intro.skillsLabel",
+      "lang": "ru",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "intro.skillsLabel",
+      "lang": "en",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "education.heading",
+      "lang": "kk",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "education.heading",
+      "lang": "ru",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "education.heading",
+      "lang": "en",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "education.university",
+      "lang": "kk",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "education.university",
+      "lang": "ru",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "education.university",
+      "lang": "en",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n-text",
+      "path": "profile.education.major",
+      "lang": "kk",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n-text",
+      "path": "profile.education.major",
+      "lang": "ru",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n-text",
+      "path": "profile.education.major",
+      "lang": "en",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "education.year",
+      "lang": "kk",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "education.year",
+      "lang": "ru",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "education.year",
+      "lang": "en",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "education.schoolHeading",
+      "lang": "kk",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "education.schoolHeading",
+      "lang": "ru",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "education.schoolHeading",
+      "lang": "en",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n-text",
+      "path": "profile.education.school",
+      "lang": "kk",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n-text",
+      "path": "profile.education.school",
+      "lang": "ru",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n-text",
+      "path": "profile.education.school",
+      "lang": "en",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "subjects.heading",
+      "lang": "kk",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "subjects.heading",
+      "lang": "ru",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "subjects.heading",
+      "lang": "en",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "subjects.intro",
+      "lang": "kk",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "subjects.intro",
+      "lang": "ru",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "subjects.intro",
+      "lang": "en",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "subjects.searchLabel",
+      "lang": "kk",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "subjects.searchLabel",
+      "lang": "ru",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "subjects.searchLabel",
+      "lang": "en",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n-placeholder",
+      "path": "subjects.searchPlaceholder",
+      "lang": "kk",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n-placeholder",
+      "path": "subjects.searchPlaceholder",
+      "lang": "ru",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n-placeholder",
+      "path": "subjects.searchPlaceholder",
+      "lang": "en",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "subjects.clear",
+      "lang": "kk",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "subjects.clear",
+      "lang": "ru",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "subjects.clear",
+      "lang": "en",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n-aria-label",
+      "path": "subjects.clearLabel",
+      "lang": "kk",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n-aria-label",
+      "path": "subjects.clearLabel",
+      "lang": "ru",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n-aria-label",
+      "path": "subjects.clearLabel",
+      "lang": "en",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n-aria-label",
+      "path": "subjects.listLabel",
+      "lang": "kk",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n-aria-label",
+      "path": "subjects.listLabel",
+      "lang": "ru",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n-aria-label",
+      "path": "subjects.listLabel",
+      "lang": "en",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "activities.heading",
+      "lang": "kk",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "activities.heading",
+      "lang": "ru",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "activities.heading",
+      "lang": "en",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "activities.intro",
+      "lang": "kk",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "activities.intro",
+      "lang": "ru",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "activities.intro",
+      "lang": "en",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "projects.heading",
+      "lang": "kk",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "projects.heading",
+      "lang": "ru",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "projects.heading",
+      "lang": "en",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "projects.team",
+      "lang": "kk",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "projects.team",
+      "lang": "ru",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "projects.team",
+      "lang": "en",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n-text",
+      "path": "profile.project.context",
+      "lang": "kk",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n-text",
+      "path": "profile.project.context",
+      "lang": "ru",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n-text",
+      "path": "profile.project.context",
+      "lang": "en",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "projects.techLabel",
+      "lang": "kk",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "projects.techLabel",
+      "lang": "ru",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "projects.techLabel",
+      "lang": "en",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "projects.link",
+      "lang": "kk",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "projects.link",
+      "lang": "ru",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "projects.link",
+      "lang": "en",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "plans.heading",
+      "lang": "kk",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "plans.heading",
+      "lang": "ru",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "plans.heading",
+      "lang": "en",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n-text",
+      "path": "profile.future",
+      "lang": "kk",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n-text",
+      "path": "profile.future",
+      "lang": "ru",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n-text",
+      "path": "profile.future",
+      "lang": "en",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "contact.heading",
+      "lang": "kk",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "contact.heading",
+      "lang": "ru",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "contact.heading",
+      "lang": "en",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "contact.intro",
+      "lang": "kk",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "contact.intro",
+      "lang": "ru",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "contact.intro",
+      "lang": "en",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "contact.githubLabel",
+      "lang": "kk",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "contact.githubLabel",
+      "lang": "ru",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "contact.githubLabel",
+      "lang": "en",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "privacy.heading",
+      "lang": "kk",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "privacy.heading",
+      "lang": "ru",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "privacy.heading",
+      "lang": "en",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "privacy.body",
+      "lang": "kk",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "privacy.body",
+      "lang": "ru",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "privacy.body",
+      "lang": "en",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "privacy.githubNote",
+      "lang": "kk",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "privacy.githubNote",
+      "lang": "ru",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "privacy.githubNote",
+      "lang": "en",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "footer",
+      "lang": "kk",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "footer",
+      "lang": "ru",
+      "pass": true
+    },
+    {
+      "attribute": "data-i18n",
+      "path": "footer",
+      "lang": "en",
+      "pass": true
+    }
+  ],
+  "passed": 147,
+  "failed": 0
+}

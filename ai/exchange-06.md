@@ -28,7 +28,15 @@ Run original checks/run-checks.mjs, checks/verify-static.mjs, tools/check-contro
 
 ## Complete response
 
-No final response text was produced. The actual Copy response control returned an empty string. The UI showed a stopped plan at 0/7 and Version 6, after the free quota was exhausted. The original prompt, screenshot and exported source are preserved. This is an interrupted attempt, not a completed sixth AI stage.
+Initially the Copy response control returned an empty string, as recorded at that time. On a later refresh the visible Version6 history exposed the following complete available progress response. The stage still stopped before a final verification report.
+
+All evidence reviewed. Applying the refactor now — shared resolver in app-core first.
+
+Now the HTML changes: submit handler, localized labels for brand/aside, and Kazakh typos.
+
+The fixture's `classList.toggle` ignores the force argument, and the contract is frozen — so `syncMenu` must set classes explicitly instead of relying on toggle-force semantics.
+
+[✗ Streaming failed before any output: You've hit the free plan's token limit for this month.]
 
 ## Output used
 Actual exported source changed app-core.js, app.js, content.js, index.html and styles.css. No generated regression file or refactoring-output.txt exists in the export. Independent checks are recorded separately.

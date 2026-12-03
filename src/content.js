@@ -30,7 +30,8 @@
         greeting: 'Сәлеметсіз бе, мен',
         role: 'Ақпараттық жүйелер студенті',
         cta: { projects: 'Жобаны көру', contact: 'Байланыс' },
-        skillsLabel: 'Технологиялар'
+        skillsLabel: 'Технологиялар',
+        learning: 'Қазір машиналық оқытуды үйреніп жүрмін.'
       },
       education: {
         heading: 'Білім',
@@ -60,7 +61,8 @@
         link: 'Репозиторийді көру (GitHub)'
       },
       plans: {
-        heading: 'Жоспарлар'
+        heading: 'Жоспарлар',
+        intro: 'Бұл — болашаққа арналған жоспарлар, әлі аяқталған жұмыстар емес.'
       },
       contact: {
         heading: 'Байланыс',
@@ -98,7 +100,8 @@
         greeting: 'Здравствуйте, я',
         role: 'Студент информационных систем',
         cta: { projects: 'Посмотреть проект', contact: 'Связаться' },
-        skillsLabel: 'Технологии'
+        skillsLabel: 'Технологии',
+        learning: 'Сейчас изучаю машинное обучение.'
       },
       education: {
         heading: 'Образование',
@@ -128,7 +131,8 @@
         link: 'Открыть репозиторий (GitHub)'
       },
       plans: {
-        heading: 'Планы'
+        heading: 'Планы',
+        intro: 'Это планы на будущее, а не уже выполненная работа.'
       },
       contact: {
         heading: 'Контакт',
@@ -166,7 +170,8 @@
         greeting: 'Hello, I am',
         role: 'Information Systems student',
         cta: { projects: 'View project', contact: 'Get in touch' },
-        skillsLabel: 'Technologies'
+        skillsLabel: 'Technologies',
+        learning: 'Currently learning machine learning.'
       },
       education: {
         heading: 'Education',
@@ -196,7 +201,8 @@
         link: 'Open repository (GitHub)'
       },
       plans: {
-        heading: 'Plans'
+        heading: 'Plans',
+        intro: 'These are plans for the future, not completed work.'
       },
       contact: {
         heading: 'Contact',
@@ -236,9 +242,9 @@
       }
     },
     about: {
-      kk: 'Мен ҚБТУ-да «Ақпараттық жүйелер» мамандығы бойынша үшінші курста оқимын. Қазір машиналық оқытуды үйреніп жүрмін және осы бағытта кәсіби дамуды ойластырып жүрмін. Программалау, математика мен деректердің практикалық мәселелерді шешуге қалай көмектесетіні маған қызық.',
-      ru: 'Я учусь на третьем курсе КБТУ по специальности «Информационные системы». Сейчас изучаю машинное обучение и рассматриваю его как будущее профессиональное направление. Мне интересно, как программирование, математика и данные помогают решать практические задачи.',
-      en: 'I am a third-year Information Systems student at KBTU. I am currently learning machine learning and considering it as a future career direction. I am interested in how programming, mathematics and data can help solve practical problems.'
+      kk: 'Мен ҚБТУ-да «Ақпараттық жүйелер» мамандығы бойынша үшінші курста оқимын. Қазір машиналық оқытуды үйреніп жүрмін және осы бағытта кәсіби дамуды ойластырып жүрмін. Оқу бағдарламасы бойынша статистика, сызықтық алгебра, алгоритмдер мен деректер құрылымдары, деректер базасы, объектіге бағытталған программалау және веб-әзірлеуді оқыдым. Оқуға дейін Алматы қаласындағы Мұқағали Мақатаев атындағы №140 гимназияда білім алдым.',
+      ru: 'Я учусь на третьем курсе КБТУ по специальности «Информационные системы». Сейчас изучаю машинное обучение и рассматриваю его как будущее профессиональное направление. В рамках учебной программы я изучил статистику, линейную алгебру, алгоритмы и структуры данных, базы данных, объектно-ориентированное программирование и веб-разработку. До университета учился в гимназии №140 имени Мукагали Макатаева в Алматы.',
+      en: 'I am a third-year Information Systems student at KBTU. I am currently learning machine learning and considering it as a future career direction. My coursework has included statistics, linear algebra, algorithms and data structures, databases, object-oriented programming and web development. Before university I studied at Gymnasium No. 140 named after Mukagali Makatayev in Almaty.'
     },
     skills: ['Python', 'SQL', 'C++', 'Java'],
     subjects: [
@@ -272,6 +278,28 @@
         ru: 'Командный учебный проект по ООП: Java-консольное приложение, UML-диаграммы вариантов использования и классов.',
         en: 'A team OOP course project: a Java console application with UML use-case and class diagrams.'
       },
+      artifacts: {
+        heading: {
+          kk: 'Репозиторийден расталған',
+          ru: 'Подтверждено в репозитории',
+          en: 'Confirmed in the repository'
+        },
+        consoleApp: {
+          kk: 'Java консольдік қосымша — терминалде жұмыс істейтін бағдарлама, графикалық интерфейссіз.',
+          ru: 'Java-консольное приложение — программа, работающая в терминале, без графического интерфейса.',
+          en: 'Java console application — a program that runs in the terminal, without a graphical interface.'
+        },
+        useCase: {
+          kk: 'UML қолдану нұсқалары диаграммасы — жүйенің пайдаланушы сценарийлерін көрсететін схема.',
+          ru: 'UML-диаграмма вариантов использования — схема, показывающая сценарии работы пользователя с системой.',
+          en: 'UML use-case diagram — a diagram showing the ways a user interacts with the system.'
+        },
+        classDiagram: {
+          kk: 'UML кластар диаграммасы — жүйенің кластары мен олардың байланыстарын көрсететін схема.',
+          ru: 'UML-диаграмма классов — схема, показывающая классы системы и связи между ними.',
+          en: 'UML class diagram — a diagram showing the system\u2019s classes and how they relate.'
+        }
+      },
       url: 'https://github.com/AmantayBekzat/OOP-Project'
     },
     interests: {
@@ -284,6 +312,23 @@
       ru: 'Хочу развиваться в машинном обучении: укреплять знания математики и программирования и постепенно переходить к практическим задачам с данными.',
       en: 'I want to grow in machine learning by strengthening my mathematics and programming foundations and gradually taking on practical work with data.'
     },
+    learningPlan: [
+      {
+        kk: 'Математика мен программалау негіздерін нығайту',
+        ru: 'Укрепить основы математики и программирования',
+        en: 'Strengthen my mathematics and programming foundations'
+      },
+      {
+        kk: 'Деректермен шағын практикалық есептер шығарып көру',
+        ru: 'Практиковаться на небольших задачах с данными',
+        en: 'Practise with small data problems'
+      },
+      {
+        kk: 'Болашақ оқу жобаларын құжаттау',
+        ru: 'Документировать будущие учебные проекты',
+        en: 'Document my future learning projects'
+      }
+    ],
     github: 'https://github.com/AmantayBekzat'
   };
 

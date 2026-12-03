@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-03",
+  "scope": "Staged candidate, NOT YET DEPLOYED",
+  "selection": "Actual Bolt Version7 content.js plus previously verified Version6 HTML/CSS/controller/icon",
+  "content_sha256": "c87b04ca5fe347fd8283ce45a1439be093509f12dfa9cd49f8fb5e81b52d4051",
+  "production_code_written_outside_bolt": false,
+  "checks": {
+    "pure_helpers": {
+      "passed": 43,
+      "failed": 0
+    },
+    "static_contract": {
+      "passed": 37,
+      "failed": 0
+    },
+    "controller_contract": {
+      "passed": 15,
+      "failed": 0
+    },
+    "resolver_and_contrast": {
+      "passed": 21,
+      "failed": 0
+    },
+    "html_bindings": {
+      "passed": 147,
+      "failed": 0
+    }
+  },
+  "browser_local": "All3 languages checked at1280px and375px without document overflow or captured JS errors",
+  "hosting_upload": "Failed: expired authentication session; public page still hasVersion6 text",
+  "user_choice": "Wait for free Bolt quota rather than manually finish the source in the Bolt editor",
+  "next_action": "Renew InfinityFree login and upload only content.js after valid authentication; recheck actual public result. Complete design/project/plan blocks only in real Bolt after quota recovery."
+}

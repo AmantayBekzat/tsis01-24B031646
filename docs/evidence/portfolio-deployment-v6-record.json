@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-03",
+  "url": "https://bekzat-amantay.freedev.app/",
+  "hosting": "InfinityFree Free",
+  "method": "Six src files uploaded with actual file chooser through signed-in file manager to htdocs; public root browser verified",
+  "files": {
+    "app-core.js": "49a5d844e9caca2c7969fa1153fa38ccea32b71252cc04abfabbf5bd9cce2986",
+    "index.html": "b26712b8237925af07dc10013d628cc77f4528edc106d2723b6c3ad619a134c3",
+    "styles.css": "6cbe2a7fbbf62ace26c38302967afb60c51284fa82d9d0356e91100449067139",
+    "content.js": "9aa62d005ea0ac100c904193d046833f0a4cee06bf209a9ebf7b1efe36a491b1",
+    "app.js": "3ace2588551c67c5e4de1f16d337c7edf1a5a0e1672831fe448fc39f29aed02a",
+    "favicon.svg": "c5a0462f5dfdc6bacef18f35fd1f3a027c43bee6160c0d4411ca428a5f6bc665"
+  },
+  "public_verified": true,
+  "final_release_created": false,
+  "provider_placeholder_deleted_or_renamed": false,
+  "source_version": "Bolt Version6",
+  "manifest_note": "Only these six website files were uploaded. The empty src/.gitkeep repository scaffold marker was not uploaded and is excluded from this corrected asset manifest."
+}

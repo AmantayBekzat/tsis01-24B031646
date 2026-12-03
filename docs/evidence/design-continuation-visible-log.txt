@@ -1,0 +1,138 @@
+ed GitHub links.
+tools/check-controller.mjs — the supplied 12-case controller regression, preserved verbatim, run with --source . since this project keeps website files at root (the GitHub repo uses src/).
+package.json + tools/bin/serve.cjs — zero-dependency dev script and a Node built-in static server on port 5173 (0.0.0.0), correct MIME types, path-traversal protection. Development tooling only; not needed in htdocs.
+
+Actual results
+
+node checks/run-checks.mjs — 43 passed, 0 failed (original suite, unweakened)
+node checks/verify-static.mjs — 37 passed, 0 failed (the previous 1 failure — the bolt.new meta — is now resolved)
+node tools/check-controller.mjs --source . — 12 passed, 0 failed, including the previously failing throwing-storage getter case
+Server smoke test: all root files return 200 with correct MIME types; traversal attempt returns 404; missing file returns 404. The dev script was verified via a direct Node invocation because this shell cannot hold a long-lived server open.
+
+Remaining limits
+
+No real browser session, owner translation review, other-person testing, or teacher check has occurred — the controller test is an in-memory DOM contract, not a browser. Hosted HTTPS behavior on InfinityFree is still unverified until the site is actually uploaded and the live URL checked.
+
+Fix translation, storage guard, and controller tests
+Version 5 at Dec 03 10:47 AM
+
+Refactoring stage for the existing TSIS portfolio, Iteration 2. Keep the six static deployable files and current verified content, all 21 subject codes, eight data-section/testid contracts and no external dependencies. Do not rebuild or publish. V5 independent reruns passed the original43, static37 and controller12 checks; actual local browser now renders kk/ru/en correctly. Actual remaining browser evidence: at375px open menu in English, then click lang-ru. aria-expanded remains true, but aria-label changes from Close menu to Открыть меню. The current .header-row puts the full open navigation beside the brand/menu, squeezing the brand into two lines and producing a441px header. Brand aria-label and aside aria-label also remain Kazakh in English. These are observed, not inferred human tests....
+
+Pasted
+4
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+actions taken
+
+All evidence reviewed. Applying the refactor now — shared resolver in app-core first.
+
+2
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+actions taken
+
+Now the HTML changes: submit handler, localized labels for brand/aside, and Kazakh typos.
+
+13
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+actions taken
+
+The fixture's classList.toggle ignores the force argument, and the contract is frozen — so syncMenu must set classes explicitly instead of relying on toggle-force semantics.
+
+edit
+
+[✗ Streaming failed before any output: You've hit the free plan's token limit for this month.]
+
+Refactor shared resolver and menu sync logic
+Version 6 at Dec 03 10:58 AM
+Publish your project
+Your project is currently unpublished. Publish it so others can see.
+Publish
+
+Continue the interrupted refactoring stage in this same original portfolio project. The previous request stopped at the free quota after saving Version6 source and produced no final response or refactoring-output.txt. Do not resend/rebuild the first implementation. Independent checks on that actual export passed43 pure,37 static,15 controller and21 resolver/contrast assertions. The website is now actually uploaded at https://bekzat-amantay.freedev.app/ ; real browser checks passed kk/ru/en at1280px and375px, search/menu/persistence and both GitHub links. The source was copied exactly from Bolt, not independently rewritten. Do not publish/connect services/buy subscriptions. Real owner feedback: functionality/buttons work, no bug found in the reported tasks, but improve the light pleasant design and provide more information. The owner confirmed personally reading kk/ru/en and confirmed a friend test on3 December: language/search/phone visibility/GitHub worked, no defect reported. These records apply toVersion6, not future revised copy. No teacher checkpoints occurred; never invent them....
+
+Pasted
+Thoughts
+6
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+actions taken
+
+All suites currently pass (43/37/12) and the source already contains the shared resolver, centralized menu, safe storage, and typo fixes from the interrupted attempt. Remaining: the design/content revision, the brand-monogram i18n bug I can see in the current markup, and the new regressions. First, contrast numbers for the warm palette.
+
+Compute WCAG contrast for warm palette candidates
+
+Contrast verified for the warm palette (all ≥4.9:1). Now expanding content.js with the confirmed-facts additions: coursework list, project artifacts, and the future-oriented learning plan.
+
+7
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+actions taken
+
+Now index.html: fix the monogram (it must not wrap translated text), the warm-palette markup stays, plus the expanded project/plans sections.
+
+2
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+file edits
+Update portfolio content and warm palette contrast
+Version 7 at Dec 03 3:12 PM

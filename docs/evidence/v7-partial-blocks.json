@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-03",
+  "scope": "Actual Bolt Version7 raw preview, not public deployment",
+  "method": "Reload preview then inspect the actual iframe DOM",
+  "artifactContainerPresent": true,
+  "artifactRows": 0,
+  "expectedArtifactRows": 3,
+  "planContainerPresent": true,
+  "planRows": 0,
+  "expectedPlanRows": 3,
+  "result": "FAIL",
+  "decision": "Hold incomplete Version7 index.html. Review only the expanded content.js with the previously verified markup/controller/style; no website code is authored outside Bolt."
+}

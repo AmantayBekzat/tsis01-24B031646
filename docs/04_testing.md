@@ -80,3 +80,16 @@ Public URLs/assets must use HTTPS. No authentication or sensitive-content area i
 planned. Search and language preferences are untrusted input. Inspect safe DOM
 rendering, length limits, invalid-language/storage recovery and missing-result UI.
 A public Git repository and a tagged final release back up the submitted source.
+
+## Current staged candidate and interruptedVersion7 defects
+The29 recorded acceptance tests apply to the reviewed deployedVersion6. The staged
+content-only candidate was checked separately:43 pure,37 static,15 controller,
+21 resolver/contrast and147 translation-binding assertions passed. Actual local
+kk/ru/en views at1280px/375px had no overflow or captured JavaScript errors.
+Evidence: staged-content-update-status.json and content-update-local-qa.json.
+
+The rawVersion7 output is not accepted. Its actual Bolt preview contains artifact
+and plan containers but0 rendered items instead of3 each. v7-partial-blocks.json records that FAIL. The existing tests
+still pass because they do not exercise these new dynamic sections. They are not
+claimed complete or uploaded. A hosting authentication error stopped publication
+of the separately verified content file. Repeat public checks after fresh login.

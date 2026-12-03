@@ -55,3 +55,21 @@ checkpoints have not been conducted according to the owner's latest report.
 The host may apply its own browser challenge, caching and free-service limits.
 No claim is made that application code controls those provider behaviours.
 Keep the repository public and preserve the final source/tag through the course.
+
+## Selected Version7 content candidate, publication pending
+A subsequent real Bolt request was accepted and savedVersion7 before stopping.
+It expanded content.js and added incomplete HTML. The raw HTML creates empty
+artifact/plan lists; app.js and styles.css remain unchanged. That raw export is
+frozen in docs/evidence/bolt-v7-partial-output/ and is not deployed.
+
+Only the factual trilingual content.js is selected alongside verifiedVersion6
+markup, style and controller. Local checks pass43 pure,37 static,15 controller,
+21 resolver/contrast and147 binding assertions. Actual local browser checks at
+1280px and375px render the longer about text in all3 languages without overflow.
+The new descriptions include only the already supplied school and coursework.
+
+The upload did not succeed. The file manager reported an authentication error,
+and renewal opened the InfinityFree login page. The live website still displays
+Version6. Evidence: staged-content-update-status.json and content-update-local-qa.json.
+Do not label the staged src candidate as an uploaded release until public checks
+prove the new about text actually loaded.

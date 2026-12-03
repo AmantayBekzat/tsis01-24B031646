@@ -53,3 +53,16 @@ mandatory MS Forms personally once final values and submission.json are ready.
 
 The public repository must contain no secrets or private data, including history.
 All hosting platforms, public URLs and fetched assets must use HTTPS.
+
+## Current staged content update
+Bolt Version7 added a longer factual about text in kk/ru/en, including confirmed
+coursework and the previous school. Its remaining HTML/CSS/rendering work was
+interrupted. Only the actual content.js is selected with verifiedVersion6 markup,
+style and controller. That candidate passed43/37/15/21 independent checks and147
+HTML-binding cases, plus actual local desktop/mobile observations. The public
+website still hasVersion6 because the file-manager authentication expired during
+upload. This is a staged change, not a claimed deployment.
+
+The owner again chose waiting for the free Bolt quota instead of manual coding.
+The actual billing UI shows400K monthly tokens remaining and0/300K daily tokens.
+The generic backend monthly-limit message does not accurately identify this balance.

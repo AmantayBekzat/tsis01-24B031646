@@ -6,6 +6,7 @@
   "final_release_created": false,
   "forms": "Owner will complete personally",
   "next_steps": [
+    "User signs into InfinityFree; upload actual selected content.js and verify public new text. Current upload failed authentication.",
     "Resume interrupted refactoring plus requested design/content revision in actual Bolt after free quota recovery; complete real final response/check log",
     "Export/retest/reupload changed files and review changed translations",
     "Record only real teacher checkpoint feedback if provided; none yet",
@@ -15,5 +16,12 @@
   "public_url": "https://bekzat-amantay.freedev.app/",
   "owner_translation_review_recorded": true,
   "other_person_test_recorded": true,
-  "new_owner_request": "Improve light design and add more truthful profile/course/project/ML-plan information through Bolt"
+  "new_owner_request": "Improve light design and add more truthful profile/course/project/ML-plan information through Bolt",
+  "source_website_unchanged_since_upload": false,
+  "public_site_version": "Version6",
+  "staged_candidate": "Version6 interface + actualVersion7 content.js; not yet uploaded",
+  "ai_exchange_status": "5 completed stages plus interrupted06/07; complete available response text and source outputs preserved",
+  "daily_remaining": 0,
+  "monthly_balance": 400000,
+  "user_wait_preference_reconfirmed": true
 }

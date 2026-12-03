@@ -41,3 +41,17 @@ passed43 pure,37 static,15 controller and21 resolver/contrast cases. Actual loca
 browser retesting confirmed the menu label correction and375px document width
 in all three languages. Bolt produced no final textual response or refactoring
 log, so exchange-06 remains explicitly interrupted, not claimed complete.
+
+## Version7 continuation and selection
+The seventh real Bolt exchange is preserved in ai/exchange-07.md. Copy response
+returned the complete available progress text, but the request stopped before a
+final report. A later refresh also recovered progress text for exchange06, so its
+original empty-copy observation and recovered response are both retained.
+
+Independent review rejects the rawVersion7 export as ready: new lists have no
+renderer and the stylesheet did not change. The actual preview has0 artifact and
+0 plan rows despite3 items in each data group. Existing15 controller tests and156
+source-binding cases pass but do not establish those new blocks work. This is a
+newly observed coverage boundary. Select only the reviewed content file with the
+previously verified interface; newsource publication still requires fresh hosting
+authentication. No teacher or owner approval of a future redesign is inferred.

@@ -1,0 +1,5 @@
+All suites currently pass (43/37/12) and the source already contains the shared resolver, centralized menu, safe storage, and typo fixes from the interrupted attempt. Remaining: the design/content revision, the brand-monogram i18n bug I can see in the current markup, and the new regressions. First, contrast numbers for the warm palette.
+
+Contrast verified for the warm palette (all ≥4.9:1). Now expanding content.js with the confirmed-facts additions: coursework list, project artifacts, and the future-oriented learning plan.
+
+Now index.html: fix the monogram (it must not wrap translated text), the warm-palette markup stays, plus the expanded project/plans sections.

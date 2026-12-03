@@ -3,8 +3,8 @@
   "public_site_verified": true,
   "test_rows": 29,
   "completed_ai_exchanges": 5,
-  "interrupted_ai_attempts": 1,
-  "source_website_unchanged_since_upload": true,
+  "interrupted_ai_attempts": 2,
+  "source_website_unchanged_since_upload": false,
   "human_review_attribution_pending": false,
   "requested_design_content_revision_pending": true,
   "presentation_slides": 9,
@@ -12,5 +12,6 @@
   "github_push_not_retried_after_denial": true,
   "submission_files_present": true,
   "ready_for_grading": false,
-  "owner_review_and_other_person_test_recorded": true
+  "owner_review_and_other_person_test_recorded": true,
+  "staged_content_update_deployed": false
 }

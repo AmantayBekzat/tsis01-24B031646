@@ -18,6 +18,7 @@
     "Five Bolt AI stages are complete. Stage6 source edits were saved and independently checked, but Bolt stopped before its final response and verification log when the free quota was exhausted.",
     "No teacher supervision checkpoints have been conducted yet, according to the owner.",
     "New local source/evidence commits await publication after a GitHub push permission request was declined.",
-    "Owner and friend reviewed deployedVersion6; the requested design/content improvement is still pending and will need affected reviews/tests."
+    "Owner and friend reviewed deployedVersion6; the requested design/content improvement is still pending and will need affected reviews/tests.",
+    "Version7 content-only update is staged locally; the public site still hasVersion6 because the hosting file-manager session expired during upload."
   ]
 }

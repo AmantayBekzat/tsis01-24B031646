@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-03",
+  "scope": "Selected BoltV7 content.js with verified Version6 HTML/CSS/controller",
+  "observations": [
+    {
+      "about": "Мен ҚБТУ-да «Ақпараттық жүйелер» мамандығы бойынша үшінші курста оқимын. Қазір машиналық оқытуды үйреніп жүрмін және осы бағытта кәсіби дамуды ойластырып жүрмін. Оқу бағдарламасы бойынша статистика, сызықтық алгебра, алгоритмдер мен деректер құрылымдары, деректер базасы, объектіге бағытталған программалау және веб-әзірлеуді оқыдым. Оқуға дейін Алматы қаласындағы Мұқағали Мақатаев атындағы №140 гимназияда білім алдым.",
+      "lang": "kk",
+      "phase": "local-desktop",
+      "rows": 21,
+      "scrollWidth": 1280,
+      "title": "Бекзат Амантай — жеке парақ",
+      "width": 1280
+    },
+    {
+      "about": "Я учусь на третьем курсе КБТУ по специальности «Информационные системы». Сейчас изучаю машинное обучение и рассматриваю его как будущее профессиональное направление. В рамках учебной программы я изучил статистику, линейную алгебру, алгоритмы и структуры данных, базы данных, объектно-ориентированное программирование и веб-разработку. До университета учился в гимназии №140 имени Мукагали Макатаева в Алматы.",
+      "lang": "ru",
+      "phase": "local-desktop",
+      "rows": 21,
+      "scrollWidth": 1280,
+      "title": "Бекзат Амантай — личная страница",
+      "width": 1280
+    },
+    {
+      "about": "I am a third-year Information Systems student at KBTU. I am currently learning machine learning and considering it as a future career direction. My coursework has included statistics, linear algebra, algorithms and data structures, databases, object-oriented programming and web development. Before university I studied at Gymnasium No. 140 named after Mukagali Makatayev in Almaty.",
+      "lang": "en",
+      "phase": "local-desktop",
+      "rows": 21,
+      "scrollWidth": 1280,
+      "title": "Bekzat Amantay — personal page",
+      "width": 1280
+    },
+    {
+      "about": "Мен ҚБТУ-да «Ақпараттық жүйелер» мамандығы бойынша үшінші курста оқимын. Қазір машиналық оқытуды үйреніп жүрмін және осы бағытта кәсіби дамуды ойластырып жүрмін. Оқу бағдарламасы бойынша статистика, сызықтық алгебра, алгоритмдер мен деректер құрылымдары, деректер базасы, объектіге бағытталған программалау және веб-әзірлеуді оқыдым. Оқуға дейін Алматы қаласындағы Мұқағали Мақатаев атындағы №140 гимназияда білім алдым.",
+      "lang": "kk",
+      "phase": "local-mobile",
+      "scrollWidth": 375,
+      "width": 375
+    },
+    {
+      "about": "Я учусь на третьем курсе КБТУ по специальности «Информационные системы». Сейчас изучаю машинное обучение и рассматриваю его как будущее профессиональное направление. В рамках учебной программы я изучил статистику, линейную алгебру, алгоритмы и структуры данных, базы данных, объектно-ориентированное программирование и веб-разработку. До университета учился в гимназии №140 имени Мукагали Макатаева в Алматы.",
+      "lang": "ru",
+      "phase": "local-mobile",
+      "scrollWidth": 375,
+      "width": 375
+    },
+    {
+      "about": "I am a third-year Information Systems student at KBTU. I am currently learning machine learning and considering it as a future career direction. My coursework has included statistics, linear algebra, algorithms and data structures, databases, object-oriented programming and web development. Before university I studied at Gymnasium No. 140 named after Mukagali Makatayev in Almaty.",
+      "lang": "en",
+      "phase": "local-mobile",
+      "scrollWidth": 375,
+      "width": 375
+    }
+  ],
+  "consoleErrors": []
+}
