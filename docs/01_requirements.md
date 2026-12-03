@@ -45,3 +45,13 @@ Teacher requirements/design approvals are currently unrecorded. The owner report
 no completed checkpoints. Record actual dates, feedback and changes when they occur;
 do not label internal planning as teacher supervision.
 
+
+## Owner feedback and remaining iteration 2 backlog,3 December 2026
+The deployed prototype received positive functional feedback. The owner requests
+more polished light design and more profile information. Prioritize the completed
+language/storage/menu correctness over visual changes. Next, improve the hero,
+education/course hierarchy and project presentation, and expand the biography,
+verified coursework/project description and explicitly future ML-learning plans.
+Preserve all eight markers,21 subjects and the privacy boundary. Do not invent
+experience, project features, dates, awards or proficiency. Source changes remain
+in the actual Bolt workflow after free-quota recovery, followed by repeated checks.

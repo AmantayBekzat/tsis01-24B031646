@@ -33,29 +33,46 @@ planned/unexecuted tasks remain here and are not reported as passing test rows.
 | T-21 | | Injection-like subject query treated as literal text |
 
 ## Manual user testing
-No external-person test has occurred or been reported yet. Save actual date,
-anonymous tester label, task steps, observations, defects and corrections later.
-Owner translation review is also not yet recorded. Never impersonate either review.
+On 3 December 2026 the owner confirmed personally reading all 3 versions and the
+profile data. He reported working functionality/buttons, no bug seen, and asked
+for improved design plus more information. This is actual owner feedback on the
+deployed Version 6, not approval of any future content expansion.
+
+The owner explicitly confirmed that the second task-results reply described a
+friend's test. Anonymous label: Tester1. Date:03.12.2026. Successful reported tasks:
+language switching, subject search, visibility on a phone and opening GitHub.
+No defect or additional remark was reported by the friend. Browser and phone
+model were not supplied, so no browser/version is invented. Menu opening and clear
+were not separately reported by the friend; actual automated browser checks cover
+them without attributing those actions to the friend.
+
+Evidence: docs/evidence/owner-feedback-2026-12-03.json. T-18 and T-19 record AC-15
+and AC-16. These results apply to the current source; repeat affected review after
+material design/content changes. Teacher checkpoints remain unrecorded.
 
 ## Defects and corrections
 The first generated version failed real language/count rendering while43 pure
 helper checks passed. The same baseline failed12/12 actual-controller cases. Bolt
-Version5 fixed selected-language UI/profile resolution and guarded storage access;
-all12 original controller cases then passed. A subsequent actual mobile check
+Version 5 fixed selected-language UI/profile resolution and guarded storage access;
+all 12 original controller cases then passed. A subsequent actual mobile check
 found that changing language while the menu was open reset its label incorrectly.
-Actual Version6 source fixed that state synchronization. Independent extension
+Actual Version 6 source fixed that state synchronization. Independent extension
 kept the original12 assertions and added3 targeted menu/form regressions, all passing.
 
-On3 December2026 the current local source passed43 pure,37 static,15 controller
+On 3 December 2026 the current local source passed43 pure,37 static,15 controller
 and21 shared-resolver/contrast checks. Actual browser observations are stored in
-evidence/v6-browser-qa.json and genuine desktop/mobile screenshots. The19 executed
+evidence/v6-browser-qa.json and genuine desktop/mobile screenshots. The 29 executed
 test rows in tests.csv cover local acceptance so far. Source/security checks are
 bounded and do not constitute a security certification.
 
-Still pending: public hosted portfolio tests AC-13, owner review AC-15, and an
-actual other-person test AC-16. They have no fabricated PASS/FAIL execution rows.
-AC-14 contact link is retained but its actual current external navigation is also
-pending. Compatibility scope is currently the ChatGPT in-app browser only. No
+Actual public hosted checks on 3 December passed AC-13 and the GitHub contact
+check AC-14. All 3 languages and375px/1280 px layouts were checked after upload.
+Evidence: hosted-browser-qa.json and genuine hosted screenshots.
+
+The owner and friend records now cover AC-15 and AC-16 for deployed Version 6.
+All 16 acceptance criteria have at least one executed record among 29 tests.
+The requested next design/content revision remains open and needs affected retests.
+Compatibility scope is currently the ChatGPT in-app browser only. No
 independent Chrome/Safari or screen-reader result is claimed.
 
 ## HTTPS, input validation, secrets, authentication, failure handling, backup

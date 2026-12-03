@@ -5,7 +5,7 @@ Amantay Bekzat, 24B031646. Group: Thu, 14 - 17.
 
 ## Links
 Assigned HTTPS hosting URL: https://bekzat-amantay.freedev.app/
-This currently shows the InfinityFree placeholder; the portfolio is not uploaded.
+The actual portfolio was uploaded and browser-tested on 3 December 2026.
 Bolt project: https://bolt.new/~/sb1-zt7dbhm2
 Repository: https://github.com/AmantayBekzat/tsis01-24B031646
 GitHub profile: https://github.com/AmantayBekzat
@@ -36,18 +36,19 @@ and all documentation stay outside the public document root.
 ## Current status
 Requirements/content/design baseline was committed before code generation.
 Five completed real Bolt exchanges and one interrupted refactoring attempt are saved.
-The first generated output and the first usable Version5 are frozen separately.
-Bolt Version5 repaired the translation/controller and storage-boundary defects.
-Actual Version6 source changes were exported before the free quota interruption.
+The first generated output and the first usable Version 5 are frozen separately.
+Bolt Version 5 repaired the translation/controller and storage-boundary defects.
+Actual Version 6 source changes were exported before the free quota interruption.
 Independent results:43 pure checks,37 static checks,15 controller checks and21
 shared-resolver/contrast checks passed. Actual local browser checks covered three
-languages,375px/1280px layouts, search, menu, selected keyboard actions and console.
-Nineteen executed test records are in docs/tests.csv. They do not establish hosted
+languages,375 px/1280 px layouts, search, menu, selected keyboard actions and console.
+Twenty-nine executed test records are in docs/tests.csv. They do not establish hosted
 or human acceptance. The interrupted sixth AI stage still needs completion in Bolt.
 
 No final release is claimed. No teacher checkpoints have occurred, according to
-the owner on2 December2026. Owner translation review, testing by another person,
-portfolio upload and final submission are not recorded. The owner will fill the
+the owner on 2 December 2026. The owner confirmed reviewing all three language versions and a friend test on
+3 December 2026. The requested design/content revision, final release and final
+submission remain open. The owner will fill the
 mandatory MS Forms personally once final values and submission.json are ready.
 
 The public repository must contain no secrets or private data, including history.

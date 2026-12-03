@@ -2,15 +2,18 @@
   "date": "2026-12-03",
   "site_source": "Actual Bolt Version6 export; five completed exchanges plus interrupted stage6",
   "source_checked": true,
-  "portfolio_uploaded": false,
+  "portfolio_uploaded": true,
   "final_release_created": false,
   "forms": "Owner will complete personally",
   "next_steps": [
-    "Fresh owner login at InfinityFree; upload six verified static files to htdocs",
-    "Test actual public HTTPS site in all3 languages and desktop/mobile",
-    "Finish actual Bolt refactoring stage after free quota resets, preserving real response/output",
-    "Record owner translation review and real other-person usability test",
-    "Record any actual teacher checkpoints; never invent them",
-    "Finalize source-derived PDFs/PPTX, meaningful commits and v1.0 tag; provide full40 SHA and submission.json"
-  ]
+    "Resume interrupted refactoring plus requested design/content revision in actual Bolt after free quota recovery; complete real final response/check log",
+    "Export/retest/reupload changed files and review changed translations",
+    "Record only real teacher checkpoint feedback if provided; none yet",
+    "Finalize source-derived PDFs/PPTX and source history; obtain renewed GitHub push permission before publication",
+    "Create final v1.0 tag only after final package is ready; give owner exact40 SHA and submission.json for Forms"
+  ],
+  "public_url": "https://bekzat-amantay.freedev.app/",
+  "owner_translation_review_recorded": true,
+  "other_person_test_recorded": true,
+  "new_owner_request": "Improve light design and add more truthful profile/course/project/ML-plan information through Bolt"
 }

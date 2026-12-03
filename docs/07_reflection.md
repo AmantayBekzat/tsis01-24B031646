@@ -1,10 +1,17 @@
-# Reflection (400-600 words)
+# Reflection
 
-## From first prompt to launch
+Draft reflection for owner review, based on the recorded project history.
+Website owner and friend feedback are attributed to the actual replies. No teacher
+checkpoint or future design/content approval is claimed.
 
-## What I verified
+The portfolio started with a deliberately small purpose: present an Information Systems student at KBTU, explain a current interest in machine learning, show completed subjects and link to a Java course project. Choosing this scope made content accuracy more useful than adding features. The profile does not claim professional ML experience, awards or proficiency scores. The academic data was reduced to twenty-one distinct course codes and names before it entered the public project. Marks, GPA and credit totals were excluded.
 
-## Remaining limitations
+Planning came before implementation. Requirements, user stories and acceptance criteria described language switching, navigation, subject search, privacy and failure handling. The two iterations separated the first generated prototype from focused corrections. Keeping editable diagrams and the original planning wireframes also made the design choices explainable. A static page suits free InfinityFree hosting, but it gives up backend features. GitHub therefore acts as the contact channel, and no contact form pretends to send a message.
 
-## Next improvement
+The first Bolt output demonstrated why successful automated checks require interpretation. Its forty-three pure helper assertions passed, yet the actual English button left much of the page in Kazakh. A translation lookup used the wrong dictionary root, and the result-count operation threw an exception. The browser evidence identified the integration failure that isolated helper tests missed. A separate controller fixture reproduced twelve failing cases. Bolt later repaired language-aware UI and profile resolution, and all original controller cases passed without weakening their assertions.
 
+The review also required independent judgment. A proposed one-line fix did not cover localized profile paths. Guarded storage helpers did not protect a property getter evaluated before those helpers. Advice that additional grades could be supplied conflicted with the publication rule and was rejected. A claim that static architecture guaranteed deployment was corrected because the real host still needed testing. These decisions connected AI suggestions to source and observed behaviour instead of treating the generated answer as authority.
+
+A later mobile check found that switching language while the menu was open changed its accessible label to the closed-state action. The saved Bolt refactor centralized menu synchronization and translation resolution, corrected several Kazakh draft typos and improved muted-text contrast. The free quota stopped that exchange before its final response and promised verification log. The exported source was preserved and checked independently, but the interrupted AI stage remains unfinished in the evidence.
+
+The deployed prototype now works over HTTPS on InfinityFree. Actual browser checks cover all three languages, desktop and narrow layouts, search feedback, menu behaviour, preference persistence and both public GitHub destinations. These results establish a useful prototype, while their scope remains limited. The owner reported working functionality and asked for a stronger design and more information. He confirmed reading all three versions and confirmed that a friend tested language switching, search, the phone layout and GitHub without finding a defect. Those records apply to the current prototype; the requested revision still needs follow-up. Teacher supervision cannot be reconstructed from internal AI work. The next steps are to complete those records, finish the interrupted Bolt stage, publish the reviewed source history and create the final release only when the evidence package matches it.

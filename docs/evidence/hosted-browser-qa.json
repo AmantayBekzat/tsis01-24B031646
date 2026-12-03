@@ -1,0 +1,220 @@
+{
+  "date": "2026-12-03",
+  "method": "Actual public InfinityFree site in ChatGPT in-app browser; desktop1280 and mobile375x812; not a human translation/usability review",
+  "observations": [
+    {
+      "about": "Мен ҚБТУ-да «Ақпараттық жүйелер» мамандығы бойынша үшінші курста оқимын. Қазір машиналық оқытуды үйреніп жүрмін және осы бағытта кәсіби дамуды ойластырып жүрмін. Программалау, математика мен деректердің практикалық мәселелерді шешуге қалай көмектесетіні маған қызық.",
+      "background": "rgb(238, 242, 247)",
+      "description": "Бекзат Амантайдың жеке парағы: Ақпараттық жүйелер мамандығы, оқу пәндері, жобалар мен байланыс.",
+      "h1": "Бекзат Амантай",
+      "icon": "https://bekzat-amantay.freedev.app/favicon.svg",
+      "lang": "kk",
+      "phase": "desktop",
+      "rows": 21,
+      "scripts": [
+        "https://bekzat-amantay.freedev.app/content.js",
+        "https://bekzat-amantay.freedev.app/app-core.js",
+        "https://bekzat-amantay.freedev.app/app.js"
+      ],
+      "scrollWidth": 1280,
+      "sections": [
+        "intro",
+        "education",
+        "subjects",
+        "activities",
+        "projects",
+        "plans",
+        "contact",
+        "privacy"
+      ],
+      "status": "21 пән табылды",
+      "styles": [
+        "https://bekzat-amantay.freedev.app/styles.css"
+      ],
+      "title": "Бекзат Амантай — жеке парақ",
+      "url": "https://bekzat-amantay.freedev.app/",
+      "width": 1280
+    },
+    {
+      "about": "Я учусь на третьем курсе КБТУ по специальности «Информационные системы». Сейчас изучаю машинное обучение и рассматриваю его как будущее профессиональное направление. Мне интересно, как программирование, математика и данные помогают решать практические задачи.",
+      "background": "rgb(238, 242, 247)",
+      "description": "Личная страница Бекзата Амантая: информационные системы, учебные предметы, проект и контакт.",
+      "h1": "Бекзат Амантай",
+      "icon": "https://bekzat-amantay.freedev.app/favicon.svg",
+      "lang": "ru",
+      "phase": "desktop",
+      "rows": 21,
+      "scripts": [
+        "https://bekzat-amantay.freedev.app/content.js",
+        "https://bekzat-amantay.freedev.app/app-core.js",
+        "https://bekzat-amantay.freedev.app/app.js"
+      ],
+      "scrollWidth": 1280,
+      "sections": [
+        "intro",
+        "education",
+        "subjects",
+        "activities",
+        "projects",
+        "plans",
+        "contact",
+        "privacy"
+      ],
+      "status": "Найдено предметов: 21",
+      "styles": [
+        "https://bekzat-amantay.freedev.app/styles.css"
+      ],
+      "title": "Бекзат Амантай — личная страница",
+      "url": "https://bekzat-amantay.freedev.app/",
+      "width": 1280
+    },
+    {
+      "about": "I am a third-year Information Systems student at KBTU. I am currently learning machine learning and considering it as a future career direction. I am interested in how programming, mathematics and data can help solve practical problems.",
+      "background": "rgb(238, 242, 247)",
+      "description": "Personal page of Bekzat Amantay: Information Systems, courses, a project and contact.",
+      "h1": "Bekzat Amantay",
+      "icon": "https://bekzat-amantay.freedev.app/favicon.svg",
+      "lang": "en",
+      "phase": "desktop",
+      "rows": 21,
+      "scripts": [
+        "https://bekzat-amantay.freedev.app/content.js",
+        "https://bekzat-amantay.freedev.app/app-core.js",
+        "https://bekzat-amantay.freedev.app/app.js"
+      ],
+      "scrollWidth": 1280,
+      "sections": [
+        "intro",
+        "education",
+        "subjects",
+        "activities",
+        "projects",
+        "plans",
+        "contact",
+        "privacy"
+      ],
+      "status": "21 subjects found",
+      "styles": [
+        "https://bekzat-amantay.freedev.app/styles.css"
+      ],
+      "title": "Bekzat Amantay — personal page",
+      "url": "https://bekzat-amantay.freedev.app/",
+      "width": 1280
+    },
+    {
+      "lang": "kk",
+      "overflowing": [],
+      "phase": "mobile",
+      "rows": 21,
+      "scrollWidth": 375,
+      "title": "Бекзат Амантай — жеке парақ",
+      "url": "https://bekzat-amantay.freedev.app/",
+      "width": 375
+    },
+    {
+      "lang": "ru",
+      "overflowing": [],
+      "phase": "mobile",
+      "rows": 21,
+      "scrollWidth": 375,
+      "title": "Бекзат Амантай — личная страница",
+      "url": "https://bekzat-amantay.freedev.app/",
+      "width": 375
+    },
+    {
+      "lang": "en",
+      "overflowing": [],
+      "phase": "mobile",
+      "rows": 21,
+      "scrollWidth": 375,
+      "title": "Bekzat Amantay — personal page",
+      "url": "https://bekzat-amantay.freedev.app/",
+      "width": 375
+    }
+  ],
+  "menu": {
+    "expanded": "true",
+    "label": "Закрыть меню"
+  },
+  "search": {
+    "lang": "ru",
+    "menuExpanded": "false",
+    "rows": 1,
+    "status": "Найден 1 предмет",
+    "text": "CSCI2104Базы данных",
+    "url": "https://bekzat-amantay.freedev.app/#subjects"
+  },
+  "interactions": [
+    {
+      "lang": "kk",
+      "query": "Деректер базасы",
+      "rows": 1,
+      "status": "1 пән табылды"
+    },
+    {
+      "lang": "kk",
+      "query": "<script>",
+      "rows": 0,
+      "scriptsInList": 0,
+      "status": "Ештеңе табылмады. Басқа сұрау енгізіңіз."
+    },
+    {
+      "focused": "subject-query",
+      "lang": "kk",
+      "query": "",
+      "rows": 21
+    },
+    {
+      "lang": "ru",
+      "query": "Базы данных",
+      "rows": 1,
+      "status": "Найден 1 предмет"
+    },
+    {
+      "lang": "ru",
+      "query": "<script>",
+      "rows": 0,
+      "scriptsInList": 0,
+      "status": "Ничего не найдено. Введите другой запрос."
+    },
+    {
+      "focused": "subject-query",
+      "lang": "ru",
+      "query": "",
+      "rows": 21
+    },
+    {
+      "lang": "en",
+      "query": "Databases",
+      "rows": 1,
+      "status": "1 subject found"
+    },
+    {
+      "lang": "en",
+      "query": "<script>",
+      "rows": 0,
+      "scriptsInList": 0,
+      "status": "Nothing found. Try a different query."
+    },
+    {
+      "focused": "subject-query",
+      "lang": "en",
+      "query": "",
+      "rows": 21
+    }
+  ],
+  "persist": {
+    "lang": "en",
+    "rows": 21,
+    "title": "Bekzat Amantay — personal page"
+  },
+  "contact": {
+    "url": "https://github.com/AmantayBekzat",
+    "title": "AmantayBekzat"
+  },
+  "project": {
+    "url": "https://github.com/AmantayBekzat/OOP-Project",
+    "title": "AmantayBekzat/OOP-Project: Project for OOP"
+  },
+  "consoleErrors": []
+}

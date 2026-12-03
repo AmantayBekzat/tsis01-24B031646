@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-03",
+  "public_site_verified": true,
+  "test_rows": 29,
+  "completed_ai_exchanges": 5,
+  "interrupted_ai_attempts": 1,
+  "source_website_unchanged_since_upload": true,
+  "human_review_attribution_pending": false,
+  "requested_design_content_revision_pending": true,
+  "presentation_slides": 9,
+  "final_release_created": false,
+  "github_push_not_retried_after_denial": true,
+  "submission_files_present": true,
+  "ready_for_grading": false,
+  "owner_review_and_other_person_test_recorded": true
+}

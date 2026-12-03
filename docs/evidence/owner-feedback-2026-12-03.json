@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-03",
+  "reviewed_url": "https://bekzat-amantay.freedev.app/",
+  "version": "Deployed Bolt Version6",
+  "owner_reply": "В целом сайт функционален, все кнопки работают пока ошибок багов не увидел. Но думаю надо будет поработать над дизайном а также по больше информаций",
+  "reported_task_results": "Язык меняется, по поиску ищет без проблем, на телефоне все видно, гитхаб открывается, дата 03.12.26. Пока ошибок не выявил и замечаний нету",
+  "confirmed_facts": [
+    "Owner gave positive functional feedback",
+    "Owner requested design improvement and more information",
+    "Language/search/mobile visibility/GitHub were reported successful with no issues found"
+  ],
+  "pending_clarification": [],
+  "browser_or_device_model": "Not supplied; mobile visibility reported",
+  "next_change": "Improve visual design and expand truthful profile/course/project/ML-plan content through the owner-approved Bolt workflow after quota recovery",
+  "owner_reviewed_all_three_versions": true,
+  "other_person_test_confirmed": true,
+  "tester_label": "Tester 1",
+  "confirmation_replies": {
+    "tester": "Друг проверял сайт",
+    "translations": "Да, просмотрел все три"
+  },
+  "scope_note": "Owner and friend feedback apply to deployed Version6; any later material content revision must be reviewed again. Menu opening/clear action were not separately reported by the friend; they are covered by the browser checks."
+}
