@@ -1,33 +1,16 @@
 {
-  "date": "2026-12-02",
-  "reason": "Bolt free quota exhausted after four completed actual exchanges",
-  "ownerChoice": "Wait for free Bolt quota; do not use another agent",
-  "websiteStage": "First generated version, not a final release",
-  "websiteSourceReadOnlyPreserved": true,
-  "pureCoreChecks": {
-    "passed": 43,
-    "failed": 0
-  },
-  "controllerRegressionBaseline": {
-    "passed": 0,
-    "failed": 12,
-    "meaning": "Actual app controller with an in-memory DOM contract; not a browser/layout/human test"
-  },
-  "realBrowserFailure": "English selector changes html lang and subject names but leaves Kazakh profile/UI/title; count-template TypeError",
-  "remaining": [
-    "Repair language/profile lookup",
-    "Guard throwing localStorage property access",
-    "Remove default platform metadata",
-    "Actual desktop/mobile/browser and hosted tests",
-    "Real debugging and refactoring AI exchanges",
-    "InfinityFree hosting account and HTTPS deployment",
-    "Owner translation review",
-    "Test with another person",
-    "Five real teacher checkpoints",
-    "Final documents, v1.0 tag and MS Forms response"
-  ],
-  "hosting": "Owner created free hosting account. Active status and actual HTTPS provider placeholder verified at bekzat-amantay.freedev.app. No portfolio uploaded.",
-  "quotaType": "Daily free limit exhausted; monthly allowance remains",
-  "expectedDailyResetAlmaty": "2026-12-03 05:00 UTC+5, based on official daily 00:00 UTC schedule; actual availability to be checked",
-  "resetReference": "https://support.bolt.new/account/tokens"
+  "date": "2026-12-03",
+  "site_source": "Actual Bolt Version6 export; five completed exchanges plus interrupted stage6",
+  "source_checked": true,
+  "portfolio_uploaded": false,
+  "final_release_created": false,
+  "forms": "Owner will complete personally",
+  "next_steps": [
+    "Fresh owner login at InfinityFree; upload six verified static files to htdocs",
+    "Test actual public HTTPS site in all3 languages and desktop/mobile",
+    "Finish actual Bolt refactoring stage after free quota resets, preserving real response/output",
+    "Record owner translation review and real other-person usability test",
+    "Record any actual teacher checkpoints; never invent them",
+    "Finalize source-derived PDFs/PPTX, meaningful commits and v1.0 tag; provide full40 SHA and submission.json"
+  ]
 }

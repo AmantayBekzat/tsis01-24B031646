@@ -10,17 +10,9 @@
   var menuToggle = document.querySelector('.menu-toggle');
   var siteNav = document.getElementById('site-nav');
 
-  /* UI keys resolve inside the per-language dictionary; "profile." paths resolve
-     against profile objects whose values are keyed by language. */
+  /* Translation resolution lives in app-core.resolveText (single testable helper). */
   function t(path, lang) {
-    if (path.indexOf('profile.') === 0) {
-      var profileValue = core.lookupPath(content.profile, path.slice('profile.'.length));
-      if (profileValue && typeof profileValue === 'object') {
-        return profileValue[lang];
-      }
-      return profileValue;
-    }
-    return core.lookupPath(content.ui[lang], path);
+    return core.resolveText(content.profile, content.ui, path, lang);
   }
 
   function applyText(el, value) {
@@ -140,6 +132,7 @@
     renderProfileBits(lang);
     var search = document.getElementById('subject-query');
     renderSubjects(lang, search ? search.value : '');
+    syncMenu(); // refresh translated menu label using the actual open state
 
     if (opts.persist !== false) {
       safeWriteStoredLang(lang);
@@ -156,6 +149,14 @@
   /* Subject search */
   var searchInput = document.getElementById('subject-query');
   var clearBtn = document.getElementById('subject-clear');
+
+  var searchForm = document.querySelector('.subject-search');
+
+  if (searchForm && searchInput) {
+    searchForm.addEventListener('submit', function (event) {
+      event.preventDefault(); // Enter in the search field must not navigate/reload
+    });
+  }
 
   if (searchInput) {
     searchInput.addEventListener('input', function () {
@@ -174,25 +175,44 @@
     if (typeof value === 'string') { el.setAttribute('aria-label', value); }
   }
 
-  /* Mobile menu */
+  /* Mobile menu: one function owns open/close state, class, aria-expanded and
+     the translated label, so state stays correct after a language change. */
   function currentLang() {
     return core.isSupportedLang(content.langs, html.getAttribute('lang'))
       ? html.getAttribute('lang')
       : content.defaultLang;
   }
 
+  function isMenuOpen() {
+    return !!(siteNav && siteNav.classList.contains('is-open'));
+  }
+
+  function syncMenu() {
+    if (!siteNav || !menuToggle) { return; }
+    var open = isMenuOpen();
+    if (open) { siteNav.classList.add('is-open'); }
+    else { siteNav.classList.remove('is-open'); }
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    setAriaLabel(menuToggle, t(open ? 'menu.close' : 'menu.open', currentLang()));
+  }
+
+  function openMenu() {
+    if (!siteNav || !menuToggle) { return; }
+    siteNav.classList.add('is-open');
+    syncMenu();
+  }
+
   function closeMenu() {
     if (!siteNav || !menuToggle) { return; }
     siteNav.classList.remove('is-open');
-    menuToggle.setAttribute('aria-expanded', 'false');
-    setAriaLabel(menuToggle, t('menu.open', currentLang()));
+    syncMenu();
   }
 
   if (menuToggle && siteNav) {
     menuToggle.addEventListener('click', function () {
-      var open = siteNav.classList.toggle('is-open');
-      menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
-      setAriaLabel(menuToggle, t(open ? 'menu.close' : 'menu.open', currentLang()));
+      if (isMenuOpen()) { siteNav.classList.remove('is-open'); }
+      else { siteNav.classList.add('is-open'); }
+      syncMenu();
     });
     siteNav.addEventListener('click', function (event) {
       if (event.target && event.target.closest && event.target.closest('a')) {

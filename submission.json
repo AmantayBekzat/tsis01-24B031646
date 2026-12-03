@@ -14,8 +14,8 @@
   ],
   "has_auth": false,
   "known_limitations": [
-    "Work in progress: the public URL currently shows the hosting provider placeholder; portfolio upload is pending.",
-    "Confirmed first-version translation/controller issues await the free Bolt quota.",
+    "Work in progress: the public URL still shows the provider placeholder; portfolio upload awaits a fresh owner login.",
+    "Five Bolt AI stages are complete. Stage6 source changes were saved and independently checked, but Bolt stopped before its final response and promised verification because its free quota was exhausted.",
     "Owner translation review and testing by another person are not yet recorded.",
     "No teacher supervision checkpoints have been conducted yet, according to the owner."
   ]

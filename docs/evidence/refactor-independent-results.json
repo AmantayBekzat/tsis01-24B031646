@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-03",
+  "method": "Independent source/helper and calculated WCAG contrast checks; not a browser or human review",
+  "results": [
+    {
+      "name": "kk selected UI title",
+      "pass": true
+    },
+    {
+      "name": "kk localized profile about",
+      "pass": true
+    },
+    {
+      "name": "kk nested school",
+      "pass": true
+    },
+    {
+      "name": "kk count object",
+      "pass": true
+    },
+    {
+      "name": "ru selected UI title",
+      "pass": true
+    },
+    {
+      "name": "ru localized profile about",
+      "pass": true
+    },
+    {
+      "name": "ru nested school",
+      "pass": true
+    },
+    {
+      "name": "ru count object",
+      "pass": true
+    },
+    {
+      "name": "en selected UI title",
+      "pass": true
+    },
+    {
+      "name": "en localized profile about",
+      "pass": true
+    },
+    {
+      "name": "en nested school",
+      "pass": true
+    },
+    {
+      "name": "en count object",
+      "pass": true
+    },
+    {
+      "name": "unknown \"missing.path\"",
+      "pass": true
+    },
+    {
+      "name": "unknown \"profile.missing.path\"",
+      "pass": true
+    },
+    {
+      "name": "unknown \"\"",
+      "pass": true
+    },
+    {
+      "name": "unknown \"profile.missing\"",
+      "pass": true
+    },
+    {
+      "name": "unsupported UI language",
+      "pass": true
+    },
+    {
+      "name": "unsupported localized profile language",
+      "pass": true
+    },
+    {
+      "name": "muted text contrast on #eef2f7",
+      "pass": true
+    },
+    {
+      "name": "muted text contrast on #f6f9fc",
+      "pass": true
+    },
+    {
+      "name": "muted text contrast on #ffffff",
+      "pass": true
+    }
+  ],
+  "contrast": [
+    {
+      "text": "#566789",
+      "background": "#eef2f7",
+      "ratio": 5.0525528987742785
+    },
+    {
+      "text": "#566789",
+      "background": "#f6f9fc",
+      "ratio": 5.375822621388535
+    },
+    {
+      "text": "#566789",
+      "background": "#ffffff",
+      "ratio": 5.680259152683098
+    }
+  ],
+  "passed": 21,
+  "failed": 0
+}

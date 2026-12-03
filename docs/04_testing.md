@@ -38,8 +38,25 @@ anonymous tester label, task steps, observations, defects and corrections later.
 Owner translation review is also not yet recorded. Never impersonate either review.
 
 ## Defects and corrections
-No first implementation exists yet. Preserve real failures and focused fixes when
-observed. Link each relevant correction to a file/commit and a repeated test.
+The first generated version failed real language/count rendering while43 pure
+helper checks passed. The same baseline failed12/12 actual-controller cases. Bolt
+Version5 fixed selected-language UI/profile resolution and guarded storage access;
+all12 original controller cases then passed. A subsequent actual mobile check
+found that changing language while the menu was open reset its label incorrectly.
+Actual Version6 source fixed that state synchronization. Independent extension
+kept the original12 assertions and added3 targeted menu/form regressions, all passing.
+
+On3 December2026 the current local source passed43 pure,37 static,15 controller
+and21 shared-resolver/contrast checks. Actual browser observations are stored in
+evidence/v6-browser-qa.json and genuine desktop/mobile screenshots. The19 executed
+test rows in tests.csv cover local acceptance so far. Source/security checks are
+bounded and do not constitute a security certification.
+
+Still pending: public hosted portfolio tests AC-13, owner review AC-15, and an
+actual other-person test AC-16. They have no fabricated PASS/FAIL execution rows.
+AC-14 contact link is retained but its actual current external navigation is also
+pending. Compatibility scope is currently the ChatGPT in-app browser only. No
+independent Chrome/Safari or screen-reader result is claimed.
 
 ## HTTPS, input validation, secrets, authentication, failure handling, backup
 Public URLs/assets must use HTTPS. No authentication or sensitive-content area is

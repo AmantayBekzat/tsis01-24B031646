@@ -10,7 +10,7 @@ docs/evidence/public-profile-baseline.json. Translation drafts require owner rev
 | Twenty-one unique subject codes/names | Owner-supplied course list; duplicate language/PE entries merged | Public; no marks or academic totals |
 | ML interest and future plans | Owner's stated direction, wording drafted with AI | Public aspiration; no invented professional experience |
 | Python, SQL, C++, Java | Owner-supplied list | Public; no fabricated proficiency percentages |
-| University System | Owner: Java OOP course project | Public; feature details require source verification |
+| University System | Owner: Java OOP course project | Public team project; README verified Java console app and UML diagrams |
 | Sport, music, learning guitar, reading, walking | Owner-supplied interests | Public |
 | GitHub contact | Owner-approved profile | Public; no phone or email |
 | Awards/certificates | Owner reports no awards | No invented award or certificate content |

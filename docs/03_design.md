@@ -40,7 +40,10 @@ Subject filtering is local, literal and rendered with safe text operations.
 | Light, calm visual direction | Matches the owner's preference; readable profile and portfolio | Keep muted text/borders sufficiently contrasting and focus states distinct |
 
 ## Reused components
-No third-party UI component is required. Record actual generated/reused dependencies
-after inspecting the first Bolt output; this document is a design baseline, not
-proof that a future export already satisfies it.
+The actual Bolt export uses semantic HTML, CSS, vanilla JS and an original SVG
+favicon. There are no production packages. app-core.js supplies reusable pure
+helpers and app.js wires DOM events. The development-only Node preview server
+stays outside src and is never uploaded to htdocs. The original wireframes.txt
+remains the pre-implementation planning record; later visual wireframes, if added,
+are refinements rather than fabricated earlier evidence.
 

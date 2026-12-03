@@ -67,6 +67,22 @@
     return current;
   }
 
+  /* Single translation resolver, testable without a DOM.
+     - "profile.x.y" paths: leaves of the profile object are keyed by language,
+       so the value for the selected language is returned.
+     - any other path: looked up inside the per-language UI dictionary ui[lang].
+     Returns undefined for unknown paths or unsupported languages. */
+  function resolveText(profile, ui, path, lang) {
+    if (typeof path !== 'string' || path === '') { return undefined; }
+    if (path.indexOf('profile.') === 0) {
+      var value = lookupPath(profile, path.slice('profile.'.length));
+      if (value && typeof value === 'object') { return value[lang]; }
+      return value;
+    }
+    if (ui == null || typeof ui !== 'object' || !ui[lang]) { return undefined; }
+    return lookupPath(ui[lang], path);
+  }
+
   window.PORTFOLIO_CORE = {
     STORAGE_KEY: STORAGE_KEY,
     isSupportedLang: isSupportedLang,
@@ -76,6 +92,7 @@
     filterSubjects: filterSubjects,
     formatCount: formatCount,
     pickCountTemplate: pickCountTemplate,
-    lookupPath: lookupPath
+    lookupPath: lookupPath,
+    resolveText: resolveText
   };
 })();

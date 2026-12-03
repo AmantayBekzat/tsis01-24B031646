@@ -1,0 +1,217 @@
+{
+  "date": "2026-12-03",
+  "environment": "ChatGPT in-app browser; actual local static site; not hosted or human testing",
+  "browserObservations": [
+    {
+      "asideLabel": "Технологиялар",
+      "brand": "Бекзат Амантай",
+      "count": "21 пән табылды",
+      "description": "Бекзат Амантайдың жеке парағы: Ақпараттық жүйелер мамандығы, оқу пәндері, жобалар мен байланыс.",
+      "h1": "Бекзат Амантай",
+      "headings": [
+        "Технологиялар",
+        "Білім",
+        "Пәндер",
+        "Қызығушылықтар",
+        "Жобалар",
+        "Жоспарлар",
+        "Байланыс",
+        "Құпиялық"
+      ],
+      "lang": "kk",
+      "phase": "desktop",
+      "rows": 21,
+      "scrollWidth": 1280,
+      "sections": [
+        "intro",
+        "education",
+        "subjects",
+        "activities",
+        "projects",
+        "plans",
+        "contact",
+        "privacy"
+      ],
+      "title": "Бекзат Амантай — жеке парақ",
+      "width": 1280
+    },
+    {
+      "asideLabel": "Технологии",
+      "brand": "Бекзат Амантай",
+      "count": "Найдено предметов: 21",
+      "description": "Личная страница Бекзата Амантая: информационные системы, учебные предметы, проект и контакт.",
+      "h1": "Бекзат Амантай",
+      "headings": [
+        "Технологии",
+        "Образование",
+        "Предметы",
+        "Интересы",
+        "Проекты",
+        "Планы",
+        "Контакт",
+        "Приватность"
+      ],
+      "lang": "ru",
+      "phase": "desktop",
+      "rows": 21,
+      "scrollWidth": 1280,
+      "sections": [
+        "intro",
+        "education",
+        "subjects",
+        "activities",
+        "projects",
+        "plans",
+        "contact",
+        "privacy"
+      ],
+      "title": "Бекзат Амантай — личная страница",
+      "width": 1280
+    },
+    {
+      "asideLabel": "Technologies",
+      "brand": "Bekzat Amantay",
+      "count": "21 subjects found",
+      "description": "Personal page of Bekzat Amantay: Information Systems, courses, a project and contact.",
+      "h1": "Bekzat Amantay",
+      "headings": [
+        "Technologies",
+        "Education",
+        "Subjects",
+        "Activities",
+        "Projects",
+        "Plans",
+        "Contact",
+        "Privacy"
+      ],
+      "lang": "en",
+      "phase": "desktop",
+      "rows": 21,
+      "scrollWidth": 1280,
+      "sections": [
+        "intro",
+        "education",
+        "subjects",
+        "activities",
+        "projects",
+        "plans",
+        "contact",
+        "privacy"
+      ],
+      "title": "Bekzat Amantay — personal page",
+      "width": 1280
+    },
+    {
+      "headerHeight": 112,
+      "lang": "kk",
+      "overflowing": [],
+      "phase": "mobile",
+      "rows": 21,
+      "scrollWidth": 375,
+      "width": 375
+    },
+    {
+      "headerHeight": 112,
+      "lang": "ru",
+      "overflowing": [],
+      "phase": "mobile",
+      "rows": 21,
+      "scrollWidth": 375,
+      "width": 375
+    },
+    {
+      "headerHeight": 112,
+      "lang": "en",
+      "overflowing": [],
+      "phase": "mobile",
+      "rows": 21,
+      "scrollWidth": 375,
+      "width": 375
+    }
+  ],
+  "menuLanguageRetest": {
+    "expanded": "true",
+    "label": "Закрыть меню",
+    "scrollWidth": 375,
+    "width": 375
+  },
+  "navigation": {
+    "expanded": "false",
+    "hash": "#subjects",
+    "headerBottom": 112.421875,
+    "headingTop": 1251.2265625
+  },
+  "context": {
+    "hash": "#subjects",
+    "heading": "Subjects",
+    "lang": "en"
+  },
+  "search": [
+    {
+      "query": "csci2104",
+      "rows": 1,
+      "scriptChildren": 0,
+      "status": "1 subject found",
+      "text": "CSCI2104Databases"
+    },
+    {
+      "query": "Databases",
+      "rows": 1,
+      "scriptChildren": 0,
+      "status": "1 subject found",
+      "text": "CSCI2104Databases"
+    },
+    {
+      "query": ".*",
+      "rows": 0,
+      "scriptChildren": 0,
+      "status": "Nothing found. Try a different query.",
+      "text": ""
+    },
+    {
+      "query": "<script>",
+      "rows": 0,
+      "scriptChildren": 0,
+      "status": "Nothing found. Try a different query.",
+      "text": ""
+    },
+    {
+      "query": "Базы данных",
+      "rows": 1,
+      "status": "Найден 1 предмет",
+      "text": "CSCI2104Базы данных"
+    },
+    {
+      "query": "Деректер базасы",
+      "rows": 1,
+      "status": "1 пән табылды",
+      "text": "CSCI2104Деректер базасы"
+    }
+  ],
+  "clear": {
+    "focused": "subject-query",
+    "query": "",
+    "rows": 21
+  },
+  "submit": {
+    "query": "MAT1245",
+    "rows": 1,
+    "url": "http://127.0.0.1:1891/#subjects"
+  },
+  "escape": {
+    "expanded": "false"
+  },
+  "keyboard": {
+    "language": {
+      "focus": "lang-en",
+      "lang": "en",
+      "outline": "3px"
+    },
+    "menuOpen": "true",
+    "menuClosed": "false",
+    "skipHash": {
+      "hash": "#main"
+    }
+  },
+  "consoleErrors": []
+}

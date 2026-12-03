@@ -1,0 +1,6 @@
+{
+  "date": "2026-12-03",
+  "method": "Text scan of every reachable Git blob plus current UTF-8 working files, followed by source/content review. Binary screenshots were visually inspected separately. Pattern checks are bounded, not a guarantee against every possible secret.",
+  "history_text_blobs_scanned": 83,
+  "issues": []
+}

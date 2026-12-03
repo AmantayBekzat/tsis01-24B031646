@@ -8,8 +8,10 @@ Keep the website in src/ exactly as uploaded to htdocs. Do not add accounts,
 analytics, a database, an external AI feature, or an invented contact form.
 
 ## Commands
-The planned local commands are `node tools/serve.mjs` and `node tools/check.mjs`.
-Document actual checks and their results after the tools have been implemented.
+Run `node tools/serve.mjs` for a local preview on 127.0.0.1:1891.
+Run `node tools/check.mjs` for pure-helper, static-contract and controller checks.
+Controller tests execute actual scripts in a minimal Node DOM fixture, not a real
+browser. Record browser, hosted and human checks separately.
 No application dependency installation or server-side runtime is required on hosting.
 
 ## Conventions

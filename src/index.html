@@ -13,9 +13,9 @@
 
   <header class="site-header">
     <div class="wrap header-row">
-      <a class="brand" href="#intro" aria-label="Бекзат Амантай">
+      <a class="brand" href="#intro" data-testid="brand" data-i18n-text="profile.name" data-brand-link>
         <span class="monogram" aria-hidden="true">БА</span>
-        <span class="brand-name" data-i18n-text="profile.name">Бекзат Амантай</span>
+        <span class="brand-name">Бекзат Амантай</span>
       </a>
       <button class="menu-toggle" type="button" data-testid="menu" aria-expanded="false" aria-controls="site-nav" data-i18n-aria-label="menu.open" aria-label="Мәзірді ашу">
         <span class="menu-icon" aria-hidden="true"></span>
@@ -48,14 +48,14 @@
         <div class="hero-text">
           <p class="eyebrow" data-i18n="intro.greeting">Сәлеметсіз бе, мен</p>
           <h1 id="intro-heading" data-i18n-text="profile.name">Бекзат Амантай</h1>
-          <p class="hero-role" data-i18n="intro.role">Ақпараттық жүйелер студенты</p>
+          <p class="hero-role" data-i18n="intro.role">Ақпараттық жүйелер студенті</p>
           <p class="hero-about" data-i18n-text="profile.about">Мен ҚБТУ-да «Ақпараттық жүйелер» мамандығы бойынша үшінші курста оқимын.</p>
           <div class="hero-actions">
             <a class="btn btn-primary" href="#projects" data-i18n="intro.cta.projects">Жобаны көру</a>
             <a class="btn btn-ghost" href="#contact" data-i18n="intro.cta.contact">Байланыс</a>
           </div>
         </div>
-        <aside class="hero-side" aria-label="Технологиялар">
+        <aside class="hero-side" data-testid="skills-aside" data-i18n-aria-label="intro.skillsLabel" aria-label="Технологиялар">
           <div class="skills-panel">
             <h2 class="panel-title" data-i18n="intro.skillsLabel">Технологиялар</h2>
             <ul class="skills-list" id="skills-list">
@@ -90,7 +90,7 @@
       <div class="wrap">
         <h2 id="subjects-heading" class="section-heading" data-i18n="subjects.heading">Пәндер</h2>
         <p class="section-intro" data-i18n="subjects.intro">Оқыған пәндердің кодтары мен атаулары.</p>
-        <form class="subject-search" data-testid="subject-search" role="search" onsubmit="return false;">
+        <form class="subject-search" data-testid="subject-search" role="search">
           <div class="search-field">
             <label class="search-label" for="subject-query" data-i18n="subjects.searchLabel">Пән бойынша іздеу</label>
             <div class="search-controls">
@@ -139,7 +139,7 @@
     <section id="contact" class="section section-tinted" data-section="contact" aria-labelledby="contact-heading">
       <div class="wrap">
         <h2 id="contact-heading" class="section-heading" data-i18n="contact.heading">Байланыс</h2>
-        <p class="section-intro" data-i18n="contact.intro">Менмен байланысуға болатын жалғыз ашық арна — GitHub.</p>
+        <p class="section-intro" data-i18n="contact.intro">Менімен байланысуға болатын жалғыз ашық арна — GitHub.</p>
         <a class="contact-link" href="https://github.com/AmantayBekzat" rel="noopener noreferrer" data-i18n="contact.githubLabel">GitHub профилі</a>
       </div>
     </section>
@@ -148,7 +148,7 @@
       <div class="wrap">
         <h2 id="privacy-heading" class="section-heading" data-i18n="privacy.heading">Құпиялық</h2>
         <p data-i18n="privacy.body">Бұл парақта тек ашық профиль ақпараты көрсетілген.</p>
-        <p data-i18n="privacy.githubNote">GitHub сайтына өту кезінде сол площадканың өз ережелері қолданылады.</p>
+        <p data-i18n="privacy.githubNote">GitHub сайтына өту кезінде сол платформаның өз ережелері қолданылады.</p>
       </div>
     </section>
   </main>

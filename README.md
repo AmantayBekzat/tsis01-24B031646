@@ -18,8 +18,11 @@ interests, future plans, GitHub contact and a privacy statement.
 No authentication, backend, payment, analytics, academic marks or private contact data.
 
 ## How to run
-The static website will live in src/. Local serving and checks will be documented
-when the first usable implementation is saved. Upload src/ contents to htdocs.
+Serve `src/` with `node tools/serve.mjs`, then open http://127.0.0.1:1891/.
+Run `node tools/check.mjs` using Node24. No application packages are needed.
+The controller suite uses a minimal in-memory DOM fixture; it is not a browser.
+Upload only the six files inside src/ to InfinityFree htdocs. Development tooling
+and all documentation stay outside the public document root.
 
 ## Repository map
 - src/: the public deployable website.
@@ -32,13 +35,20 @@ when the first usable implementation is saved. Upload src/ contents to htdocs.
 
 ## Current status
 Requirements/content/design baseline was committed before code generation.
-Four real Bolt exchanges are saved. The first generated source is frozen.
-Independent testing found a translation/controller initialization defect; the
-43 pure helper checks do not establish UI correctness. Source repairs are pending
-the free Bolt quota, as chosen by the owner. No final release is claimed.
-No teacher checkpoints have occurred, according to the owner on 2 December 2026.
-External-user testing, owner translation review, public hosting and final submission
-have not yet been recorded. Blank template evidence files are not completed work.
+Five completed real Bolt exchanges and one interrupted refactoring attempt are saved.
+The first generated output and the first usable Version5 are frozen separately.
+Bolt Version5 repaired the translation/controller and storage-boundary defects.
+Actual Version6 source changes were exported before the free quota interruption.
+Independent results:43 pure checks,37 static checks,15 controller checks and21
+shared-resolver/contrast checks passed. Actual local browser checks covered three
+languages,375px/1280px layouts, search, menu, selected keyboard actions and console.
+Nineteen executed test records are in docs/tests.csv. They do not establish hosted
+or human acceptance. The interrupted sixth AI stage still needs completion in Bolt.
+
+No final release is claimed. No teacher checkpoints have occurred, according to
+the owner on2 December2026. Owner translation review, testing by another person,
+portfolio upload and final submission are not recorded. The owner will fill the
+mandatory MS Forms personally once final values and submission.json are ready.
 
 The public repository must contain no secrets or private data, including history.
 All hosting platforms, public URLs and fetched assets must use HTTPS.

@@ -1,0 +1,85 @@
+{
+  "ranAt": "2026-12-03T06:02:13.649Z",
+  "node": "v24.22.3",
+  "method": "Actual scripts executed with an in-memory DOM contract; not browser/layout/human testing",
+  "source": "/Users/bekzatamantay/Documents/ChatGPT/Software/tsis01/tsis01-24B031646/src",
+  "cases": [
+    {
+      "id": "C-01",
+      "name": "Actual controller boots in default Kazakh",
+      "pass": true
+    },
+    {
+      "id": "C-02",
+      "name": "Default metadata and profile are rendered",
+      "pass": true
+    },
+    {
+      "id": "C-03",
+      "name": "English button updates complete controller outputs",
+      "pass": true
+    },
+    {
+      "id": "C-04",
+      "name": "Russian button updates labels and profile",
+      "pass": true
+    },
+    {
+      "id": "C-05",
+      "name": "Saved valid language is applied to real controller",
+      "pass": true
+    },
+    {
+      "id": "C-06",
+      "name": "Unsupported saved language uses valid fallback",
+      "pass": true
+    },
+    {
+      "id": "C-07",
+      "name": "Throwing localStorage getter cannot break startup",
+      "pass": true
+    },
+    {
+      "id": "C-08",
+      "name": "Denied getItem still gives usable default content",
+      "pass": true
+    },
+    {
+      "id": "C-09",
+      "name": "Denied setItem does not break language switching",
+      "pass": true
+    },
+    {
+      "id": "C-10",
+      "name": "Input event reaches search and localized count",
+      "pass": true
+    },
+    {
+      "id": "C-11",
+      "name": "Literal no-result query and clear control work",
+      "pass": true
+    },
+    {
+      "id": "C-12",
+      "name": "Menu state changes and Escape closes it",
+      "pass": true
+    },
+    {
+      "id": "C-13",
+      "name": "Open menu retains translated close label after language changes",
+      "pass": true
+    },
+    {
+      "id": "C-14",
+      "name": "Search form submit prevents navigation",
+      "pass": true
+    },
+    {
+      "id": "C-15",
+      "name": "Navigation link closes actual controller menu",
+      "pass": true
+    }
+  ],
+  "passed": 15,
+  "failed": 0
+}

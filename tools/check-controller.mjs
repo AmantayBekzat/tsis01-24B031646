@@ -27,6 +27,7 @@ class Element {
 
 function setup(mode='normal',stored=null){
  const ids=Object.fromEntries(['site-nav','subject-list','subject-status','interest-list','project-tech','subject-query','subject-clear'].map(id=>[id,new Element({id})]));
+ const form=new Element();
  const root=new Element({lang:'kk'}),meta=new Element({content:'initial metadata'});
  const menu=new Element({'aria-expanded':'false','data-i18n-aria-label':'menu.open'});
  const langs=['kk','ru','en'].map(lang=>new Element({'data-lang':lang,'aria-pressed':String(lang==='kk')}));
@@ -36,7 +37,7 @@ function setup(mode='normal',stored=null){
  const label=new Element({'data-i18n':'subjects.searchLabel'});
  const events={};
  const document={documentElement:root,title:'initial title',activeElement:null,
-  querySelector:selector=>selector==='.menu-toggle'?menu:selector==='meta[name="description"]'?meta:null,
+  querySelector:selector=>selector==='.subject-search'?form:selector==='.menu-toggle'?menu:selector==='meta[name="description"]'?meta:null,
   querySelectorAll:selector=>selector==='.lang-btn'?langs:selector==='[data-i18n]'?[heading,label]:selector==='[data-i18n-text]'?[name,about]:selector==='[data-i18n-placeholder]'?[new Element({'data-i18n-placeholder':'subjects.searchPlaceholder'})]:selector==='[data-i18n-aria-label]'?[menu]:[],
   getElementById:id=>ids[id]||null,
   createElement:()=>new Element(),
@@ -49,7 +50,7 @@ function setup(mode='normal',stored=null){
  Object.defineProperty(window,'localStorage',{get(){if(mode==='getter-throws')throw new Error('storage property denied');return storage;}});
  const context=vm.createContext({window,document,console});
  for(const file of ['content.js','app-core.js','app.js'])vm.runInContext(readFileSync(resolve(source,file),'utf8'),context,{filename:file,timeout:1000});
- return {document,ids,menu,langs,name,about,heading,label,meta,window,events,saved:()=>saved};
+ return {document,ids,menu,form,langs,name,about,heading,label,meta,window,events,saved:()=>saved};
 }
 
 const cases=[];
@@ -66,6 +67,9 @@ check('C-09','Denied setItem does not break language switching',()=>{const x=set
 check('C-10','Input event reaches search and localized count',()=>{const x=setup();x.langs[2].fire('click');x.ids['subject-query'].value='CSCI2104';x.ids['subject-query'].fire('input');assert.equal(x.ids['subject-list'].children.length,1);assert.match(x.ids['subject-list'].textContent,/Databases/);assert.equal(x.ids['subject-status'].textContent,'1 subject found');});
 check('C-11','Literal no-result query and clear control work',()=>{const x=setup();x.langs[2].fire('click');x.ids['subject-query'].value='<script>';x.ids['subject-query'].fire('input');assert.equal(x.ids['subject-list'].children.length,0);assert.match(x.ids['subject-status'].textContent,/No|nothing/i);x.ids['subject-clear'].fire('click');assert.equal(x.ids['subject-query'].value,'');assert.equal(x.ids['subject-list'].children.length,21);assert.equal(x.document.activeElement,x.ids['subject-query']);});
 check('C-12','Menu state changes and Escape closes it',()=>{const x=setup();x.menu.fire('click');assert.equal(x.menu.getAttribute('aria-expanded'),'true');x.events.keydown({key:'Escape'});assert.equal(x.menu.getAttribute('aria-expanded'),'false');assert.equal(x.ids['site-nav'].classList.contains('is-open'),false);assert.notEqual(x.menu.getAttribute('aria-label'),'undefined');});
+check('C-13','Open menu retains translated close label after language changes',()=>{const x=setup();x.menu.fire('click');for(const [index,label] of [[2,'Close menu'],[1,'Закрыть меню'],[0,'Мәзірді жабу']]){x.langs[index].fire('click');assert.equal(x.menu.getAttribute('aria-expanded'),'true');assert.equal(x.menu.getAttribute('aria-label'),label);}});
+check('C-14','Search form submit prevents navigation',()=>{const x=setup();let prevented=false;x.form.fire('submit',{preventDefault(){prevented=true;}});assert.equal(prevented,true);});
+check('C-15','Navigation link closes actual controller menu',()=>{const x=setup();x.menu.fire('click');x.ids['site-nav'].fire('click',{target:{closest:selector=>selector==='a'?{}:null}});assert.equal(x.menu.getAttribute('aria-expanded'),'false');assert.equal(x.ids['site-nav'].classList.contains('is-open'),false);});
 const result={ranAt:new Date().toISOString(),node:process.version,method:'Actual scripts executed with an in-memory DOM contract; not browser/layout/human testing',source,cases,passed:cases.filter(x=>x.pass).length,failed:cases.filter(x=>!x.pass).length};
 if(output)writeFileSync(resolve(project,output),JSON.stringify(result,null,2)+'\n');
 console.log(`${result.passed} passed, ${result.failed} failed`);

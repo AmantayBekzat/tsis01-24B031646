@@ -3,6 +3,7 @@ flowchart LR
     Host --> HTML[index.html: semantic sections and default content]
     HTML --> CSS[styles.css: layout, focus, reduced motion]
     HTML --> App[app.js: language, navigation, search]
-    App --> Content[content.js: public profile and kk/ru/en translations]
+    App --> Core[app-core.js: translation, search, validation helpers]
+    Core --> Content[content.js: public profile and kk/ru/en translations]
     App --> Storage[Guarded localStorage: language only]
     HTML --> GitHub[Approved external GitHub links]

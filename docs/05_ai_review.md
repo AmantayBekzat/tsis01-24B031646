@@ -1,13 +1,5 @@
 # AI workflow and agentic review
 
-## Context given to the agent
-
-## Review findings
-
-| ID | Suggestion | Decision | Reason | Evidence (commit, file, test) |
-| --- | --- | --- | --- | --- |
-| R-01 |  |  |  |  |
-
 ## Actual planning exchange, 2 December 2026
 Bolt Plan mode returned an assessment without writing website code. The exact
 prompt, complete response and evaluation are in ai/exchange-01.md. The visible
@@ -22,7 +14,7 @@ and verified findings; this planning note is not a completed code review.
 
 ## Actual read-only code review and independent evaluation
 The complete Bolt review is preserved in ai/exchange-04.md. This was a completed
-review before the free quota was exhausted. No website repair has been applied.
+review before the free quota was exhausted. Bolt debugging Version 5 applied the selected repairs on 3 December 2026.
 
 | ID | Suggestion | Decision | Reason | Evidence (commit, file, test) |
 | --- | --- | --- | --- | --- |
@@ -34,5 +26,18 @@ review before the free quota was exhausted. No website repair has been applied.
 | R-06 | Grades/GPA could be supplied later for the profile | rejected | The earlier planning suggestion conflicts with the course privacy rule; only course names/codes are publishable | exchange-01 complete response; docs/02_content_privacy.md |
 | R-07 | Static architecture guarantees successful hosting | corrected | Portability is a design property; HTTPS/assets/MIME and public runtime still require actual deployment checks | exchange-01; exchange-04; deployment not yet performed |
 
-Accepted means selected for correction, not already implemented. The owner chose
-to wait for the free Bolt quota on2 December2026. No other agent was authorized.
+R-01, R-02 and R-03 were implemented in Bolt Version 5 and preserved in commit
+618257f. Independent reruns passed 43 pure checks, 37 static checks and all 12
+controller cases. The initial controller run had 0 passed and 12 failed. The real
+local browser then rendered correct kk/ru/en profile, title and counts. These
+results do not imply hosted or human approval. The owner chose to wait for the
+free Bolt quota on 2 December 2026; no alternate agent was used.
+
+A subsequent actual 375 px browser check found the open-menu label regressed
+when changing language. The sixth real Bolt exchange requests centralized menu
+state, a shared translation resolver and focused accessibility/translation polish.
+Its actual source was exported before a quota interruption. Independent checks
+passed43 pure,37 static,15 controller and21 resolver/contrast cases. Actual local
+browser retesting confirmed the menu label correction and375px document width
+in all three languages. Bolt produced no final textual response or refactoring
+log, so exchange-06 remains explicitly interrupted, not claimed complete.
