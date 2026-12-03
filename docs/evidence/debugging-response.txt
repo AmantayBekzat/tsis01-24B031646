@@ -1,0 +1,21 @@
+Starting Iteration 2 repairs: the translation-lookup root cause, storage-property guard, menu label guard, meta-tag removal, plus the controller regression and preview server.
+
+Repairs applied and verified. Full command output is saved in `debugging-output.txt`.
+
+**Changed files**
+
+- `app.js` — `t(path, lang)` now resolves UI keys inside `content.ui[lang]` and `profile.*` paths against language-keyed profile objects (covering name, about, major/school, project context, future). All visible copy, title/description, and count templates now follow the selected language. Storage access is wrapped in `safeStorage()` so a throwing `window.localStorage` property getter cannot break startup; menu/search aria-labels use the same `typeof string` guard as other text, never `"undefined"`.
+- `index.html` — removed the injected Bolt `og:image` / `twitter:image` meta tags; no external assets remain beyond the two permitted GitHub links.
+- `tools/check-controller.mjs` — the supplied 12-case controller regression, preserved verbatim, run with `--source .` since this project keeps website files at root (the GitHub repo uses `src/`).
+- `package.json` + `tools/bin/serve.cjs` — zero-dependency dev script and a Node built-in static server on port 5173 (0.0.0.0), correct MIME types, path-traversal protection. Development tooling only; not needed in htdocs.
+
+**Actual results**
+
+- `node checks/run-checks.mjs` — 43 passed, 0 failed (original suite, unweakened)
+- `node checks/verify-static.mjs` — 37 passed, 0 failed (the previous 1 failure — the bolt.new meta — is now resolved)
+- `node tools/check-controller.mjs --source .` — 12 passed, 0 failed, including the previously failing throwing-storage getter case
+- Server smoke test: all root files return 200 with correct MIME types; traversal attempt returns 404; missing file returns 404. The dev script was verified via a direct Node invocation because this shell cannot hold a long-lived server open.
+
+**Remaining limits**
+
+No real browser session, owner translation review, other-person testing, or teacher check has occurred — the controller test is an in-memory DOM contract, not a browser. Hosted HTTPS behavior on InfinityFree is still unverified until the site is actually uploaded and the live URL checked.

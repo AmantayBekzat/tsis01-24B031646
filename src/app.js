@@ -10,12 +10,17 @@
   var menuToggle = document.querySelector('.menu-toggle');
   var siteNav = document.getElementById('site-nav');
 
+  /* UI keys resolve inside the per-language dictionary; "profile." paths resolve
+     against profile objects whose values are keyed by language. */
   function t(path, lang) {
-    var value = core.lookupPath(content.ui, path);
-    if (value === undefined) {
-      value = core.lookupPath(content.profile, path);
+    if (path.indexOf('profile.') === 0) {
+      var profileValue = core.lookupPath(content.profile, path.slice('profile.'.length));
+      if (profileValue && typeof profileValue === 'object') {
+        return profileValue[lang];
+      }
+      return profileValue;
     }
-    return value;
+    return core.lookupPath(content.ui[lang], path);
   }
 
   function applyText(el, value) {
@@ -137,7 +142,7 @@
     renderSubjects(lang, search ? search.value : '');
 
     if (opts.persist !== false) {
-      core.writeStoredLang(window.localStorage, lang);
+      safeWriteStoredLang(lang);
     }
   }
 
@@ -154,30 +159,40 @@
 
   if (searchInput) {
     searchInput.addEventListener('input', function () {
-      renderSubjects(html.getAttribute('lang') || content.defaultLang, searchInput.value);
+      renderSubjects(currentLang(), searchInput.value);
     });
   }
   if (clearBtn && searchInput) {
     clearBtn.addEventListener('click', function () {
       searchInput.value = '';
       searchInput.focus();
-      renderSubjects(html.getAttribute('lang') || content.defaultLang, '');
+      renderSubjects(currentLang(), '');
     });
   }
 
+  function setAriaLabel(el, value) {
+    if (typeof value === 'string') { el.setAttribute('aria-label', value); }
+  }
+
   /* Mobile menu */
+  function currentLang() {
+    return core.isSupportedLang(content.langs, html.getAttribute('lang'))
+      ? html.getAttribute('lang')
+      : content.defaultLang;
+  }
+
   function closeMenu() {
     if (!siteNav || !menuToggle) { return; }
     siteNav.classList.remove('is-open');
     menuToggle.setAttribute('aria-expanded', 'false');
-    menuToggle.setAttribute('aria-label', t('menu.open', html.getAttribute('lang') || content.defaultLang));
+    setAriaLabel(menuToggle, t('menu.open', currentLang()));
   }
 
   if (menuToggle && siteNav) {
     menuToggle.addEventListener('click', function () {
       var open = siteNav.classList.toggle('is-open');
       menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
-      menuToggle.setAttribute('aria-label', t(open ? 'menu.close' : 'menu.open', html.getAttribute('lang') || content.defaultLang));
+      setAriaLabel(menuToggle, t(open ? 'menu.close' : 'menu.open', currentLang()));
     });
     siteNav.addEventListener('click', function (event) {
       if (event.target && event.target.closest && event.target.closest('a')) {
@@ -189,11 +204,26 @@
     });
   }
 
+  function safeStorage() {
+    try {
+      var storage = window.localStorage; // property getter itself may throw
+      return storage || null;
+    } catch (e) {
+      return null;
+    }
+  }
+
+  function safeGetStoredLang() {
+    var storage = safeStorage();
+    return storage ? core.readStoredLang(storage) : null;
+  }
+
+  function safeWriteStoredLang(lang) {
+    var storage = safeStorage();
+    return storage ? core.writeStoredLang(storage, lang) : false;
+  }
+
   /* Initial language: saved value if valid, otherwise default */
-  var initial = core.resolveLang(
-    content.langs,
-    content.defaultLang,
-    core.readStoredLang(window.localStorage)
-  );
+  var initial = core.resolveLang(content.langs, content.defaultLang, safeGetStoredLang());
   applyLang(initial, { persist: false });
 })();

@@ -1,0 +1,1 @@
+First usable Bolt output: Version 5, exported 3 December 2026. Actual local browser verified selected-language profile/title/count in kk/ru/en. Original43 pure checks,37 static and12 controller checks passed independently. Minor menu-label/mobile layout/translation polish remained and was sent to actual Bolt refactoring stage6. Not a hosted release or human approval.
