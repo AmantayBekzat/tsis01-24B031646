@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Бекзат Амантай — жеке парақ</title>
+  <meta name="description" content="Бекзат Амантайдың жеке парағы: Ақпараттық жүйелер мамандығы, оқу пәндері, жобалар мен байланыс.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">Негізгі мазмұнға өту</a>
+
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="#intro" data-testid="brand" data-brand-link aria-label="Бекзат Амантай">
+        <span class="monogram" aria-hidden="true">БА</span>
+        <span class="brand-name" data-i18n-text="profile.name">Бекзат Амантай</span>
+      </a>
+      <button class="menu-toggle" type="button" data-testid="menu" aria-expanded="false" aria-controls="site-nav" data-i18n-aria-label="menu.open" aria-label="Мәзірді ашу">
+        <span class="menu-icon" aria-hidden="true"></span>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Негізгі навигация" data-i18n-aria-label="menu.label">
+        <ul class="nav-list">
+          <li><a href="#intro" data-i18n="nav.intro">Кіріспе</a></li>
+          <li><a href="#education" data-i18n="nav.education">Білім</a></li>
+          <li><a href="#subjects" data-i18n="nav.subjects">Пәндер</a></li>
+          <li><a href="#activities" data-i18n="nav.activities">Қызығушылықтар</a></li>
+          <li><a href="#projects" data-i18n="nav.projects">Жобалар</a></li>
+          <li><a href="#plans" data-i18n="nav.plans">Жоспарлар</a></li>
+          <li><a href="#contact" data-i18n="nav.contact">Байланыс</a></li>
+          <li><a href="#privacy" data-i18n="nav.privacy">Құпиялық</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="wrap lang-row">
+      <div class="lang-group" role="group" data-i18n-aria-label="langGroupLabel" aria-label="Тілді таңдау">
+        <button type="button" class="lang-btn" data-testid="lang-kk" data-lang="kk" aria-pressed="true">Қазақша</button>
+        <button type="button" class="lang-btn" data-testid="lang-ru" data-lang="ru" aria-pressed="false">Русский</button>
+        <button type="button" class="lang-btn" data-testid="lang-en" data-lang="en" aria-pressed="false">English</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="intro" class="section hero" data-section="intro" aria-labelledby="intro-heading">
+      <div class="wrap hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow" data-i18n="intro.greeting">Сәлеметсіз бе, мен</p>
+          <h1 id="intro-heading" data-i18n-text="profile.name">Бекзат Амантай</h1>
+          <p class="hero-role" data-i18n="intro.role">Ақпараттық жүйелер студенті</p>
+          <p class="hero-about" data-i18n-text="profile.about">Мен ҚБТУ-да «Ақпараттық жүйелер» мамандығы бойынша үшінші курста оқимын.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects" data-i18n="intro.cta.projects">Жобаны көру</a>
+            <a class="btn btn-ghost" href="#contact" data-i18n="intro.cta.contact">Байланыс</a>
+          </div>
+          <p class="hero-note" data-i18n="intro.learning">Қазір машиналық оқытуды үйреніп жүрмін.</p>
+        </div>
+        <aside class="hero-side" data-testid="skills-aside" data-i18n-aria-label="intro.skillsLabel" aria-label="Технологиялар">
+          <div class="skills-panel">
+            <h2 class="panel-title" data-i18n="intro.skillsLabel">Технологиялар</h2>
+            <ul class="skills-list" id="skills-list">
+              <li class="skill-chip">Python</li>
+              <li class="skill-chip">SQL</li>
+              <li class="skill-chip">C++</li>
+              <li class="skill-chip">Java</li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="education" class="section" data-section="education" aria-labelledby="education-heading">
+      <div class="wrap">
+        <h2 id="education-heading" class="section-heading" data-i18n="education.heading">Білім</h2>
+        <div class="education-grid">
+          <article class="edu-card">
+            <p class="edu-kind" data-i18n="education.university">ҚБТУ (KBTU)</p>
+            <h3 data-i18n-text="profile.education.major">Ақпараттық жүйелер</h3>
+            <p data-i18n="education.year">3-курс</p>
+          </article>
+          <article class="edu-card edu-card-alt">
+            <p class="edu-kind" data-i18n="education.schoolHeading">Мектеп</p>
+            <h3 data-i18n-text="profile.education.school">Мұқағали Мақатаев атындағы №140 гимназия, Алматы</h3>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="subjects" class="section section-tinted" data-section="subjects" aria-labelledby="subjects-heading">
+      <div class="wrap">
+        <h2 id="subjects-heading" class="section-heading" data-i18n="subjects.heading">Пәндер</h2>
+        <p class="section-intro" data-i18n="subjects.intro">Оқыған пәндердің кодтары мен атаулары.</p>
+        <form class="subject-search" data-testid="subject-search" role="search">
+          <div class="search-field">
+            <label class="search-label" for="subject-query" data-i18n="subjects.searchLabel">Пән бойынша іздеу</label>
+            <div class="search-controls">
+              <input type="search" id="subject-query" data-testid="subject-query" data-i18n-placeholder="subjects.searchPlaceholder" placeholder="Код немесе атау" autocomplete="off">
+              <button type="button" class="btn btn-ghost" id="subject-clear" data-testid="subject-clear" data-i18n="subjects.clear" data-i18n-aria-label="subjects.clearLabel" aria-label="Іздеу сұрауын тазалау">Тазалау</button>
+            </div>
+          </div>
+          <p class="search-status" id="subject-status" data-testid="subject-status" role="status" aria-live="polite"></p>
+        </form>
+        <ul class="subject-list" id="subject-list" data-testid="subject-list" data-i18n-aria-label="subjects.listLabel" aria-label="Пән тізімі"></ul>
+      </div>
+    </section>
+
+    <section id="activities" class="section" data-section="activities" aria-labelledby="activities-heading">
+      <div class="wrap">
+        <h2 id="activities-heading" class="section-heading" data-i18n="activities.heading">Қызығушылықтар</h2>
+        <p class="section-intro" data-i18n="activities.intro">Сабақтан тыс уақытта не істеймін.</p>
+        <ul class="interest-list" id="interest-list"></ul>
+      </div>
+    </section>
+
+    <section id="projects" class="section section-tinted" data-section="projects" aria-labelledby="projects-heading">
+      <div class="wrap">
+        <h2 id="projects-heading" class="section-heading" data-i18n="projects.heading">Жобалар</h2>
+        <article class="project-panel">
+          <div class="project-head">
+            <h3 class="project-title">University System</h3>
+            <p class="project-badge" data-i18n="projects.team">Топтық жоба</p>
+          </div>
+          <p class="project-context" data-i18n-text="profile.project.context">Объектіге бағытталған программалау бойынша топтық оқу жобасы.</p>
+          <div class="project-artifacts">
+            <h4 class="panel-title" data-i18n="profile.project.artifacts.heading">Репозиторийден расталған</h4>
+            <ul class="artifact-list" id="artifact-list"></ul>
+          </div>
+          <div class="project-meta">
+            <p class="project-tech"><span data-i18n="projects.techLabel">Технология</span>: <span id="project-tech">Java</span></p>
+            <a class="btn btn-primary" href="https://github.com/AmantayBekzat/OOP-Project" rel="noopener noreferrer" data-i18n="projects.link">Репозиторийді көру (GitHub)</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="plans" class="section" data-section="plans" aria-labelledby="plans-heading">
+      <div class="wrap plans-wrap">
+        <h2 id="plans-heading" class="section-heading" data-i18n="plans.heading">Жоспарлар</h2>
+        <p class="section-intro" data-i18n="plans.intro">Бұл — болашаққа арналған жоспарлар, әлі аяқталған жұмыстар емес.</p>
+        <p class="plans-text" data-i18n-text="profile.future">Машиналық оқыту бағытында дамығым келеді.</p>
+        <ol class="plan-list" id="plan-list"></ol>
+      </div>
+    </section>
+
+    <section id="contact" class="section section-tinted" data-section="contact" aria-labelledby="contact-heading">
+      <div class="wrap">
+        <h2 id="contact-heading" class="section-heading" data-i18n="contact.heading">Байланыс</h2>
+        <p class="section-intro" data-i18n="contact.intro">Университеттік жобалар немесе машиналық оқытуды үйрену туралы сөйлесуге әрқашан қуаныштымын.</p>
+        <div class="contact-links" id="contact-links">
+          <a class="contact-card contact-card-mail" data-testid="contact-email" href="mailto:amantaybekzat07@gmail.com">
+            <span class="contact-kind" data-i18n="contact.emailLabel">Электрондық пошта</span>
+            <span class="contact-value">amantaybekzat07@gmail.com</span>
+          </a>
+          <a class="contact-card" data-testid="contact-github" href="https://github.com/AmantayBekzat" rel="noopener noreferrer">
+            <span class="contact-kind" data-i18n="contact.githubLabel">GitHub профилі</span>
+            <span class="contact-value">github.com/AmantayBekzat</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="privacy" class="section" data-section="privacy" aria-labelledby="privacy-heading">
+      <div class="wrap">
+        <h2 id="privacy-heading" class="section-heading" data-i18n="privacy.heading">Құпиялық</h2>
+        <p data-i18n="privacy.body">Бұл парақта тек ашық профиль ақпараты көрсетілген.</p>
+        <p data-i18n="privacy.githubNote">GitHub сайтына өту кезінде сол платформаның өз ережелері қолданылады.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p data-i18n="footer">Жеке парақ.</p>
+    </div>
+  </footer>
+
+  <script src="content.js"></script>
+  <script src="app-core.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

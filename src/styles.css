@@ -1,14 +1,14 @@
 :root {
-  --bg: #eef2f7;
+  --bg: #faf8f4;
   --surface: #ffffff;
-  --surface-tint: #f6f9fc;
-  --ink: #16243b;
+  --surface-tint: #f3f0e9;
+  --ink: #1a2740;
   --ink-soft: #46587a;
-  --ink-faint: #566789; /* 5.0:1 on --bg, 5.4:1 on --surface-tint, 5.7:1 on white */
+  --ink-faint: #566789; /* 5.3:1 on --bg, 4.9:1 on --surface-tint, 5.7:1 on white */
   --accent: #1d5fd6;
   --accent-ink: #174a9e;
-  --accent-wash: #dfe9fb;
-  --border: #d7e0ec;
+  --accent-wash: #e3ecfa;
+  --border: #e0dbd0;
   --focus: #0f3d8f;
   --radius: 14px;
   --wrap: 68rem;
@@ -423,6 +423,80 @@ a { color: var(--accent); }
   font-weight: 600;
 }
 
+.contact-links {
+  display: grid;
+  gap: 0.9rem;
+  max-width: 34rem;
+}
+.contact-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--accent);
+  border-radius: 10px;
+  padding: 0.9rem 1.2rem;
+  text-decoration: none;
+  color: var(--ink);
+  overflow-wrap: anywhere;
+}
+.contact-card:hover { background: var(--accent-wash); }
+.contact-kind {
+  font-size: 0.8rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+}
+.contact-value {
+  font-weight: 600;
+  color: var(--accent-ink);
+}
+
+/* Subject grid: scannable two-column table-like layout on desktop */
+.subject-list {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: 0.6rem;
+  grid-template-columns: 1fr;
+}
+
+/* Plans */
+.plan-list {
+  margin: 1.25rem 0 0;
+  padding: 0 0 0 1.25rem;
+  max-width: 40rem;
+}
+.plan-item {
+  font-size: 1.05rem;
+  color: var(--ink);
+  padding: 0.4rem 0;
+}
+.artifact-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 0.6rem;
+}
+.artifact-item {
+  background: var(--surface-tint);
+  border-radius: 10px;
+  padding: 0.7rem 1rem;
+  color: var(--ink-soft);
+  font-size: 0.98rem;
+}
+.project-artifacts { margin-bottom: 1.5rem; }
+.hero-note {
+  margin-top: 1.25rem;
+  padding: 0.6rem 1rem;
+  background: var(--accent-wash);
+  color: var(--accent-ink);
+  border-radius: 10px;
+  display: inline-block;
+}
+
 /* Footer */
 .site-footer {
   padding: 2rem 0 2.5rem;
@@ -432,6 +506,8 @@ a { color: var(--accent); }
 
 /* Desktop */
 @media (min-width: 48rem) {
+  .subject-list { grid-template-columns: 1fr 1fr; gap: 0.75rem 1rem; }
+  .contact-links { grid-template-columns: 1fr 1fr; max-width: none; }
   .menu-toggle { display: none; }
   .site-nav { display: block; }
   .site-nav.is-open { grid-column: auto; }

@@ -5,7 +5,7 @@ FR-03,FR,,Preserve current section context when the visitor changes language.,hi
 FR-04,FR,,Provide usable desktop navigation and an operable mobile menu.,high,1
 FR-05,FR,,Filter completed subjects locally by code or translated name and allow resetting the filter.,high,1
 FR-06,FR,,Describe the Java University System project using verified facts and publish only usable project links.,high,1
-FR-07,FR,,Provide the approved public GitHub contact without collecting personal contact data.,high,1
+FR-07,FR,,Provide the approved public GitHub and email links without collecting visitor contact data.,high,2
 FR-08,FR,,Present a short privacy statement and omit private academic/personal data.,high,1
 FR-09,FR,,Recover from invalid or unavailable browser language storage without breaking the page.,high,1
 FR-10,FR,,Present ML as current learning and a future direction without invented awards or proficiency scores.,high,1
@@ -23,7 +23,7 @@ US-02,US,FR-02,As a visitor I want my preferred language so I can read and opera
 US-03,US,FR-04,As a mobile or keyboard visitor I want usable navigation so I can reach all sections.,high,1
 US-04,US,FR-05,As a visitor I want to find a subject by code/name so I can explore the course portfolio.,high,1
 US-05,US,FR-06,As a visitor I want an accurate project description and usable link so I can inspect the work.,high,1
-US-06,US,FR-07,As a visitor I want a clear GitHub contact so I can reach the approved professional profile.,high,1
+US-06,US,FR-07,As a visitor I want clear GitHub and email contacts so I can inspect the profile or open a message addressed to the owner.,high,2
 US-07,US,FR-08,As the owner I want controlled public content so private academic/personal data is not published.,high,1
 US-08,US,FR-09,As a visitor I want the static page to recover from preference errors so I can keep browsing.,high,1
 AC-01,AC,US-01,"Given the loaded home page, When I browse the profile, Then all eight marked content sections and accurate education/ML-learning information are available.",high,1
@@ -39,6 +39,6 @@ AC-10,AC,US-03,"Given a 375 px viewport, When I visit each section in all three 
 AC-11,AC,US-03,"Given a desktop viewport, When I browse all sections and switch language, Then content remains readable with no overlaps or missing controls.",high,2
 AC-12,AC,US-08,"Given unsupported saved language or unavailable localStorage, When I load/switch language, Then a valid fallback or selected language renders without an uncaught failure.",high,2
 AC-13,AC,US-08,"Given the released public URL, When I open the site and its essential assets/links, Then HTTPS and the hosted functions work in the actual environment.",high,2
-AC-14,AC,US-06,"Given the contact section, When I follow its link, Then I reach the approved AmantayBekzat GitHub profile without a personal-data form.",high,1
+AC-14,AC,US-06,"Given the contact section, When I follow GitHub or the email link, Then I reach the approved GitHub profile or open a draft addressed to amantaybekzat07@gmail.com without a personal-data form.",high,2
 AC-15,AC,US-02,"Given all three translation drafts, When the owner reviews them, Then actual feedback and corrections are recorded before claiming owner approval.",high,2
 AC-16,AC,US-01,"Given a usable prototype, When at least one other person performs the recorded tasks, Then real observations, defects and corrections are recorded.",high,2

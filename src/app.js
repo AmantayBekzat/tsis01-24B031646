@@ -90,6 +90,31 @@
     if (tech) {
       applyText(tech, (content.profile.project.technology || []).join(', '));
     }
+
+    var artifacts = document.getElementById('artifact-list');
+    if (artifacts) {
+      var artifactData = content.profile.project.artifacts || {};
+      artifacts.textContent = '';
+      ['consoleApp', 'useCase', 'classDiagram'].forEach(function (key) {
+        var item = artifactData[key];
+        if (!item) { return; }
+        var li = document.createElement('li');
+        li.className = 'artifact-item';
+        applyText(li, item[lang] || '');
+        artifacts.appendChild(li);
+      });
+    }
+
+    var plans = document.getElementById('plan-list');
+    if (plans) {
+      plans.textContent = '';
+      (content.profile.learningPlan || []).forEach(function (step) {
+        var li = document.createElement('li');
+        li.className = 'plan-item';
+        applyText(li, step[lang] || '');
+        plans.appendChild(li);
+      });
+    }
   }
 
   function applyLang(lang, options) {

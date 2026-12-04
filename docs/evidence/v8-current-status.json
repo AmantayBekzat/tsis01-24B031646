@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-04",
+  "localSource": "Actual Bolt Version8 six files",
+  "uploaded": true,
+  "completeFreshHostedVerification": false,
+  "localAutomatedPassed": {
+    "pure": 43,
+    "static": 37,
+    "controller": 18,
+    "resolverContrast": 21,
+    "bindings": 159
+  },
+  "originalBoltAdditionalTests": {
+    "passed": 7,
+    "failed": 1,
+    "reason": "Child-click fixture does not bubble events or implement closest; actual independent/controller browser delegation passes."
+  },
+  "localBrowser": "KK/RU/EN,1280px/375px, no overflow, new lists and exact mailto rendered.",
+  "knownIssues": [
+    "English brand accessible name remains Kazakh.",
+    "Existing public browser still shows old cached styles/scripts with new markup.",
+    "External mail-client launch blocked by browser policy."
+  ],
+  "humanReview": "New copy/design not yet reviewed; prior owner/friend feedback coversVersion6.",
+  "release": "No final v1.0, no new push, MS Forms owner-submitted."
+}

@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "method": "Independent source/helper and calculated WCAG contrast checks; not a browser or human review",
   "results": [
     {
@@ -75,11 +75,11 @@
       "pass": true
     },
     {
-      "name": "muted text contrast on #eef2f7",
+      "name": "muted text contrast on #faf8f4",
       "pass": true
     },
     {
-      "name": "muted text contrast on #f6f9fc",
+      "name": "muted text contrast on #f3f0e9",
       "pass": true
     },
     {
@@ -90,13 +90,13 @@
   "contrast": [
     {
       "text": "#566789",
-      "background": "#eef2f7",
-      "ratio": 5.0525528987742785
+      "background": "#faf8f4",
+      "ratio": 5.355156307636904
     },
     {
       "text": "#566789",
-      "background": "#f6f9fc",
-      "ratio": 5.375822621388535
+      "background": "#f3f0e9",
+      "ratio": 4.990949159197753
     },
     {
       "text": "#566789",

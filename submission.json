@@ -14,11 +14,12 @@
   ],
   "has_auth": false,
   "known_limitations": [
-    "Working deployed prototype; final v1.0 tag and final package are not yet complete.",
-    "Five Bolt AI stages are complete. Stage6 source edits were saved and independently checked, but Bolt stopped before its final response and verification log when the free quota was exhausted.",
-    "No teacher supervision checkpoints have been conducted yet, according to the owner.",
-    "New local source/evidence commits await publication after a GitHub push permission request was declined.",
-    "Owner and friend reviewed deployedVersion6; the requested design/content improvement is still pending and will need affected reviews/tests.",
-    "Version7 content-only update is staged locally; the public site still hasVersion6 because the hosting file-manager session expired during upload."
+    "Working prototype; final v1.0 tag and synchronized final package are not yet complete.",
+    "Eight real Bolt exchanges saved: five completed and three interrupted; all available responses preserved.",
+    "No teacher supervision checkpoints have been conducted according to the owner.",
+    "Local source/evidence commits await publication after a GitHub push permission request was declined.",
+    "Owner/friend review covers Version6; expanded Version8 copy/design needs affected review.",
+    "Version8 files uploaded on4 December; initial public browser shows mixed new markup and old cached assets. Final hosted verification pending.",
+    "English brand accessible name still uses Kazakh. Exact mailto recipient verified; external mail-client launch blocked by browser policy."
   ]
 }

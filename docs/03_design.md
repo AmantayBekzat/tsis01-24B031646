@@ -47,3 +47,10 @@ stays outside src and is never uploaded to htdocs. The original wireframes.txt
 remains the pre-implementation planning record; later visual wireframes, if added,
 are refinements rather than fabricated earlier evidence.
 
+
+## Version8 implementation revision
+Bolt supplied the warm #faf8f4/#f3f0e9 surfaces, navy text, restrained-blue
+links, desktop two-column course grid, single mobile column, artifact panels,
+numbered future steps and two contact cards. Added email uses mailto only; no
+visitor data is collected or sent through application code. Expanded copy uses
+confirmed education/coursework and verified team-project artifact types.

@@ -1,19 +1,50 @@
 {
-  "date": "2026-12-03",
-  "url": "https://bekzat-amantay.freedev.app/",
+  "date": "2026-12-04",
+  "source": "Actual Bolt Version8 export",
+  "boltProject": "https://bolt.new/~/sb1-zt7dbhm2",
+  "exportZipSHA256": "28707e3bb85458f1ccad5edc620e22c8bd446cdca89ed3c5140b2316af76da0a",
+  "files": [
+    {
+      "path": "index.html",
+      "bytes": 11346,
+      "sha256": "0e843098b238c5c2cac894e6c19ff7de0d1898c214b712bb9a4713e32796d284"
+    },
+    {
+      "path": "styles.css",
+      "bytes": 11204,
+      "sha256": "7e1e6ec8d19f0773cea327cd566e105635c2a26213b264580097598fcb5428d0"
+    },
+    {
+      "path": "content.js",
+      "bytes": 23270,
+      "sha256": "f1667aed8a6f65e35b89c518344b021cc976e72c0046070047d5b2cfee63ed06"
+    },
+    {
+      "path": "app-core.js",
+      "bytes": 3195,
+      "sha256": "49a5d844e9caca2c7969fa1153fa38ccea32b71252cc04abfabbf5bd9cce2986"
+    },
+    {
+      "path": "app.js",
+      "bytes": 9001,
+      "sha256": "5ed396e2b4cf985c9f7bfa0eb9fda8398da734617eff1f08d47d07bc23f7f44f"
+    },
+    {
+      "path": "favicon.svg",
+      "bytes": 257,
+      "sha256": "c5a0462f5dfdc6bacef18f35fd1f3a027c43bee6160c0d4411ca428a5f6bc665"
+    }
+  ],
+  "status": "Actual files uploaded through authenticated InfinityFree file manager; latest complete hosted-version verification pending because browser shows mixed cached assets.",
+  "limits": [
+    "Bolt stopped before final report; generated additions test exists but log file absent.",
+    "Brand accessible name is still hardcoded Kazakh; visible brand name translates."
+  ],
+  "site": "https://bekzat-amantay.freedev.app/",
   "hosting": "InfinityFree Free",
-  "method": "Six src files uploaded with actual file chooser through signed-in file manager to htdocs; public root browser verified",
-  "files": {
-    "app-core.js": "49a5d844e9caca2c7969fa1153fa38ccea32b71252cc04abfabbf5bd9cce2986",
-    "index.html": "b26712b8237925af07dc10013d628cc77f4528edc106d2723b6c3ad619a134c3",
-    "styles.css": "6cbe2a7fbbf62ace26c38302967afb60c51284fa82d9d0356e91100449067139",
-    "content.js": "9aa62d005ea0ac100c904193d046833f0a4cee06bf209a9ebf7b1efe36a491b1",
-    "app.js": "3ace2588551c67c5e4de1f16d337c7edf1a5a0e1672831fe448fc39f29aed02a",
-    "favicon.svg": "c5a0462f5dfdc6bacef18f35fd1f3a027c43bee6160c0d4411ca428a5f6bc665"
-  },
-  "public_verified": true,
-  "final_release_created": false,
-  "provider_placeholder_deleted_or_renamed": false,
-  "source_version": "Bolt Version6",
-  "manifest_note": "Only these six website files were uploaded. The empty src/.gitkeep repository scaffold marker was not uploaded and is excluded from this corrected asset manifest."
+  "documentRoot": "htdocs",
+  "credentialsIncluded": false,
+  "observation": "File-manager sizes match all six actual files. Public markup includes exact mailto; initial CSS/scripts still old in existing browser cache.",
+  "mailto": "Exact approved recipient verified; external-client launch blocked by browser policy.",
+  "codeOrigin": "Six deployable files copied verbatim from actual Bolt export; no production code authored outside Bolt."
 }

@@ -1,0 +1,1 @@
+Actual six deployable files and additional test copied verbatim from Bolt Version8, 4 December2026. No source edits outside Bolt. The request saved source before free-quota interruption; no complete final answer or design-contact-output.txt was produced. Brand aria-label remains Kazakh and is tracked, not claimed fixed.

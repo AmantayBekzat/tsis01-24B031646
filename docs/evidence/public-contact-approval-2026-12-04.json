@@ -1,0 +1,9 @@
+{
+  "date": "2026-12-04",
+  "source": "Owner direct message in this conversation",
+  "publicEmail": "amantaybekzat07@gmail.com",
+  "requestedBehavior": "Publish an email contact link that opens a draft with this address as recipient.",
+  "scope": "Public portfolio contact; no message sending, contact form or visitor email collection.",
+  "supersedes": "Prior GitHub-only contact choice.",
+  "implementationStatus": "Implemented in actual Bolt Version8, independently checked and uploaded. Hosted current-version/cache and external mail-client checks remain open."
+}

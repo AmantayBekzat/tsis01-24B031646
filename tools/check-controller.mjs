@@ -25,8 +25,8 @@ class Element {
  fire(type,event={}){return this.events[type]?.({target:this,preventDefault(){},...event});}
 }
 
-function setup(mode='normal',stored=null){
- const ids=Object.fromEntries(['site-nav','subject-list','subject-status','interest-list','project-tech','subject-query','subject-clear'].map(id=>[id,new Element({id})]));
+function setup(mode='normal',stored=null,extraIds=[]){
+ const ids=Object.fromEntries(['site-nav','subject-list','subject-status','interest-list','project-tech','subject-query','subject-clear',...extraIds].map(id=>[id,new Element({id})]));
  const form=new Element();
  const root=new Element({lang:'kk'}),meta=new Element({content:'initial metadata'});
  const menu=new Element({'aria-expanded':'false','data-i18n-aria-label':'menu.open'});
@@ -70,6 +70,10 @@ check('C-12','Menu state changes and Escape closes it',()=>{const x=setup();x.me
 check('C-13','Open menu retains translated close label after language changes',()=>{const x=setup();x.menu.fire('click');for(const [index,label] of [[2,'Close menu'],[1,'Закрыть меню'],[0,'Мәзірді жабу']]){x.langs[index].fire('click');assert.equal(x.menu.getAttribute('aria-expanded'),'true');assert.equal(x.menu.getAttribute('aria-label'),label);}});
 check('C-14','Search form submit prevents navigation',()=>{const x=setup();let prevented=false;x.form.fire('submit',{preventDefault(){prevented=true;}});assert.equal(prevented,true);});
 check('C-15','Navigation link closes actual controller menu',()=>{const x=setup();x.menu.fire('click');x.ids['site-nav'].fire('click',{target:{closest:selector=>selector==='a'?{}:null}});assert.equal(x.menu.getAttribute('aria-expanded'),'false');assert.equal(x.ids['site-nav'].classList.contains('is-open'),false);});
+// New design/content regressions supplement the original fifteen cases unchanged.
+check('C-16','Three project artifacts render and change language',()=>{const x=setup('normal',null,['artifact-list','plan-list']);for(const i of [2,1,0]){x.langs[i].fire('click');const l=['kk','ru','en'][i];const rows=x.ids['artifact-list'].children;assert.equal(rows.length,3);for(const [j,key] of ['consoleApp','useCase','classDiagram'].entries())assert.equal(rows[j].textContent,x.window.PORTFOLIO_CONTENT.profile.project.artifacts[key][l]);}});
+check('C-17','Three future plan rows render and change language',()=>{const x=setup('normal',null,['artifact-list','plan-list']);for(const i of [2,1,0]){x.langs[i].fire('click');const l=['kk','ru','en'][i];const rows=x.ids['plan-list'].children;assert.equal(rows.length,3);rows.forEach((row,j)=>assert.equal(row.textContent,x.window.PORTFOLIO_CONTENT.profile.learningPlan[j][l]));}});
+check('C-18','Exactly approved mailto recipient without a sending form',()=>{const html=readFileSync(resolve(source,'index.html'),'utf8');const targets=[...html.matchAll(/href=["'](mailto:[^"']+)["']/g)].map(m=>m[1]);assert.deepEqual(targets,['mailto:amantaybekzat07@gmail.com']);assert.doesNotMatch(html,/<form[^>]+(?:action=["'](?:https?:|mailto:))/i);});
 const result={ranAt:new Date().toISOString(),node:process.version,method:'Actual scripts executed with an in-memory DOM contract; not browser/layout/human testing',source,cases,passed:cases.filter(x=>x.pass).length,failed:cases.filter(x=>!x.pass).length};
 if(output)writeFileSync(resolve(project,output),JSON.stringify(result,null,2)+'\n');
 console.log(`${result.passed} passed, ${result.failed} failed`);

@@ -88,11 +88,12 @@ check('no external URLs except the two allowed GitHub links', externalHits.lengt
 check('github links are exactly the two permitted ones',
   (html.match(/https:\/\/github\.com\/AmantayBekzat[^"']*/g) || []).every(u =>
     u === 'https://github.com/AmantayBekzat' || u === 'https://github.com/AmantayBekzat/OOP-Project'));
+// Owner explicitly approved the exact public email on 4 December 2026; all other contacts remain excluded.
 // Privacy text legitimately names the excluded categories ("no GPA is published"), so
 // this checks for actual exposure: identifiers/contact channels, and GPA/credits tied to a number.
 const privateRe = /(транскрипт\s+жарияланады|публикуются\s+оценки|publishes\s+grades|@gmail|@mail\.ru|whatsapp|telegram|instagram|\+7\s?\d{3})/i;
-check('no private identifiers / contact channels in deployable files',
-  !Object.values(deployable).some(t => privateRe.test(t)));
+check('no private identifiers / unapproved contact channels in deployable files',
+  !Object.values(deployable).some(t => privateRe.test(t.replaceAll('amantaybekzat07@gmail.com', 'APPROVED_PUBLIC_EMAIL'))));
 const marksRe = /(\b\d{1,3}\s*(балл|кредит|credit)\b)|(\b\d{1,3}\s*(gpa|ажп)\b)|(\b\d\.\d{1,2}\s*(gpa|ажп)\b)|(\b[ABCF]\+?\s*[-–—]?\s*(grade|балл|оценка|белгі)\b)|(\b[gG][pP][aA]\s*[:=]\s*\d)/i;
 const marksCleaned = Object.values(deployable).map(t => t
   .replace(/class="[^"]*"/g, '')

@@ -12,7 +12,7 @@ docs/evidence/public-profile-baseline.json. Translation drafts require owner rev
 | Python, SQL, C++, Java | Owner-supplied list | Public; no fabricated proficiency percentages |
 | University System | Owner: Java OOP course project | Public team project; README verified Java console app and UML diagrams |
 | Sport, music, learning guitar, reading, walking | Owner-supplied interests | Public |
-| GitHub contact | Owner-approved profile | Public; no phone or email |
+| GitHub and email contact | Owner-approved profile; owner explicitly requested public email on 4 December 2026 | Public GitHub and amantaybekzat07@gmail.com; no phone |
 | Awards/certificates | Owner reports no awards | No invented award or certificate content |
 | Photos/icons/assets | No photograph requested; prefer original CSS/SVG and system fonts | Record any actual reused asset in LICENSES.md |
 
@@ -36,7 +36,10 @@ Account security: owner enters passwords/codes; no credentials in project eviden
 Hosting accounts and personal accounts are never handed out as test logins.
 
 ## Contact method
-GitHub only: https://github.com/AmantayBekzat . No contact form or private email.
+Public channels: https://github.com/AmantayBekzat and amantaybekzat07@gmail.com.
+On 4 December 2026 the owner explicitly requested publishing this email with a
+mailto link that opens a draft addressed to him. No message is sent by the site;
+there is no contact form, email backend or collection of visitors' addresses.
 Language preference may be stored locally; no analytics or form-data collection
 is planned. Any platform-level hosting behaviour must be distinguished from app code.
 

@@ -66,12 +66,13 @@
       },
       contact: {
         heading: 'Байланыс',
-        intro: 'Менімен байланысуға болатын жалғыз ашық арна — GitHub.',
+        intro: 'Университеттік жобалар немесе машиналық оқытуды үйрену туралы сөйлесуге әрқашан қуаныштымын.',
+        emailLabel: 'Электрондық пошта',
         githubLabel: 'GitHub профилі'
       },
       privacy: {
         heading: 'Құпиялық',
-        body: 'Бұл парақта тек ашық профиль ақпараты көрсетілген: оқу орны, мамандық, курс, оқыған пәндердің кодтары мен атаулары, оқу жобасы, қызығушылықтар мен GitHub сілтемесі. Бағалар, GPA, кредит саны, студенттік нөмір, жеке байланыс деректері, фотосуреттер мен жетістіктер жарияланбайды. «Тіл таңдау» батырмасы таңдалған тілді тек сіздің құрылғыңызда (localStorage) сақтай алады; парақ басқа деректерді жинаспайды.',
+        body: 'Бұл парақта тек ашық профиль ақпараты көрсетілген: оқу орны, мамандық, курс, оқыған пәндердің кодтары мен атаулары, оқу жобасы, қызығушылықтар, GitHub сілтемесі және иесі жариялауға келісім берген электрондық пошта. Бағалар, GPA, кредит саны, студенттік нөмір, өзге жеке байланыс деректері, фотосуреттер мен жетістіктер жарияланбайды. «Тіл таңдау» батырмасы таңдалған тілді тек сіздің құрылғыңызда (localStorage) сақтай алады; парақ басқа деректерді жинамайды.',
         githubNote: 'GitHub сайтына өту кезінде сол платформаның өз ережелері қолданылады.'
       },
       footer: 'Жеке парақ. Соңғы жаңарту: 2026 жылдың желтоқсаны.',
@@ -136,12 +137,13 @@
       },
       contact: {
         heading: 'Контакт',
-        intro: 'Единственный открытый канал связи — GitHub.',
+        intro: 'Всегда рад обсудить университетские проекты и изучение машинного обучения.',
+        emailLabel: 'Электронная почта',
         githubLabel: 'Профиль на GitHub'
       },
       privacy: {
         heading: 'Приватность',
-        body: 'На этой странице приведены только сведения из открытого профиля: учебное заведение, специальность, курс, коды и названия предметов, учебный проект, интересы и ссылка на GitHub. Оценки, GPA, кредиты, номер студента, личные контакты, фотография и награды не публикуются. Кнопка выбора языка может сохранить выбранный язык только в вашем устройстве (localStorage); страница не собирает другие данные.',
+        body: 'На этой странице приведены только сведения из открытого профиля: учебное заведение, специальность, курс, коды и названия предметов, учебный проект, интересы, ссылка на GitHub и адрес электронной почты, публикацию которого подтвердил владелец. Оценки, GPA, кредиты, номер студента, прочие личные контакты, фотография и награды не публикуются. Кнопка выбора языка может сохранить выбранный язык только в вашем устройстве (localStorage); страница не собирает другие данные.',
         githubNote: 'При переходе на GitHub действуют правила самой этой платформы.'
       },
       footer: 'Личная страница. Последнее обновление: декабрь 2026 года.',
@@ -206,12 +208,13 @@
       },
       contact: {
         heading: 'Contact',
-        intro: 'The only public channel to reach me is GitHub.',
+        intro: 'I am glad to discuss university projects and learning machine learning.',
+        emailLabel: 'Email',
         githubLabel: 'GitHub profile'
       },
       privacy: {
         heading: 'Privacy',
-        body: 'This page shows only public profile information: my university, major, year of study, course codes and names, a study project, interests and a GitHub link. No grades, GPA, credit totals, student ID, private contacts, photo or awards are published. The language buttons may store the chosen language only on your device (localStorage); the page collects no other data.',
+        body: 'This page shows only public profile information: my university, major, year of study, course codes and names, a study project, interests, a GitHub link, and an email address the owner has approved for publication. No grades, GPA, credit totals, student ID, other private contacts, photo or awards are published. The language buttons may store the chosen language only on your device (localStorage); the page collects no other data.',
         githubNote: 'When you follow the GitHub link, that platform\u2019s own terms apply.'
       },
       footer: 'Personal page. Last updated: December 2026.',
@@ -329,7 +332,8 @@
         en: 'Document my future learning projects'
       }
     ],
-    github: 'https://github.com/AmantayBekzat'
+    github: 'https://github.com/AmantayBekzat',
+    email: 'amantaybekzat07@gmail.com'
   };
 
   window.PORTFOLIO_CONTENT = {

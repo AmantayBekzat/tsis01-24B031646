@@ -73,3 +73,30 @@ and renewal opened the InfinityFree login page. The live website still displays
 Version6. Evidence: staged-content-update-status.json and content-update-local-qa.json.
 Do not label the staged src candidate as an uploaded release until public checks
 prove the new about text actually loaded.
+
+## Version8 design and contact revision,4 December2026
+The actual Bolt export completes the previously empty artifact/plan lists and
+adds the owner-approved email with exact mailto recipient. AGENTS, contact
+requirements and the privacy inventory now permit that exact public address;
+no other private contact is allowed. Independent checks pass43 pure,37 static,
+18 controller,21 resolver/actual warm-palette contrast and159 bindings.
+
+Actual local browser checks at1280px and375px cover all3 languages:21 subjects,
+3 artifacts,3 future steps, localized contact copy and no document overflow.
+Menu language switching retains the close label; choosing a link closes it.
+Known-code/no-result/clear search works; a fresh Kazakh DOM/retest resolves an
+initial immediate0-row read to21 rows and an empty query. Captured console has
+no errors. Images and detailed scope: v8-local-browser-qa.json and v8-local-*.jpg.
+
+The frozen generated additions check needs --source . for Bolt's root layout.
+Seven cases pass; its child-click case fails because its fixture does not bubble
+events or implement closest(). Independent C-15 and real local browser navigation
+verify the actual delegated handler. Do not weaken or misreport the frozen test.
+The English brand accessible name remains Kazakh despite translated visible text.
+This defect and lack of a completed Bolt final report remain recorded.
+
+All six files were uploaded; initial hosted observations show new markup with old
+cached scripts/styles. Fresh hosted verification remains open. The exact email
+href is verified. Browser policy blocks launching the external mail client, so
+no end-to-end email-client result is claimed and no message was sent. Previous
+owner/friend reviews apply toVersion6; obtain review of changed content.

@@ -1,0 +1,11 @@
+All data exists. Now the batched edits: contact email + privacy in all three languages, then rendering and design.
+
+Now the rendering logic for artifacts/plans plus refresh wiring.
+
+Second edit was a no-op duplicate — fine. Now the CSS design refresh (warm palette, stronger sections, contact cards, scannable subject grid) and the privacy check accommodation.
+
+The only match is the owner-approved email. Narrowing the check to allow exactly that address.
+
+The negative lookahead needs to handle the local part correctly — checking my regex logic against the real string.
+
+All suites green. Adding the new regressions (artifacts/plans in all languages, exact mailto) as a separate check file, then running everything for the log.

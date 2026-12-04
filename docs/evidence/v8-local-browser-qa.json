@@ -1,0 +1,133 @@
+{
+  "date": "2026-12-04",
+  "method": "Actual UI interactions and DOM/layout observations in ChatGPT in-app browser; no human approval inferred",
+  "local": [
+    {
+      "artifacts": [
+        "Java консольдік қосымша — терминалде жұмыс істейтін бағдарлама, графикалық интерфейссіз.",
+        "UML қолдану нұсқалары диаграммасы — жүйенің пайдаланушы сценарийлерін көрсететін схема.",
+        "UML кластар диаграммасы — жүйенің кластары мен олардың байланыстарын көрсететін схема."
+      ],
+      "brandAccessible": "Бекзат Амантай",
+      "brandVisible": "Бекзат Амантай",
+      "columns": "516px 516px",
+      "contact": "Байланыс\n\nУниверситеттік жобалар немесе машиналық оқытуды үйрену туралы сөйлесуге әрқашан қуаныштымын.\n\nЭЛЕКТРОНДЫҚ ПОШТА\namantaybekzat07@gmail.com\nGITHUB ПРОФИЛІ\ngithub.com/AmantayBekzat",
+      "lang": "kk",
+      "mailto": "mailto:amantaybekzat07@gmail.com",
+      "overflow": false,
+      "plans": [
+        "Математика мен программалау негіздерін нығайту",
+        "Деректермен шағын практикалық есептер шығарып көру",
+        "Болашақ оқу жобаларын құжаттау"
+      ],
+      "subjects": 21,
+      "title": "Бекзат Амантай — жеке парақ",
+      "width": 1280
+    },
+    {
+      "artifacts": [
+        "Java-консольное приложение — программа, работающая в терминале, без графического интерфейса.",
+        "UML-диаграмма вариантов использования — схема, показывающая сценарии работы пользователя с системой.",
+        "UML-диаграмма классов — схема, показывающая классы системы и связи между ними."
+      ],
+      "brandAccessible": "Бекзат Амантай",
+      "brandVisible": "Бекзат Амантай",
+      "columns": "516px 516px",
+      "contact": "Контакт\n\nВсегда рад обсудить университетские проекты и изучение машинного обучения.\n\nЭЛЕКТРОННАЯ ПОЧТА\namantaybekzat07@gmail.com\nПРОФИЛЬ НА GITHUB\ngithub.com/AmantayBekzat",
+      "lang": "ru",
+      "mailto": "mailto:amantaybekzat07@gmail.com",
+      "overflow": false,
+      "plans": [
+        "Укрепить основы математики и программирования",
+        "Практиковаться на небольших задачах с данными",
+        "Документировать будущие учебные проекты"
+      ],
+      "subjects": 21,
+      "title": "Бекзат Амантай — личная страница",
+      "width": 1280
+    },
+    {
+      "artifacts": [
+        "Java console application — a program that runs in the terminal, without a graphical interface.",
+        "UML use-case diagram — a diagram showing the ways a user interacts with the system.",
+        "UML class diagram — a diagram showing the system’s classes and how they relate."
+      ],
+      "brandAccessible": "Бекзат Амантай",
+      "brandVisible": "Bekzat Amantay",
+      "columns": "516px 516px",
+      "contact": "Contact\n\nI am glad to discuss university projects and learning machine learning.\n\nEMAIL\namantaybekzat07@gmail.com\nGITHUB PROFILE\ngithub.com/AmantayBekzat",
+      "lang": "en",
+      "mailto": "mailto:amantaybekzat07@gmail.com",
+      "overflow": false,
+      "plans": [
+        "Strengthen my mathematics and programming foundations",
+        "Practise with small data problems",
+        "Document my future learning projects"
+      ],
+      "subjects": 21,
+      "title": "Bekzat Amantay — personal page",
+      "width": 1280
+    },
+    {
+      "artifacts": 3,
+      "columns": "335px",
+      "emailWidth": 335,
+      "lang": "kk",
+      "overflow": false,
+      "plans": 3,
+      "subjects": 21,
+      "width": 375
+    },
+    {
+      "artifacts": 3,
+      "columns": "335px",
+      "emailWidth": 335,
+      "lang": "ru",
+      "overflow": false,
+      "plans": 3,
+      "subjects": 21,
+      "width": 375
+    },
+    {
+      "artifacts": 3,
+      "columns": "335px",
+      "emailWidth": 335,
+      "lang": "en",
+      "overflow": false,
+      "plans": 3,
+      "subjects": 21,
+      "width": 375
+    }
+  ],
+  "localSearch": [
+    {
+      "lang": "kk",
+      "found": "CSCI2104\nДеректер базасы",
+      "none": "Ештеңе табылмады. Басқа сұрау енгізіңіз.",
+      "resetCount": 0
+    },
+    {
+      "lang": "ru",
+      "found": "CSCI2104\nБазы данных",
+      "none": "Ничего не найдено. Введите другой запрос.",
+      "resetCount": 21
+    },
+    {
+      "lang": "en",
+      "found": "CSCI2104\nDatabases",
+      "none": "Nothing found. Try a different query.",
+      "resetCount": 21
+    }
+  ],
+  "localMenu": {
+    "translatedClose": "Закрыть меню",
+    "navigationClickClosed": true
+  },
+  "localConsole": [],
+  "kkClearRetest": {
+    "query": null,
+    "count": 21,
+    "status": "21 пән табылды",
+    "note": "Initial immediate count read returned0; after fresh DOM observation actual clear renders21, query empty."
+  }
+}

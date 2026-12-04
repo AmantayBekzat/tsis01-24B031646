@@ -34,5 +34,7 @@ Never commit passwords, tokens, email verification codes, hosting credentials,
 test credentials, raw academic transcripts, marks, GPA, credit totals, phone
 numbers, home addresses, private photographs or personal documents.
 The only public academic fields are subject codes and names provided by the owner.
-Publish only the approved GitHub contact. No fabricated awards or skill scores.
+Publish the approved GitHub profile and, as explicitly requested on 4 December 2026,
+amantaybekzat07@gmail.com with a mailto link. No other private contact details.
+No fabricated awards or skill scores.
 All hosting platforms, public URLs and fetched assets must use HTTPS.
