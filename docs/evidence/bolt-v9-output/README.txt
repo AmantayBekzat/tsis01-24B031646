@@ -1,0 +1,1 @@
+Six deployable files copied verbatim from actual Bolt Version9,5 December2026. No production code authored outside Bolt. Actual complete response and check log saved separately. Contact cards/subtitles, versioned relative asset URLs and brand accessible-name fix.

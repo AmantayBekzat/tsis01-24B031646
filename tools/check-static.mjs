@@ -106,7 +106,7 @@ check('no placeholder claims in deployable files',
   !Object.values(deployable).some(t => placeholderRe.test(t)));
 
 // 6. Local script/style paths suitable for direct htdocs upload
-const srcs = [...html.matchAll(/(?:src|href)="([^"]+)"/g)].map(m => m[1])
+const srcs = [...html.matchAll(/(?:src|href)="([^"]+)"/g)].map(m => m[1].split('?')[0])
   .filter(u => /\.(css|js|svg)$/.test(u));
 check('script/style/icon paths are relative (no leading / or remote)',
   srcs.length > 0 && srcs.every(u => !u.startsWith('/') && !u.startsWith('http')));

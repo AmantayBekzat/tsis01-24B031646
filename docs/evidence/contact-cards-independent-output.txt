@@ -1,0 +1,130 @@
+5 December2026. Independent rerun of actual Version9 source. These are Node/VM/static checks, not browser/human tests.
+Command: node tools/check.mjs
+ok   - UI key coverage (ru)
+ok   - UI key coverage (en)
+ok   - UI values are non-empty strings (kk)
+ok   - profile name present (kk)
+ok   - profile about present (kk)
+ok   - school name present (kk)
+ok   - project context present (kk)
+ok   - future plans present (kk)
+ok   - interests non-empty (kk)
+ok   - UI values are non-empty strings (ru)
+ok   - profile name present (ru)
+ok   - profile about present (ru)
+ok   - school name present (ru)
+ok   - project context present (ru)
+ok   - future plans present (ru)
+ok   - interests non-empty (ru)
+ok   - UI values are non-empty strings (en)
+ok   - profile name present (en)
+ok   - profile about present (en)
+ok   - school name present (en)
+ok   - project context present (en)
+ok   - future plans present (en)
+ok   - interests non-empty (en)
+ok   - 21 unique subject codes
+ok   - all subjects have a kk name
+ok   - all subjects have a ru name
+ok   - all subjects have a en name
+ok   - search by code MAT1245 finds Calculus I
+ok   - search by ru name "Базы данных" finds CSCI2104
+ok   - kk search is case-insensitive
+ok   - en partial name "programming" matches several rows
+ok   - empty query returns all 21 subjects
+ok   - whitespace query returns all 21 subjects
+ok   - no-match query returns empty list
+ok   - regex metacharacters match nothing
+ok   - regex metacharacters match nothing (2)
+ok   - HTML/script query matches nothing
+ok   - invalid stored language falls back to default
+ok   - null stored language falls back to default
+ok   - object-like injected storage value falls back to default
+ok   - valid stored language is honoured
+ok   - count template formats singular
+ok   - count template formats plural
+
+43 passed, 0 failed
+ok   - section intro: id + data-section present
+ok   - section education: id + data-section present
+ok   - section subjects: id + data-section present
+ok   - section activities: id + data-section present
+ok   - section projects: id + data-section present
+ok   - section plans: id + data-section present
+ok   - section contact: id + data-section present
+ok   - section privacy: id + data-section present
+ok   - exactly 8 data-section markers in required order
+ok   - single lang-group with lang-kk/lang-ru/lang-en buttons
+ok   - exactly one occurrence of each lang testid
+ok   - menu testid present with aria-expanded/controls
+ok   - default lang kk: html lang attribute and aria-pressed
+ok   - 21 subjects, all codes distinct
+ok   - UI key parity kk (51 keys)
+ok   - kk: required keys present and non-empty
+ok   - UI key parity ru (51 keys)
+ok   - ru: required keys present and non-empty
+ok   - UI key parity en (51 keys)
+ok   - en: required keys present and non-empty
+ok   - all subjects translated in kk/ru/en
+ok   - no external URLs except the two allowed GitHub links
+ok   - github links are exactly the two permitted ones
+ok   - no private identifiers / unapproved contact channels in deployable files
+ok   - no numeric academic marks or credit/GPA values
+ok   - no placeholder claims in deployable files
+ok   - script/style/icon paths are relative (no leading / or remote)
+ok   - expected local assets referenced
+ok   - html references no remote font or API call
+ok   - project URL present
+ok   - project URL also linked in HTML
+ok   - kk: project described as team work
+ok   - ru: project described as team work
+ok   - en: project described as team work
+ok   - project context mentions Java console + UML diagrams (ru/en/en)
+ok   - literal search safe with .* / <script>
+ok   - MAT1245 found exactly once
+
+37 passed, 0 failed
+PASS C-01 Actual controller boots in default Kazakh
+PASS C-02 Default metadata and profile are rendered
+PASS C-03 English button updates complete controller outputs
+PASS C-04 Russian button updates labels and profile
+PASS C-05 Saved valid language is applied to real controller
+PASS C-06 Unsupported saved language uses valid fallback
+PASS C-07 Throwing localStorage getter cannot break startup
+PASS C-08 Denied getItem still gives usable default content
+PASS C-09 Denied setItem does not break language switching
+PASS C-10 Input event reaches search and localized count
+PASS C-11 Literal no-result query and clear control work
+PASS C-12 Menu state changes and Escape closes it
+PASS C-13 Open menu retains translated close label after language changes
+PASS C-14 Search form submit prevents navigation
+PASS C-15 Navigation link closes actual controller menu
+PASS C-16 Three project artifacts render and change language
+PASS C-17 Three future plan rows render and change language
+PASS C-18 Exactly approved mailto recipient without a sending form
+18 passed, 0 failed
+PASS kk selected UI title
+PASS kk localized profile about
+PASS kk nested school
+PASS kk count object
+PASS ru selected UI title
+PASS ru localized profile about
+PASS ru nested school
+PASS ru count object
+PASS en selected UI title
+PASS en localized profile about
+PASS en nested school
+PASS en count object
+PASS unknown "missing.path"
+PASS unknown "profile.missing.path"
+PASS unknown ""
+PASS unknown "profile.missing"
+PASS unsupported UI language
+PASS unsupported localized profile language
+PASS muted text contrast on #faf8f4
+PASS muted text contrast on #f3f0e9
+PASS muted text contrast on #ffffff
+21 passed, 0 failed
+53 unique bindings, 159 passed, 0 failed
+
+Exit: 0

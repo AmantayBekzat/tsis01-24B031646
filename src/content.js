@@ -66,7 +66,7 @@
       },
       contact: {
         heading: 'Байланыс',
-        intro: 'Университеттік жобалар немесе машиналық оқытуды үйрену туралы сөйлесуге әрқашан қуаныштымын.',
+        intro: 'Байланысу жолдары',
         emailLabel: 'Электрондық пошта',
         githubLabel: 'GitHub профилі'
       },
@@ -137,7 +137,7 @@
       },
       contact: {
         heading: 'Контакт',
-        intro: 'Всегда рад обсудить университетские проекты и изучение машинного обучения.',
+        intro: 'Варианты связи',
         emailLabel: 'Электронная почта',
         githubLabel: 'Профиль на GitHub'
       },
@@ -208,7 +208,7 @@
       },
       contact: {
         heading: 'Contact',
-        intro: 'I am glad to discuss university projects and learning machine learning.',
+        intro: 'Ways to get in touch',
         emailLabel: 'Email',
         githubLabel: 'GitHub profile'
       },

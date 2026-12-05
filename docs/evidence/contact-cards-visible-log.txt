@@ -1,0 +1,53 @@
+Focused final patch to Version8, same portfolio. Do not rebuild or inspect old chat history. No services, purchases or publishing. Read only the relevant current contact/brand/asset lines and batch these changes:
+
+Owner wants two visibly separate contact cells: email and GitHub, with a clear border, internal padding and gap. Use existing .contact-links/.contact-card styles: two columns on desktop, stacked distinct cells on375px. Keep exact mailto:amantaybekzat07@gmail.com and https://github.com/AmantayBekzat, both accessible links.
+Replace contact.intro in all3 dictionaries with exactly KK "Байланысу жолдары", RU "Варианты связи", EN "Ways to get in touch". Match initial HTML fallback to KK. Remove the older GitHub-only or discussion prose from this subtitle. Keep privacy accurate for the approved public email.
+Actual public browser and owner screenshot show new HTML but old cached CSS/content/controller: plain inline contact links, old GitHub-only text, mixed languages and empty new lists. Add matching version query ?v=20261205-contact to stylesheet and all3 script src references in index.html, preserving local relative filenames and static htdocs compatibility. Do not add application dependencies or remote assets. Narrowly adapt verify-static's local-asset matching to ignore query strings, without weakening other assertions.
+Remove the brand's hardcoded Kazakh aria-label so its translated .brand-name supplies the accessible name; preserve aria-hidden monogram. Keep the rest of the site and8 section/lang markers unchanged. Run the existing pure/static/controller checks once, save real output to contact-cards-output.txt, and give a concise final response. No optional tests/features/history reinspection. Existing frozen additions test has a non-bubbling fixture issue; do not run/rewrite it here. Owner confirmed on5Dec that the new design appeared and mail opened with the correct recipient; do not claim he approved all new translations.
+3
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+actions taken
+
+Now the contact-card separation in CSS and the verify-static asset matching fix.
+
+4
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+actions taken
+
+All three suites pass and the log is saved to contact-cards-output.txt.
+
+Changed files
+
+index.html — cache-busting ?v=20261205-contact added to the stylesheet and all three script references (local relative paths kept); contact subtitle fallback now matches the Kazakh "Байланысу жолдары"; removed the brand's hardcoded Kazakh aria-label so the translated name span provides the accessible name, monogram still aria-hidden.
+content.js — contact.intro replaced in all three dictionaries with exactly "Байланысу жолдары" / "Варианты связи" / "Ways to get in touch"; older discussion prose removed. Privacy text unchanged, still accurately covering the one approved public email.
+styles.css — .contact-links is now a grid with a 1rem gap; each .contact-card has a full border, stronger left accent, and 1rem/1.25rem internal padding; two columns on desktop, stacked distinct cells at 375px.
+checks/verify-static.mjs — asset matching now strips a ?query before testing the local path; no other assertions weakened.
+
+Results
+
+node checks/run-checks.mjs → 43 passed, 0 failed; node checks/verify-static.mjs → 37 passed, 0 failed; node tools/check-controller.mjs --source . → 12 passed, 0 failed. All exit 0.
+
+Limits and notes
+
+The frozen checks/verify-additions.mjs was not run or rewritten, per instruction (non-bubbling fixture issue). These are Node checks plus source review, not browser tests; owner confirmed on 5 Dec that the new design and correct mailto recipient work, but has not approved all new translations. No services connected, nothing published.
+
+Update contact cards styling and verification
+Version 9 at Dec 05 1:17 PM

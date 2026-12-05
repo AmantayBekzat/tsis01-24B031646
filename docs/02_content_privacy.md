@@ -43,3 +43,7 @@ there is no contact form, email backend or collection of visitors' addresses.
 Language preference may be stored locally; no analytics or form-data collection
 is planned. Any platform-level hosting behaviour must be distinguished from app code.
 
+
+On5 December the owner confirmed that the mail link opened with his correct
+recipient. This verifies the reported client behavior; no email was sent by the
+assistant and no new personal data or contact form was introduced.

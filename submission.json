@@ -14,12 +14,11 @@
   ],
   "has_auth": false,
   "known_limitations": [
-    "Working prototype; final v1.0 tag and synchronized final package are not yet complete.",
-    "Eight real Bolt exchanges saved: five completed and three interrupted; all available responses preserved.",
+    "Working prototype; final v1.0 tag and synchronized final package not yet complete.",
+    "Nine real Bolt exchanges saved: six completed and three interrupted; all available responses preserved.",
     "No teacher supervision checkpoints have been conducted according to the owner.",
     "Local source/evidence commits await publication after a GitHub push permission request was declined.",
-    "Owner/friend review covers Version6; expanded Version8 copy/design needs affected review.",
-    "Version8 files uploaded on4 December; initial public browser shows mixed new markup and old cached assets. Final hosted verification pending.",
-    "English brand accessible name still uses Kazakh. Exact mailto recipient verified; external mail-client launch blocked by browser policy."
+    "Owner/friend review coversVersion6. Owner confirmed on5Dec that new design appears and email opens with correct recipient, but has not reviewed every revised translation.",
+    "Version9 contact/cache/brand fixes are locally verified. Publication awaits renewed InfinityFree sign-in, followed by fresh hosted verification."
   ]
 }

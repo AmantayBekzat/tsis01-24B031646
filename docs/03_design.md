@@ -54,3 +54,9 @@ links, desktop two-column course grid, single mobile column, artifact panels,
 numbered future steps and two contact cards. Added email uses mailto only; no
 visitor data is collected or sent through application code. Expanded copy uses
 confirmed education/coursework and verified team-project artifact types.
+
+## Owner contact refinement,5 December2026
+Two distinct full-link cells contain email and GitHub. Use two desktop columns
+and one mobile column with explicit borders/gap/padding. Replace discussion text
+with the neutral localized contact subtitle. Version local CSS/scripts together
+to prevent mixed cached translations/layout after static hosting uploads.

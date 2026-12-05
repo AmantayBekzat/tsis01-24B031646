@@ -1,0 +1,223 @@
+{
+  "date": "2026-12-05",
+  "method": "Actual local browser interactions and DOM geometry; no new owner translation approval inferred",
+  "views": [
+    {
+      "artifacts": 3,
+      "assets": [
+        "styles.css?v=20261205-contact",
+        "content.js?v=20261205-contact",
+        "app-core.js?v=20261205-contact",
+        "app.js?v=20261205-contact"
+      ],
+      "brandExplicitLabel": null,
+      "brandVisible": "Бекзат Амантай",
+      "cards": [
+        {
+          "border": "1px",
+          "padding": "16px 20px",
+          "text": "ЭЛЕКТРОНДЫҚ ПОШТА\namantaybekzat07@gmail.com",
+          "width": 516,
+          "x": 116,
+          "y": 3633.5546875
+        },
+        {
+          "border": "1px",
+          "padding": "16px 20px",
+          "text": "GITHUB ПРОФИЛІ\ngithub.com/AmantayBekzat",
+          "width": 516,
+          "x": 648,
+          "y": 3633.5546875
+        }
+      ],
+      "lang": "kk",
+      "mailto": "mailto:amantaybekzat07@gmail.com",
+      "overflow": false,
+      "plans": 3,
+      "subtitle": "Байланысу жолдары",
+      "title": "Бекзат Амантай — жеке парақ",
+      "width": 1280
+    },
+    {
+      "artifacts": 3,
+      "assets": [
+        "styles.css?v=20261205-contact",
+        "content.js?v=20261205-contact",
+        "app-core.js?v=20261205-contact",
+        "app.js?v=20261205-contact"
+      ],
+      "brandExplicitLabel": null,
+      "brandVisible": "Бекзат Амантай",
+      "cards": [
+        {
+          "border": "1px",
+          "padding": "16px 20px",
+          "text": "ЭЛЕКТРОННАЯ ПОЧТА\namantaybekzat07@gmail.com",
+          "width": 516,
+          "x": 116,
+          "y": 3633.5546875
+        },
+        {
+          "border": "1px",
+          "padding": "16px 20px",
+          "text": "ПРОФИЛЬ НА GITHUB\ngithub.com/AmantayBekzat",
+          "width": 516,
+          "x": 648,
+          "y": 3633.5546875
+        }
+      ],
+      "lang": "ru",
+      "mailto": "mailto:amantaybekzat07@gmail.com",
+      "overflow": false,
+      "plans": 3,
+      "subtitle": "Варианты связи",
+      "title": "Бекзат Амантай — личная страница",
+      "width": 1280
+    },
+    {
+      "artifacts": 3,
+      "assets": [
+        "styles.css?v=20261205-contact",
+        "content.js?v=20261205-contact",
+        "app-core.js?v=20261205-contact",
+        "app.js?v=20261205-contact"
+      ],
+      "brandExplicitLabel": null,
+      "brandVisible": "Bekzat Amantay",
+      "cards": [
+        {
+          "border": "1px",
+          "padding": "16px 20px",
+          "text": "EMAIL\namantaybekzat07@gmail.com",
+          "width": 516,
+          "x": 116,
+          "y": 3577.375
+        },
+        {
+          "border": "1px",
+          "padding": "16px 20px",
+          "text": "GITHUB PROFILE\ngithub.com/AmantayBekzat",
+          "width": 516,
+          "x": 648,
+          "y": 3577.375
+        }
+      ],
+      "lang": "en",
+      "mailto": "mailto:amantaybekzat07@gmail.com",
+      "overflow": false,
+      "plans": 3,
+      "subtitle": "Ways to get in touch",
+      "title": "Bekzat Amantay — personal page",
+      "width": 1280
+    },
+    {
+      "artifacts": 3,
+      "assets": [
+        "styles.css?v=20261205-contact",
+        "content.js?v=20261205-contact",
+        "app-core.js?v=20261205-contact",
+        "app.js?v=20261205-contact"
+      ],
+      "brandExplicitLabel": null,
+      "brandVisible": "Бекзат Амантай",
+      "cards": [
+        {
+          "border": "1px",
+          "padding": "16px 20px",
+          "text": "ЭЛЕКТРОНДЫҚ ПОШТА\namantaybekzat07@gmail.com",
+          "width": 335,
+          "x": 20,
+          "y": 5555.1953125
+        },
+        {
+          "border": "1px",
+          "padding": "16px 20px",
+          "text": "GITHUB ПРОФИЛІ\ngithub.com/AmantayBekzat",
+          "width": 335,
+          "x": 20,
+          "y": 5656.0546875
+        }
+      ],
+      "lang": "kk",
+      "mailto": "mailto:amantaybekzat07@gmail.com",
+      "overflow": false,
+      "plans": 3,
+      "subtitle": "Байланысу жолдары",
+      "title": "Бекзат Амантай — жеке парақ",
+      "width": 375
+    },
+    {
+      "artifacts": 3,
+      "assets": [
+        "styles.css?v=20261205-contact",
+        "content.js?v=20261205-contact",
+        "app-core.js?v=20261205-contact",
+        "app.js?v=20261205-contact"
+      ],
+      "brandExplicitLabel": null,
+      "brandVisible": "Бекзат Амантай",
+      "cards": [
+        {
+          "border": "1px",
+          "padding": "16px 20px",
+          "text": "ЭЛЕКТРОННАЯ ПОЧТА\namantaybekzat07@gmail.com",
+          "width": 335,
+          "x": 20,
+          "y": 5532.28125
+        },
+        {
+          "border": "1px",
+          "padding": "16px 20px",
+          "text": "ПРОФИЛЬ НА GITHUB\ngithub.com/AmantayBekzat",
+          "width": 335,
+          "x": 20,
+          "y": 5633.140625
+        }
+      ],
+      "lang": "ru",
+      "mailto": "mailto:amantaybekzat07@gmail.com",
+      "overflow": false,
+      "plans": 3,
+      "subtitle": "Варианты связи",
+      "title": "Бекзат Амантай — личная страница",
+      "width": 375
+    },
+    {
+      "artifacts": 3,
+      "assets": [
+        "styles.css?v=20261205-contact",
+        "content.js?v=20261205-contact",
+        "app-core.js?v=20261205-contact",
+        "app.js?v=20261205-contact"
+      ],
+      "brandExplicitLabel": null,
+      "brandVisible": "Bekzat Amantay",
+      "cards": [
+        {
+          "border": "1px",
+          "padding": "16px 20px",
+          "text": "EMAIL\namantaybekzat07@gmail.com",
+          "width": 335,
+          "x": 20,
+          "y": 5021.8828125
+        },
+        {
+          "border": "1px",
+          "padding": "16px 20px",
+          "text": "GITHUB PROFILE\ngithub.com/AmantayBekzat",
+          "width": 335,
+          "x": 20,
+          "y": 5122.7421875
+        }
+      ],
+      "lang": "en",
+      "mailto": "mailto:amantaybekzat07@gmail.com",
+      "overflow": false,
+      "plans": 3,
+      "subtitle": "Ways to get in touch",
+      "title": "Bekzat Amantay — personal page",
+      "width": 375
+    }
+  ],
+  "console": []
+}

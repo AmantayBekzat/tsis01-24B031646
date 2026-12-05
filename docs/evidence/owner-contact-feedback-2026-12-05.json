@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-05",
+  "source": "Owner direct message and supplied screenshot",
+  "confirmed": [
+    "New design appeared",
+    "Email link opened with the correct recipient"
+  ],
+  "requestedChanges": [
+    "Separate email and GitHub into distinct cells",
+    "Replace discussion subtitle with a short neutral contact subtitle or omit it"
+  ],
+  "screenshotObservation": "Supplied screenshot shows new email markup with older GitHub-only English subtitle and Kazakh email label; no visible card styling. Consistent with the mixed cached assets observed on4Dec.",
+  "scopeLimit": "Not a fresh owner review of every translation; no new friend or teacher review reported."
+}

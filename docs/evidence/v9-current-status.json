@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-05",
+  "source": "Actual Bolt Version9 copied verbatim",
+  "localChecks": {
+    "pure": 43,
+    "static": 37,
+    "controller": 18,
+    "resolverContrast": 21,
+    "bindings": 159
+  },
+  "browser": "Actual KK/RU/EN at1280px/375px; two bordered contact cells, exact neutral subtitles, no overflow; no captured errors.",
+  "ownerEmailTest": "Confirmed correct mail recipient5Dec; no message sent by assistant.",
+  "uploaded": false,
+  "publicationBlock": "InfinityFree SSO redirects to login; owner sign-in needed.",
+  "completedAIExchanges": 6,
+  "interruptedAIExchanges": 3,
+  "finalRelease": false,
+  "githubPush": "Not retried after prior rejection."
+}

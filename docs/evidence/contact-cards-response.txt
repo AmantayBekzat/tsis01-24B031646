@@ -1,0 +1,18 @@
+Now the contact-card separation in CSS and the verify-static asset matching fix.
+
+All three suites pass and the log is saved to `contact-cards-output.txt`.
+
+**Changed files**
+
+- `index.html` — cache-busting `?v=20261205-contact` added to the stylesheet and all three script references (local relative paths kept); contact subtitle fallback now matches the Kazakh "Байланысу жолдары"; removed the brand's hardcoded Kazakh aria-label so the translated name span provides the accessible name, monogram still `aria-hidden`.
+- `content.js` — `contact.intro` replaced in all three dictionaries with exactly "Байланысу жолдары" / "Варианты связи" / "Ways to get in touch"; older discussion prose removed. Privacy text unchanged, still accurately covering the one approved public email.
+- `styles.css` — `.contact-links` is now a grid with a 1rem gap; each `.contact-card` has a full border, stronger left accent, and 1rem/1.25rem internal padding; two columns on desktop, stacked distinct cells at 375px.
+- `checks/verify-static.mjs` — asset matching now strips a `?query` before testing the local path; no other assertions weakened.
+
+**Results**
+
+`node checks/run-checks.mjs` → 43 passed, 0 failed; `node checks/verify-static.mjs` → 37 passed, 0 failed; `node tools/check-controller.mjs --source .` → 12 passed, 0 failed. All exit 0.
+
+**Limits and notes**
+
+The frozen `checks/verify-additions.mjs` was not run or rewritten, per instruction (non-bubbling fixture issue). These are Node checks plus source review, not browser tests; owner confirmed on 5 Dec that the new design and correct mailto recipient work, but has not approved all new translations. No services connected, nothing published.
