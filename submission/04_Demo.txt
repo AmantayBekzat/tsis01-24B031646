@@ -1,4 +1,4 @@
 URL: https://bekzat-amantay.freedev.app/
 Commit: v1.0
 Test credentials: not required (no authentication)
-Known limitations: five teacher checkpoints not conducted; browser evidence covers the in-app browser and scoped Safari desktop checks, with limited Chrome rendering only; no screen-reader test claimed; friend testedVersion6, with subsequent owner review and current browser retests; three interrupted Bolt attempts preserved with six completed exchanges; no public Bolt project share link. See submission.json.
+Known limitations: five teacher checkpoints not conducted; browser evidence covers the in-app browser and scoped Safari desktop checks, with limited Chrome rendering only; no screen-reader test claimed; my friend tested Version 6, followed by my current content review and recorded automated browser retests; three interrupted Bolt attempts preserved with six completed exchanges; no public Bolt project share link. See submission.json.

@@ -1,16 +1,16 @@
 # AI workflow and agentic review
 
 ## Actual planning exchange, 2 December 2026
-Bolt Plan mode returned an assessment without writing website code. The exact
+I used Bolt Plan mode to obtain an assessment before website code was generated. The exact
 prompt, complete response and evaluation are in ai/exchange-01.md. The visible
 mode was Standard; the underlying model name was not exposed.
 
 Useful plan suggestions: separate public data/CSS/behaviour, literal local subject
 search, complete translated controls/metadata, and two iterations. These are design
-choices, not test passes. Its suggestion that grades/GPA could be supplied later
-is rejected for publication because the course privacy rule excludes them.
-The later code review and accepted/corrected/rejected table must use actual source
-and verified findings; this planning note is not a completed code review.
+choices, not test passes. I rejected its suggestion that grades/GPA could be
+supplied later because the course privacy rule excludes their publication.
+I base the later accepted/corrected/rejected table on the actual source and
+verified findings. The planning assessment alone was not a completed code review.
 
 ## Actual read-only code review and independent evaluation
 The complete Bolt review is preserved in ai/exchange-04.md. This was a completed
@@ -30,8 +30,8 @@ R-01, R-02 and R-03 were implemented in Bolt Version 5 and preserved in commit
 618257f. Independent reruns passed 43 pure checks, 37 static checks and all 12
 controller cases. The initial controller run had 0 passed and 12 failed. The real
 local browser then rendered correct kk/ru/en profile, title and counts. These
-results do not imply hosted or human approval. The owner chose to wait for the
-free Bolt quota on 2 December 2026; no alternate agent was used.
+results do not imply hosted or human approval. I chose to wait for the free Bolt
+quota on 2 December 2026; no alternate agent was used.
 
 A subsequent actual 375 px browser check found the open-menu label regressed
 when changing language. The sixth real Bolt exchange requests centralized menu
@@ -54,7 +54,8 @@ renderer and the stylesheet did not change. The actual preview has0 artifact and
 source-binding cases pass but do not establish those new blocks work. This is a
 newly observed coverage boundary. Select only the reviewed content file with the
 previously verified interface; newsource publication still requires fresh hosting
-authentication. No teacher or owner approval of a future redesign is inferred.
+authentication at that stage. Neither my earlier review nor teacher approval
+is inferred for a future redesign.
 
 ## Completed refinement and current outcome
 Nine real exchanges are saved. Exchanges01-05 and 09 contain completed replies;
@@ -64,10 +65,10 @@ Independent checks extend controller coverage to18 and verify current public UI.
 
 | ID | Suggestion | Decision | Reason | Evidence (commit, file, test) |
 | --- | --- | --- | --- | --- |
-| R-08 | Use versioned relative CSS/script URLs after the observed mixed-cache upload | accepted | Owner screenshot and actual DOM combine new markup with older styles/dictionaries; current versioned URLs load correct complete content | index.html; contact-cards-local-qa.json; v9-hosted-browser-qa.json |
+| R-08 | Use versioned relative CSS/script URLs after the observed mixed-cache upload | accepted | My screenshot and the actual DOM combine new markup with older styles/dictionaries; current versioned URLs load correct complete content | index.html; contact-cards-local-qa.json; v9-hosted-browser-qa.json |
 | R-09 | Treat the generated additions test's failed child-click case as a real navigation defect | corrected | The stub lacks bubbling/closest; unchanged independent C-15 and actual hosted link clicks correctly close the menu | frozen bolt-v8-output/verify-additions.mjs; tools/check-controller.mjs; actual browser menu record |
 | R-10 | Deploy rawVersion7 because existing helper/controller checks pass | rejected | Actual new containers have0 rows instead of 3 each; those passing suites do not cover new renderers | v7-partial-blocks.json; frozen partial output; later C-16/C-17 and actual current lists |
 
 R-08 is verified after the 5 December upload. The brand name correction also passes
-source/local/current English checks. Current owner review approves KK/RU/EN data
-and translations. Earlier negative observations remain dated and scoped.
+source/local/current English checks. I personally reviewed the current KK/RU/EN
+data and translations and confirmed they are correct. Earlier negative observations remain dated and scoped.

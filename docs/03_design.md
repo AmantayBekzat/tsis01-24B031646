@@ -37,7 +37,7 @@ Subject filtering is local, literal and rendered with safe text operations.
 | One-page section navigation | Consistent language switching and a compact personal story | Longer page; section anchors, clear headings and subject search |
 | Buildless static site | Portable upload to InfinityFree; small dependency surface | No backend features; explicitly exclude login and contact submission |
 | Content/translation separation | Easier completeness checks and consistent terminology | JS needed to switch language; initial HTML remains a meaningful default page |
-| Light, calm visual direction | Matches the owner's preference; readable profile and portfolio | Keep muted text/borders sufficiently contrasting and focus states distinct |
+| Light, calm visual direction | Matches my preference; readable profile and portfolio | Keep muted text/borders sufficiently contrasting and focus states distinct |
 
 ## Reused components
 The actual Bolt export uses semantic HTML, CSS, vanilla JS and an original SVG
@@ -55,8 +55,8 @@ numbered future steps and two contact cards. Added email uses mailto only; no
 visitor data is collected or sent through application code. Expanded copy uses
 confirmed education/coursework and verified team-project artifact types.
 
-## Owner contact refinement,5 December 2026
-Two distinct full-link cells contain email and GitHub. Use two desktop columns
+## My requested contact refinement, 5 December 2026
+I requested two distinct full-link cells for my email and GitHub. Use two desktop columns
 and one mobile column with explicit borders/gap/padding. Replace discussion text
 with the neutral localized contact subtitle. Version local CSS/scripts together
 to prevent mixed cached translations/layout after static hosting uploads.

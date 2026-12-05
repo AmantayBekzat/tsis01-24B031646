@@ -6,7 +6,7 @@ model: Not exposed in the project UI; Standard mode
 stage: debugging
 ---
 ## Prompt summary
-Repair verified translation/controller and storage-boundary defects; restore the Bolt preview.
+I asked Bolt to repair the verified translation/controller and storage-boundary defects and restore preview.
 
 ## Exact prompt
 
@@ -126,13 +126,13 @@ Repairs applied and verified. Full command output is saved in `debugging-output.
 No real browser session, owner translation review, other-person testing, or teacher check has occurred — the controller test is an in-memory DOM contract, not a browser. Hosted HTTPS behavior on InfinityFree is still unverified until the site is actually uploaded and the live URL checked.
 
 ## Output used
-Actual Version 5 export from Bolt, six static files copied to src.
+I used the actual Bolt Version 5 export as the repaired source. Its six static files were copied to src through the AI-assisted workflow.
 
 ## Problems found
-The frozen baseline had 12 failing controller contract cases despite 43 passing pure checks.
+The saved baseline had 12 failing controller cases despite 43 passing helper checks.
 
 ## Changes made
-Selected-language UI and localized profile paths; guarded storage property access; menu label string guards; removal of default external social metadata; development-only preview server.
+Bolt repaired selected-language UI and localized profile paths, storage-property access and menu-label guards, and removed default external social metadata. Its development preview server stays outside the deployed website.
 
 ## Verification sources
-Bolt command log: docs/evidence/debugging-output.txt. Independent rerun and browser checks are recorded separately, not inferred from the response. Owner translation review, another-person testing and teacher checkpoints remain unperformed.
+Bolt's command log is docs/evidence/debugging-output.txt. Separate automated reruns and browser observations are recorded independently. At this stage I had not yet completed my translation review, obtained the friend test or attended teacher checkpoints.

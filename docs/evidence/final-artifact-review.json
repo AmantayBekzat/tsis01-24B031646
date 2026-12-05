@@ -3,8 +3,8 @@
   "files": [
     {
       "file": "submission/01_Report.pdf",
-      "bytes": 379737,
-      "sha256": "63595deb624fe9d39e0e654a7c6c6f3c0f2fd4f554d35e0979d449a9b8d5814a",
+      "bytes": 379652,
+      "sha256": "377f4a225c379f35e899ccdfde147fc004720897e8f21ef86c212f804837f9f5",
       "pages": 69
     },
     {
@@ -14,14 +14,14 @@
     },
     {
       "file": "submission/03_AI_Evidence.pdf",
-      "bytes": 4486029,
-      "sha256": "b581b1ab3f57dec98d2304070e69638fc3a8e34675ec6f828c94a23ab7da885e",
+      "bytes": 4485457,
+      "sha256": "6c91b3f45176d70cdf9ed3d029687bc3c7a4bd2234b2061d0fd8ce1ff776b922",
       "pages": 82
     },
     {
       "file": "submission/04_Demo.txt",
-      "bytes": 517,
-      "sha256": "1e4365d60ee2804071edf17ced3608c1e2287ff951e0f776b440be65eccf4a08"
+      "bytes": 542,
+      "sha256": "8e92bc4f1815adf8665320c12dcaa9373f514635e576ba3e67e8d1bbfc26b46d"
     },
     {
       "file": "submission/05_presentation.pptx",
@@ -31,7 +31,7 @@
   ],
   "visualReview": {
     "pdfPagesRenderedAndInspected": 151,
-    "method": "All69 report and82 evidence pages rendered with Poppler and reviewed in complete contact sheets. All14 changed report pages and two changed evidence pages inspected individually at full size. Unchanged pages retain previously reviewed content.",
+    "method": "All69 report and82 evidence pages rendered with Poppler and reviewed in complete contact sheets. Eight key changed pages inspected individually at full size, including reflection, personal reviews, launch narrative and final AI commentary. All nine exact prompt/response sections are byte-identical to the prior published release.",
     "pptxSlidesRendered": 9,
     "pptxMethod": "All9 slides rendered and overview reviewed. Six unchanged slide renders are pixel-identical to the previously individually reviewed slides; changed slides7-9 were inspected individually at full size.",
     "style": "White16:9 pages/slides, Arial-family black text, plain black-grid tables and genuine grayscale screenshot reproductions.",
@@ -45,6 +45,6 @@
     "nativePowerPointExecutionClaimed": false
   },
   "sourceMatch": "Six unchanged current src files match actual BoltVersion9 export and uploaded source hashes.",
-  "revision": "Updated revised-guide submission instructions and private-project URL handling; T-38 historical failure retained with completed T-39 correction; eight actual Safari desktop test records and genuine screenshot added.",
-  "scope": "Artifact/source audit; browser results are separately recorded; teacher checkpoint records unchanged."
+  "revision": "Student first-person report and AI commentary; personal reviews/friend feedback distinguished from automated operations. No website source, test result/date/evidence or checkpoint status change.",
+  "scope": "Narrative/artifact audit; previous actual browser and human evidence retained. No new website, user or teacher test claimed."
 }

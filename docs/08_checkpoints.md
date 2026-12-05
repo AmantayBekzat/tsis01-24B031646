@@ -1,6 +1,6 @@
 # Supervision checkpoints
 
-Owner's report on 2 December 2026: no teacher checkpoint has occurred yet.
+I confirmed on 2 December 2026 that no teacher checkpoint had occurred.
 The entries below are open records. They must be filled using actual supervision,
 not a generated date or an internal AI planning session.
 

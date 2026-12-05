@@ -6,7 +6,7 @@ model: not exposed (UI mode Standard)
 stage: testing
 ---
 ## Prompt summary
-Run and preserve actual static checks without changing website source, and diagnose the missing Bolt preview.
+I requested actual static checks and a preview diagnosis while keeping website source unchanged.
 
 ## Exact prompt
 
@@ -47,13 +47,13 @@ There is no `package.json` and no Node tooling in this project. The deliverable 
 4. After upload to InfinityFree: confirm HTTPS loads, all sections reachable, GitHub links work, and search behaves identically from the live URL.
 
 ## Output used
-Reported baseline:43 core checks passed; static verifier36 passed and1 failed for external default social-image metadata. Source export and independent browser testing are separate.
+I retained Bolt's reported baseline: 43 core checks passed; the static verifier passed 36 and failed one for default external social-image metadata. Source exports and browser automation are separate evidence.
 
 ## Problems found
-Two preliminary checker flags were false positives (privacy wording and a marks regex); Bolt corrected the checker rather than hiding the actual external-URL failure. Independent actual browser testing additionally found html lang=en with Kazakh UI/title and a count-template TypeError despite43 pure checks.
+Two preliminary checker flags were false positives. Bolt corrected the checker while retaining the real external-URL failure. Separate browser automation found English html lang with Kazakh UI/title and a count-template TypeError despite the 43 passing helper checks.
 
 ## Changes made
-No website code changed in this testing stage. Preserve the genuine browser failure and request a separate read-only code review.
+Website source stayed unchanged during this testing stage. I kept the genuine failure evidence for the separate read-only review request.
 
 ## Verification sources
-Actual Bolt response/testing-output.txt; frozen first export; v1-browser-failure.json; v1-english-failure.jpg.
+I refer to Bolt's response/testing-output.txt, the frozen first export, v1-browser-failure.json and v1-english-failure.jpg. These records do not imply that I manually executed the automated checks.

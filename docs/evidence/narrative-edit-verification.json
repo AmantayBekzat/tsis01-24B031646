@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-05",
+  "baseline_commit": "62474078b48261f06a188b449711d00a51d405ed",
+  "method": "Byte-for-byte comparison of each Exact prompt and Complete response section against the previously published commit; author commentary edited separately",
+  "exchanges": [
+    {
+      "file": "ai/exchange-01.md",
+      "exact_prompt_sha256": "37ba452831364d64884d55ed20fd0d3a1a0945f140d41c313d3f5d3ceedd86c3",
+      "complete_response_sha256": "7fd2cc9da0162c57ebcbb9fd6d8b4734af7868bcec460ac0426825d36695bcd5",
+      "prompt_byte_identical": true,
+      "response_byte_identical": true
+    },
+    {
+      "file": "ai/exchange-02.md",
+      "exact_prompt_sha256": "71548c7439cc27ecec06e1887e74daba70263a755f00c3b24f6d48bbfddab834",
+      "complete_response_sha256": "0f40199225c7be43395cbbb8c0bbbe062227e423b044f976e33a27ae50c85917",
+      "prompt_byte_identical": true,
+      "response_byte_identical": true
+    },
+    {
+      "file": "ai/exchange-03.md",
+      "exact_prompt_sha256": "420d21e36415a22958b50742d8d039d44f14a44e6c307ace695f08a0f009d857",
+      "complete_response_sha256": "d98aa548626ce9d80e4eca4aad5101fb4646b749d67597d728fe4a5cb457b8a2",
+      "prompt_byte_identical": true,
+      "response_byte_identical": true
+    },
+    {
+      "file": "ai/exchange-04.md",
+      "exact_prompt_sha256": "eff553eb6d49b70201b72bd6c662d83c7bd25e9f97dc20ba0aaeb1a02789f24b",
+      "complete_response_sha256": "325b10e45802dd727f5f04b55888315d3dd8d2a278e4f672dcf0771dce317918",
+      "prompt_byte_identical": true,
+      "response_byte_identical": true
+    },
+    {
+      "file": "ai/exchange-05.md",
+      "exact_prompt_sha256": "2ed095cf81ca3d72e6712613c30a74d7639ffaa47350fc390281c1ed07f80bc5",
+      "complete_response_sha256": "c99428a1392b5b66f5d97681bd8404d76676248dcbc861c37a5f2df5449ed524",
+      "prompt_byte_identical": true,
+      "response_byte_identical": true
+    },
+    {
+      "file": "ai/exchange-06.md",
+      "exact_prompt_sha256": "ed140e98f58affa13151e07c6d7ddc43d08c27ffcad806a638a8b34489f82659",
+      "complete_response_sha256": "c60efcf28166c87cd5706bf8d65d853e6a1a8b61e6f764e702c3f55d566eb87b",
+      "prompt_byte_identical": true,
+      "response_byte_identical": true
+    },
+    {
+      "file": "ai/exchange-07.md",
+      "exact_prompt_sha256": "d82aecdb732b666be4d2783fa1a31ef0f184506f514af654c233c77291ab48fd",
+      "complete_response_sha256": "1cf04ff9fe38e025c2d1a852e0b2a4606cd6f588b78d629f2b42863c0c268b14",
+      "prompt_byte_identical": true,
+      "response_byte_identical": true
+    },
+    {
+      "file": "ai/exchange-08.md",
+      "exact_prompt_sha256": "4c213caaf0be3b51f7530a64468295f745c07bfd6bc465c6069fd318bccf0b8b",
+      "complete_response_sha256": "9f9d5d8f690e57015e623b5d3953b712f5aeedf496e913d4eb83523a37c49512",
+      "prompt_byte_identical": true,
+      "response_byte_identical": true
+    },
+    {
+      "file": "ai/exchange-09.md",
+      "exact_prompt_sha256": "787569eb5b80742023f8075381c6a06a8d34a31f87c7c60e6ebab4dc882c7c81",
+      "complete_response_sha256": "ae037955afaad05426322f7c7dc3c836abc6be37fab93228795e2cca79e07fcb",
+      "prompt_byte_identical": true,
+      "response_byte_identical": true
+    }
+  ],
+  "all_nine_prompts_and_responses_unchanged": true,
+  "website_source_unchanged": true,
+  "test_ids_dates_results_evidence_unchanged": true,
+  "teacher_checkpoint_statuses_unchanged": true,
+  "attribution": "First person applies to my profile, requests and confirmed personal reviews. Command execution, uploads and automated browser checks remain explicitly attributed to AI-assisted automation."
+}

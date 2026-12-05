@@ -1,51 +1,54 @@
 # Content, privacy and ethics
 
 ## Content inventory (kk, ru, en)
-The owner supplied content on 2 December 2026. The sanitized public baseline is
-docs/evidence/public-profile-baseline.json. Translation drafts require owner review.
+I supplied my profile information on 2 December 2026. The sanitized public baseline
+is docs/evidence/public-profile-baseline.json. I personally reviewed the final
+Kazakh, Russian and English versions on 5 December 2026.
 
 | Item | Source / owner | Publication decision |
 | --- | --- | --- |
-| Name and education | Owner-supplied facts; Amantay Bekzat | Public |
-| Twenty-one unique subject codes/names | Owner-supplied course list; duplicate language/PE entries merged | Public; no marks or academic totals |
-| ML interest and future plans | Owner's stated direction, wording drafted with AI | Public aspiration; no invented professional experience |
-| Python, SQL, C++, Java | Owner-supplied list | Public; no fabricated proficiency percentages |
-| University System | Owner: Java OOP course project | Public team project; README verified Java console app and UML diagrams |
-| Sport, music, learning guitar, reading, walking | Owner-supplied interests | Public |
-| GitHub and email contact | Owner-approved profile; owner explicitly requested public email on 4 December 2026 | Public GitHub and amantaybekzat07@gmail.com; no phone |
-| Awards/certificates | Owner reports no awards | No invented award or certificate content |
-| Photos/icons/assets | No photograph requested; prefer original CSS/SVG and system fonts | Record any actual reused asset in LICENSES.md |
+| Name and education | My factual profile; Amantay Bekzat | Public |
+| Twenty-one unique subject codes/names | My course list; duplicate language/PE entries merged | Public; no marks or academic totals |
+| ML interest and future plans | My stated direction; wording drafted with AI assistance | Public aspiration; no invented professional experience |
+| Python, SQL, C++, Java | My supplied technology list | Public; no fabricated proficiency percentages |
+| University System | My team Java OOP course project | Public team project; public README confirms Java console app and UML diagrams |
+| Sport, music, learning guitar, reading, walking | My interests | Public |
+| GitHub and email contact | My approved profile; I requested public email on 4 December 2026 | Public GitHub and amantaybekzat07@gmail.com; no phone |
+| Awards/certificates | I have no awards to report | No invented award or certificate content |
+| Photos/icons/assets | I did not request a photo; original CSS/SVG and system fonts are used | Actual asset sources are listed in LICENSES.md |
 
 ## Public / private / omitted
-Only subject names/codes were transferred into the repository. Raw academic
-records, marks, GPA and credit totals are excluded from source, prompts, PDFs,
-screenshots and Git history. Public website content excludes the submission ID.
-The course-required student ID appears only in repository/submission metadata.
+I limited the academic content to subject names and codes. Raw academic records,
+marks, GPA and credit totals are excluded from source, prompts, PDFs, screenshots
+and Git history. My student ID appears only in the course-required repository and
+submission metadata, not on the public website.
 
 ## Permissions
-The owner explicitly supplied the public profile fields and requested names/codes
+I approved publication of the supplied profile fields and course names/codes
 without grades. No third-party person, private photo or certificate is used.
-Record source/owner/license before introducing any reused material.
+Sources, ownership and licenses must be recorded before adding reused material.
 
 ## Risk assessment: oversharing, copyright, false claims, bias, account security
-Oversharing: use the sanitized baseline and a pre-publication source/history check.
-Copyright: prefer original assets; inventory and license actual reuse.
-False claims: describe ML as learning, and the project only using confirmed facts.
-Bias: avoid generated prestige, awards, experience or claims about other people.
-Account security: owner enters passwords/codes; no credentials in project evidence.
-Hosting accounts and personal accounts are never handed out as test logins.
+Oversharing: I use a sanitized public baseline; automated source/history checks
+support the publication boundary.
+Copyright: the project uses original assets and records any actual reuse.
+False claims: I describe machine learning as my current study direction and use
+only verified facts about the team project.
+Bias: I exclude invented prestige, awards, work experience and claims about others.
+Account security: I enter passwords and codes myself. Credentials are excluded
+from project evidence; personal and hosting accounts are never test logins.
 
 ## Contact method
-Public channels: https://github.com/AmantayBekzat and amantaybekzat07@gmail.com.
-On 4 December 2026 the owner explicitly requested publishing this email with a
-mailto link that opens a draft addressed to him. No message is sent by the site;
-there is no contact form, email backend or collection of visitors' addresses.
-Language preference may be stored locally; no analytics or form-data collection
-is planned. Any platform-level hosting behaviour must be distinguished from app code.
+My public contact channels are https://github.com/AmantayBekzat and
+amantaybekzat07@gmail.com. On 4 December 2026 I requested a mailto link that opens
+a draft addressed to my email. The website does not send a message and has no
+contact form, email backend or visitor-address collection. It may store a language
+preference locally. Hosting-platform behavior is separate from application code.
 
+On 5 December I clicked the email link and confirmed that it opened with the correct
+recipient. This was my personal mail-client check. No email was sent through the
+website or by the assistant, and no additional contact form was introduced.
 
-On5 December the owner confirmed that the mail link opened with his correct
-recipient. This verifies the reported client behavior; no email was sent by the
-assistant and no new personal data or contact form was introduced.
-
-Current owner review completed on 5 December 2026: the owner personally checked KK/RU/EN and confirmed correct data/translations. The exact response is preserved in docs/evidence/owner-final-review-2026-12-05.json.
+I personally checked the current KK/RU/EN content and confirmed the data and
+translations on 5 December 2026. My exact reply remains in
+docs/evidence/owner-final-review-2026-12-05.json.

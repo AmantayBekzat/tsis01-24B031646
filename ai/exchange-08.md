@@ -6,7 +6,7 @@ model: Not exposed in the project UI; Standard mode
 stage: implementation/refactoring
 ---
 ## Prompt summary
-Complete the interrupted design/content revision and implement the newly owner-approved public email contact in the existing project.
+I asked Bolt to complete the design/content revision and add the public email contact I approved.
 
 ## Exact prompt
 
@@ -40,18 +40,18 @@ The negative lookahead needs to handle the local part correctly — checking my 
 All suites green. Adding the new regressions (artifacts/plans in all languages, exact mailto) as a separate check file, then running everything for the log.
 
 ## Output used
-Six actual Version8 deployable files were exported and copied verbatim into src/. Expanded biography, project artifact/plan rendering, warm light palette, two-column desktop subjects and bilingual/trilingual contact cards are present. The email href is exactly mailto:amantaybekzat07@gmail.com; all three privacy versions now mention the approved public email. No production website code was written outside Bolt.
+I used the six actual Version 8 deployable files, exported and copied verbatim to src through automation. They include the expanded biography, artifact/plan renderers, warm palette, desktop subject columns and localized contact cards. The mailto recipient is my approved amantaybekzat07@gmail.com address. All three privacy versions mention that approval. Production website code remains generated in Bolt.
 
 ## Problems found
-No design-contact-output.txt or completed final report was generated. The brand's visible child name translates, but its explicit accessible name still uses Kazakh in English. This remains a known small accessibility defect. The additional Bolt test defaults to src/ although the Bolt project uses root files: its documented --source . option is required. With that option seven of eight additions tests pass; A-7 fails because its minimal fixture fires a child click without event bubbling or closest(), while the actual handler delegates on the parent. The original independent C-15 and real local browser navigation both close the menu. The frozen generated test is preserved unchanged rather than misreported as green.
+Bolt produced no design-contact-output.txt or completed final reply. The visible brand name translates, but its explicit accessible label still uses Kazakh in English. The frozen additions test needs --source . for Bolt's root layout. Seven cases pass; A-7 fails because its stub lacks event bubbling/closest. Separate controller C-15 and browser automation verify actual menu closing. I retained that failed test without presenting it as all green.
 
 ## Changes made
-The new explicitly approved email narrowly supersedes the earlier GitHub-only rule in AGENTS and the privacy inventory. The private-data checker permits only this exact address. Existing independent controller assertions remain unchanged; three focused additions cover artifact/plan rows in all languages and exact mailto recipient. Independent local results:43 pure,37 static,18 controller,21 resolver/actual-palette contrast and159 binding assertions pass. Real browser checks at1280px and375px show all3 artifacts/plans, complete visible contacts and no document overflow. Search/menu checks pass; an immediate Kazakh reset count read returned0, then a fresh DOM/retest confirmed21 and an empty query. No human approval is inferred.
+My public-email request superseded the earlier GitHub-only contact choice. The privacy checker narrowly permits only that address. Separate automated checks recorded 43 helper, 37 static, 18 controller, 21 resolver/contrast and 159 binding assertions passing. Browser automation at 1280px/375px observed three artifact/plan rows, complete contacts and no overflow. An immediate Kazakh reset count read returned 0; a fresh observation/retest confirmed 21 and an empty query. These are automated observations, not my personal translation approval.
 
 ## Publication and limits
-The six files were uploaded through InfinityFree's authenticated file manager on4 December, and its sizes match Version8. Initial public-browser observations combine new markup with old CSS/scripts; fresh current-version hosted verification remains pending. The browser security policy blocked opening the external mail client. The exact mailto target is verified; no workaround and no email sending occurred. Prior owner/friend reviews apply toVersion6 only. No teacher checkpoint, final tag, final SHA or new GitHub push is claimed.
+Browser automation uploaded the six files through InfinityFree's file manager on 4 December; its sizes match Version 8. The first public observation combined new HTML with cached older assets. Full current-version verification remained open at this stage. Browser policy blocked the external mail client; its target was checked without a workaround or email sending. My earlier review and my friend's test applied to Version 6. No teacher checkpoint or final release was claimed at this stage.
 
 Evidence: design-contact-independent-output.txt, v8-local-browser-qa.json, bolt-v8-export-record.json and v8-upload-observation.json under docs/evidence/.
 
 ## Verification sources
-Actual exported source and independent/local observations: docs/evidence/bolt-v8-export-record.json, design-contact-independent-output.txt and v8-local-browser-qa.json. Publication state is dated in v8-upload-observation.json; later Version9 resolves the defects.
+I refer to the actual export and recorded automated observations: bolt-v8-export-record.json, design-contact-independent-output.txt and v8-local-browser-qa.json. v8-upload-observation.json preserves the dated publication state; Version 9 later resolves the defects.

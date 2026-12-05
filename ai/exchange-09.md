@@ -6,7 +6,7 @@ model: Not exposed in the project UI; Standard mode
 stage: debugging/refactoring
 ---
 ## Prompt summary
-Implement the owner's two-cell contact layout and neutral subtitle, repair mixed cached assets, and finish the known brand accessible-name correction.
+I requested two separate contact cells, a neutral subtitle and corrections for cached assets and the brand label.
 
 ## Exact prompt
 
@@ -41,24 +41,24 @@ All three suites pass and the log is saved to `contact-cards-output.txt`.
 The frozen `checks/verify-additions.mjs` was not run or rewritten, per instruction (non-bubbling fixture issue). These are Node checks plus source review, not browser tests; owner confirmed on 5 Dec that the new design and correct mailto recipient work, but has not approved all new translations. No services connected, nothing published.
 
 ## Output used
-Version9's six deployable files were exported and copied verbatim into src/ and a frozen evidence snapshot. The contact cells have1px borders,16px/20px padding and16px gap. At1280px the two cells occupy separate516px columns; at375px they are separate335px stacked cells. All three exact neutral subtitles render correctly. The email recipient and GitHub URL are unchanged. The brand now derives its accessible name from the translated visible name; the decorative monogram remains aria-hidden. Version query strings preserve relative static paths and request updated CSS/scripts rather than the old cached asset URLs.
+I retained Version 9's six deployable files, exported and copied verbatim to src and a frozen snapshot through automation. Recorded geometry shows 1px borders, 16px/20px padding and a 16px gap. At 1280px the contact cells occupy separate 516px columns; at 375px they stack at 335px. All three neutral subtitles render correctly. My email and GitHub targets are unchanged. The translated visible brand supplies its accessible name, and versioned relative URLs request updated local CSS/scripts.
 
 ## Changes made
-Only repository documentation, provenance and verification tooling were updated. The local static checker now strips a query string when comparing asset filenames while preserving the relative-path/external URL and privacy assertions. No production website code was authored outside Bolt. No agent, purchase or service connection was added.
+Supporting documentation, provenance and verification tools were updated outside Bolt. The static checker ignores asset query strings without weakening path, external-URL or privacy assertions. Production website source remains Bolt-generated. No separate agent, purchase or service connection was added.
 
 ## Verification sources
-Bolt's actual log records43 pure,37 static and12 original controller checks passed. Independent rerun records43 pure,37 static,18 controller,21 resolver/contrast and159 binding assertions passed. Real local browser observations at1280px/375px cover KK/RU/EN contact subtitles, two distinct cells, exact mailto,3 artifact/3 plan rows, no horizontal overflow and the removed hardcoded brand label. Captured console has no errors. Evidence: contact-cards-bolt-output.txt, contact-cards-independent-output.txt, contact-cards-local-qa.json and actual desktop/mobile screenshots under docs/evidence/.
+Bolt's actual log reports 43 helper, 37 static and 12 original controller passes. Separate automated reruns record 43 helper, 37 static, 18 controller, 21 resolver/contrast and 159 binding passes. Browser automation at 1280px/375px observed localized contact cells, the exact mailto, three artifact/plan rows, no overflow and no hardcoded brand label; no console error was captured. I refer to contact-cards-bolt-output.txt, contact-cards-independent-output.txt, contact-cards-local-qa.json and the genuine screenshots.
 
 ## Problems found
-The owner's direct5 December reply confirms that the previous new design appeared and clicking email opened the correct recipient. His supplied screenshot nevertheless shows mixed old styles/translations, so this is not attributed as a full current translation review. The mail client is not opened again by the assistant after the earlier browser-policy block; no message is sent. No new friend/teacher review is invented.
+On 5 December I confirmed the new design and correct mail recipient, but my screenshot showed mixed cached styling/text. That feedback was not a complete review of the final translations. The assistant did not reopen the blocked mail client or send a message. No new friend or teacher review is inferred.
 
-Version9 is locally verified but not yet uploaded: the hosting SSO opens the InfinityFree login page. User sign-in is required before upload. Final fresh hosted checks, affected owner translation review, synchronized final package, release tag/fullSHA and permitted GitHub publication remain open. The earlier GitHub push rejection is respected.
+At the end of this Bolt exchange, Version 9 had passed local automated checks but hosting sign-in had expired. I needed to sign in again before the automated upload and fresh hosted checks. The final package, release and GitHub publication were still pending at that historical point.
 
-## Subsequent verified launch,5 December2026
-After the owner renewed hosting sign-in, the six actualVersion9 files were uploaded
-and the current public root passed all3-language1280px/375px checks. Versioned
-assets now load correct styles and dictionaries. The owner then personally read
-KK/RU/EN and confirmed correct data/translations. See v9-hosted-browser-qa.json,
-portfolio-deployment-v9-record.json and owner-final-review-2026-12-05.json.
-The earlier not-yet-uploaded statement describes the state at the end of the
-Bolt exchange, before this later actual upload. Exact prompt/response remain unchanged.
+## Subsequent verified launch, 5 December 2026
+After I signed in to hosting again, browser automation uploaded the six actual
+Version 9 files. Recorded hosted checks passed in all three languages at 1280px
+and 375px. I then personally read KK/RU/EN and confirmed the data and translations.
+The records are v9-hosted-browser-qa.json, portfolio-deployment-v9-record.json and
+owner-final-review-2026-12-05.json. The earlier upload-pending statement describes
+the end of the exchange before this later upload. Exact prompt/response text is
+unchanged.

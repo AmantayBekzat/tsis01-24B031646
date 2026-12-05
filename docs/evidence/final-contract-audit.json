@@ -81,9 +81,21 @@
       "pass": true
     },
     {
+      "name": "All nine exact prompts and complete responses byte-identical",
+      "pass": true
+    },
+    {
+      "name": "Student voice and automation attribution retained",
+      "pass": true
+    },
+    {
+      "name": "Teacher checkpoint status records unchanged",
+      "pass": true
+    },
+    {
       "name": "Reflection400-600 words",
       "pass": true,
-      "detail": 541
+      "detail": 506
     },
     {
       "name": "Editable diagrams and both planning wireframes",
@@ -106,7 +118,7 @@
       "pass": true,
       "detail": {
         "pages": 69,
-        "bytes": 379737
+        "bytes": 379652
       }
     },
     {
@@ -126,7 +138,7 @@
       "pass": true,
       "detail": {
         "pages": 82,
-        "bytes": 4486029
+        "bytes": 4485457
       }
     },
     {
@@ -153,15 +165,15 @@
       "name": "No credential/account patterns in current text/history",
       "pass": true,
       "detail": {
-        "currentTextFiles": 148,
-        "historicalTextBlobs": 227,
+        "currentTextFiles": 149,
+        "historicalTextBlobs": 240,
         "hits": []
       }
     }
   ],
-  "passed": 34,
+  "passed": 37,
   "failed": 0,
   "testRows": 60,
-  "reflectionWords": 541,
+  "reflectionWords": 506,
   "publication": "Pre-publication file/schema audit. The owner explicitly authorized final publication; remote refs must be independently verified after push. Mandatory Microsoft Forms submission remains the owner action."
 }

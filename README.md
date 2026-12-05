@@ -14,8 +14,8 @@ Original Kazakh/Russian/English portfolio for a third-year Information Systems
 student at KBTU learning machine learning. Eight sections present education,
 21 unique subject codes/names, a team Java OOP project, interests, future plans,
 GitHub/email contacts and privacy. There are no user accounts, analytics,
-application backend or contact form. The owner approved public email publication
-on 4 December and confirmed the correct mail-client recipient on 5 December 2026.
+application backend or contact form. I approved public email publication on
+4 December and personally confirmed the recipient on 5 December 2026.
 The mailto link opens a draft; the website does not send a message.
 
 ## Commands and conventions
@@ -54,18 +54,19 @@ cover kk/ru/en at 1280px/375px, 21 subjects, three project artifacts/plan rows,
 separate contact cells, search/reset, mobile-menu language changes and preference
 persistence. No document overflow or captured JavaScript errors occurred. Local
 checks pass 43 pure,37 static,18 controller,21 resolver/contrast and 159 bindings.
-The owner personally approved current translations/data in all 3 languages on 5Dec.
-A real friend test on 3Dec coveredVersion6's language/search/phone visibility/GitHub.
+I personally reviewed and approved the current KK/RU/EN data and translations on
+5 December. My friend tested Version 6 language/search/phone visibility/GitHub on
+3 December. Command and automated browser checks remain separately attributed.
 
 ## Limits and submission
 Compatibility evidence covers the ChatGPT in-app browser and actual desktop
 Safari language, search, reset, contact-navigation and reload checks on 5 December.
 Chrome has a limited Russian desktop load/render observation only. No independent
-screen-reader result is claimed. The friend test's earlier version is identified.
-No teacher supervision checkpoints occurred according to the owner; records are
+screen-reader result is claimed. My friend's earlier test version is identified.
+I have not completed the teacher supervision checkpoints; records are
 truthfully marked not conducted. The public site contains no authentication, so
 no test login is required. Keep the final repository/tag public through the course.
-The owner submits the mandatory Microsoft Forms personally with the final full
+I must submit the mandatory Microsoft Forms personally with the final full
 40-character tag SHA and selects Bolt.new as the platform. Commit submission.json
 in the repository root before creating v1.0; do not attach it to the form. Leave
 the optional platform project link empty while it is not publicly shareable.

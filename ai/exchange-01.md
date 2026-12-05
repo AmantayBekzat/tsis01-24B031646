@@ -6,7 +6,7 @@ model: not exposed (UI mode Standard)
 stage: planning
 ---
 ## Prompt summary
-Assess the prepared public-content/design baseline without generating code.
+I asked Bolt to assess my prepared public-content and design baseline before generating code.
 
 ## Exact prompt
 
@@ -56,13 +56,13 @@ The requirements are complete and internally consistent. The static-file constra
 Next step: switch to build mode (or use "Implement this plan") to start Iteration 1 — no code has been written in this planning exchange.
 
 ## Output used
-Separate content/CSS/behaviour, local literal subject search, trilingual metadata and two iterations.
+I retained the proposed content/CSS/behavior separation, literal local subject search, trilingual metadata and two iterations.
 
 ## Problems found
-The missing-facts sentence groups grades/GPA with optional content and says they could be supplied later; the course privacy rules exclude them from publication. Static architecture alone does not prove hosted operation.
+The missing-facts sentence suggests that grades/GPA could be supplied later. I exclude their publication under the course privacy rules. Static architecture alone does not prove that hosting works.
 
 ## Changes made
-Retain the strict no-marks privacy boundary; require actual post-deployment tests. No implementation existed in this exchange.
+I kept the no-marks privacy boundary and required actual post-deployment evidence. No implementation existed in this planning exchange.
 
 ## Verification sources
-Prepared requirements.csv, public-profile-baseline.json, Submission Guide privacy rules, actual Bolt planning response and screenshot.
+I refer to requirements.csv, public-profile-baseline.json, the Submission Guide privacy rules and the actual Bolt planning response/screenshot.

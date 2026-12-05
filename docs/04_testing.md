@@ -1,7 +1,9 @@
 # Testing, security and quality
 
 ## Method and traceability
-Tests were planned from stable Given/When/Then criteria before implementation.
+My test plan uses stable Given/When/Then criteria defined before implementation.
+I distinguish my personal checks and my friend's feedback from command execution
+and browser checks performed through AI-assisted automation.
 All16 AC appear in docs/tests.csv. Records use the required PASS/FAIL values and
 preserve actual dates, scope, evidence and corrections. Historical FAIL rows stay
 visible when a later retest passes; unperformed checks are not fabricated.
@@ -36,11 +38,12 @@ HTTPS and there are no captured JavaScript errors.
 Evidence: v9-hosted-browser-qa.json and genuine current desktop/mobile screenshots.
 Earlier checks followed both public GitHub destinations. The targets remain the
 approved profile and team project. Exact mailto recipient is checked in source and
-DOM. The owner personally confirmed that clicking email opened the correct
-recipient; the assistant did not send a message or work around browser policy.
+DOM. I personally clicked the email link and confirmed the correct recipient.
+The assistant did not send a message or work around browser policy.
 
 ## Additional browser compatibility checks, 5 December
-Actual native Safari desktop checks verified trusted HTTPS loading, the Kazakh
+The recorded native Safari desktop checks, executed through automation, verified
+trusted HTTPS loading, the Kazakh
 initial page, switching to English and Russian, translated profile/navigation/
 subject/contact text and window titles, subject search for 2104 returning
 CSCI2104 Databases, clearing back to21 subjects, contact navigation and separate
@@ -54,18 +57,19 @@ privacy text. Native control then lost its window, so no further Chrome result
 is inferred. The detailed 1280px/375px walkthrough remains the in-app browser run.
 
 ## Real human testing and translation review
-3 December: the owner confirmed personally reading all 3Version6 versions, reported
-working functionality and requested better design/more information. He explicitly
-confirmed that a friend performed the second reported test. Tester1 reported
-successful language switching, subject search, phone visibility and GitHub access,
-without defects. Phone/browser model was not supplied and is not invented. Menu
-opening and clear were not separately reported by the friend.
+3 December: I personally read all three Version 6 language versions, found the
+reported functionality working and requested better design and more information.
+My friend performed the other-person test and reported successful language
+switching, subject search, phone visibility and GitHub access without defects.
+I confirmed that this feedback came from my friend. The phone/browser model was
+not supplied. Menu opening and clearing were not separately reported.
 
-5 December: the owner confirmed the updated design and correct mail recipient,
-requested separate contact cells/neutral subtitle, then personally reviewed current
-KK/RU/EN and confirmed correct data/translations. Evidence is recorded in the
-owner-contact-feedback and owner-final-review JSON files. This is owner approval,
-not a new friend or teacher review. Teacher checkpoints remain not conducted.
+5 December: I confirmed the updated design and correct mail recipient and requested
+separate contact cells with a neutral subtitle. After the final update I personally
+reviewed KK/RU/EN and confirmed the data and translations. My replies remain in
+the owner-contact-feedback and owner-final-review JSON files. This is my personal
+review; it does not replace a friend or teacher review. Teacher checkpoints remain
+not conducted.
 
 ## Actual defects and correction history
 The first43 helper checks passed despite failed UI translation/count initialization;
@@ -78,14 +82,14 @@ RawVersion7 had empty artifact/plan lists despite data. It was held back. Versio
 completed renderers and richer design/content but retained a hardcoded English
 brand accessible-name defect. Version 9 removes that label, preserves the decorative
 monogram and uses the translated visible name. T-38 preserves the failure and T-39
-records the local retest. Mixed cached CSS/scripts produced the owner's screenshot;
+records the local retest. My screenshot showed mixed cached CSS/scripts;
 versioned local asset URLs and current hosted retests resolve that issue.
 
 ## Security, privacy, dependability and scope
 Search is literal, length-bounded and rendered with textContent. Language codes
 are validated and unavailable storage degrades gracefully. Static/source checks
 exclude unapproved URLs, secrets and numeric academic marks. Only the exact
-owner-approved email is permitted as public contact. No login, form submission,
+email I approved is permitted as public contact. No login, form submission,
 API key, analytics or backend exists. Source/history are checked before release;
 a public tagged repository backs up source. These bounded checks are not a
 security certification. Compatibility evidence covers the in-app browser and

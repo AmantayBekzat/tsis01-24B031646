@@ -6,7 +6,7 @@ model: not exposed (UI mode Standard)
 stage: review
 ---
 ## Prompt summary
-Read-only code review grounded in actual first-export source and independently reproduced browser failure.
+I requested a read-only review based on the actual first export and reproduced browser failure.
 
 ## Exact prompt
 
@@ -69,13 +69,13 @@ With F1, `t('subjects.count', lang)` is `undefined`, so `pickCountTemplate` (`ap
 Summary: one root-cause wiring bug (lookup root missing the language) explains the whole browser evidence pattern; one real external-asset leak; the rest are guards and unverified browser claims that must stay unclaimed.
 
 ## Output used
-Root-cause translation wiring assessment, metadata/menu consequences, external social-image cleanup proposal and integration-test recommendation.
+I used the recorded review to identify translation wiring, metadata/menu consequences, external social-image cleanup and the need for controller integration tests.
 
 ## Problems found
-The one-line lookup-root recommendation is incomplete for localized profile paths. The storage assessment overlooks a throwing window.localStorage getter outside the helper catch; independent controller regression C-07 reproduces this boundary.
+The one-line lookup-root suggestion is incomplete for localized profile paths. Its storage assessment misses a throwing window.localStorage getter outside the helper catch. Recorded regression C-07 reproduces that boundary.
 
 ## Changes made
-No website source was edited in the review. Candidate decisions and subsequent focused corrections are recorded separately.
+Website source was not edited during the review. The decision table distinguishes accepted, corrected and rejected suggestions using the actual source and test evidence.
 
 ## Verification sources
-Frozen first-source record; actual browser failure JSON/screenshot; controller-v1-results.json; complete Bolt response.
+I refer to the frozen first-source record, actual browser-failure JSON/screenshot, controller-v1-results.json and the complete Bolt response. Automated verification remains distinct from my personal content review.

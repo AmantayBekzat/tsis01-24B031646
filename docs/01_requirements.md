@@ -1,9 +1,9 @@
 # Requirements baseline
 
 ## Target audience
-Teachers reviewing the engineering process, fellow students exploring the owner's
-work, and people interested in the owner's learning profile. A visitor should
-understand the owner's education and current machine-learning interest quickly.
+Teachers reviewing the engineering process, fellow students exploring my
+work, and people interested in my learning profile. I want visitors to understand
+my education and current interest in machine learning quickly.
 
 ## User goals
 Read an accurate introduction, browse education and completed subjects, understand
@@ -41,14 +41,14 @@ high/medium/low and iterations are 1/2. Define requirements before generating co
 | 1 | First usable trilingual Bolt prototype with the public profile and required markers | Exact prompts, first usable output, baseline commit, initial tests/defects |
 | 2 | Focused corrections, verified agent review, responsive/local/public checks and release | Actual fixes, repeated affected tests, source commits, deployment and human feedback |
 
-Teacher requirements/design approvals are currently unrecorded. The owner reports
-no completed checkpoints. Record actual dates, feedback and changes when they occur;
-do not label internal planning as teacher supervision.
+I have not completed the teacher supervision checkpoints. I will record actual
+dates, feedback and resulting changes when they occur. Internal planning does
+not constitute teacher supervision.
 
 
-## Owner feedback and remaining iteration 2 backlog,3 December 2026
-The deployed prototype received positive functional feedback. The owner requests
-more polished light design and more profile information. Prioritize the completed
+## My feedback and iteration 2 backlog, 3 December 2026
+I reviewed the deployed prototype and found its functionality satisfactory.
+I requested a more polished light design and more profile information. Prioritize the completed
 language/storage/menu correctness over visual changes. Next, improve the hero,
 education/course hierarchy and project presentation, and expand the biography,
 verified coursework/project description and explicitly future ML-learning plans.
@@ -56,10 +56,10 @@ Preserve all eight markers,21 subjects and the privacy boundary. Do not invent
 experience, project features, dates, awards or proficiency. Source changes remain
 in the actual Bolt workflow after free-quota recovery, followed by repeated checks.
 
-## Iteration2 outcome,5 December 2026
-Actual BoltVersion9 completes the richer factual biography, verified Java/UML
-artifacts, future ML plan and light design requested by the owner. Contact cells
+## Iteration 2 outcome, 5 December 2026
+Bolt Version 9 completes the richer factual biography, verified Java/UML
+artifacts, future ML plan and light design I requested. Contact cells
 use the newly approved email and GitHub with short localized subtitles. Updated
 asset URLs resolve observed mixed-cache files. Repeated source/local/public tests
-and the owner's current3-language approval record the outcome. No teacher
+and my personal review of the current three-language content record the outcome. No teacher
 checkpoint or professional skill claim was invented.

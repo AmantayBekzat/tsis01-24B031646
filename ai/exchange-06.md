@@ -6,7 +6,7 @@ model: Not exposed in the project UI; Standard mode
 stage: refactoring
 ---
 ## Prompt summary
-Focused refactor following actual mobile menu/language and accessible-label findings.
+I requested a focused refactor following the recorded mobile menu/language and accessible-label findings.
 
 ## Exact prompt
 
@@ -39,13 +39,13 @@ The fixture's `classList.toggle` ignores the force argument, and the contract is
 [✗ Streaming failed before any output: You've hit the free plan's token limit for this month.]
 
 ## Output used
-Actual exported source changed app-core.js, app.js, content.js, index.html and styles.css. No generated regression file or refactoring-output.txt exists in the export. Independent checks are recorded separately.
+I retained the actual export containing changes to app-core.js, app.js, content.js, index.html and styles.css. The export has no generated regression file or refactoring-output.txt; separate checks remain individually recorded.
 
 ## Problems found
-The AI did not finish its promised checks or produce a final report. Its source edits must be verified independently and the AI stage completed later within the owner-approved Bolt workflow.
+Bolt stopped before its promised checks and final reply. I kept this exchange marked as interrupted and continued with the free Bolt workflow after quota recovery.
 
 ## Changes made
-Actual source extracts resolveText, synchronizes menu labels after language changes, changes mobile navigation to a full-width row, localizes skills/brand names, moves form submission to an event listener, corrects three Kazakh typos and darkens the muted text token.
+The actual Bolt source adds resolveText, synchronizes menu labels, moves mobile navigation to a full-width row, localizes skills/brand names, handles form submission through an event listener, corrects three Kazakh typos and darkens muted text.
 
 ## Verification sources
-Independent original43 and controller12 reruns passed on the actual Version6 export. Further browser, helper and contrast checks are recorded separately. No owner/human/teacher approval is implied.
+Separate automated reruns passed the original 43 helper and 12 controller checks on Version 6. Further browser, helper and contrast checks are recorded separately. These results do not substitute for my personal review, another person's test or teacher supervision.

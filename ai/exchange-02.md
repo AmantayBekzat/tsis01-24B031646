@@ -6,7 +6,7 @@ model: not exposed (UI mode Standard)
 stage: implementation
 ---
 ## Prompt summary
-Generate the first static trilingual personal portfolio using the sanitized exact profile and course data.
+I asked Bolt to generate the first static trilingual portfolio from my sanitized profile and course data.
 
 ## Exact prompt
 
@@ -323,13 +323,13 @@ Iteration 1 is built. Root-deployable files: `index.html`, `styles.css`, `conten
 One fix during checking: a stray empty translation key made two coverage checks fail; removing it brought the suite fully green.
 
 ## Output used
-Actual generated root static files and the reported Node check runner.
+I kept the actual first export, including its static files and reported Node check runner, as the baseline.
 
 ## Problems found
-Bolt reports a stray empty translation key fixed during its own checking. The visible preview says No preview available; this is not a verified browser pass. The reported43 passing checks still require independent execution.
+Bolt reports correcting an empty translation key during its checks. The preview still said No preview available. I do not treat its reported 43 checks as a browser pass or as independent execution.
 
 ## Changes made
-No host source edits before freezing/exporting this first output. Preview setup and independent tests follow.
+The first output was frozen/exported before source repairs. Preview setup and separate automated checks followed.
 
 ## Verification sources
-Actual Bolt project chat; first-build reply screenshot; first source export and later independent checks.
+My evidence includes the actual Bolt chat, first-build reply screenshot, first export and later independent automated checks.

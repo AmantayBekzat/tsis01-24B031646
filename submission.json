@@ -14,9 +14,9 @@
   ],
   "has_auth": false,
   "known_limitations": [
-    "Five teacher supervision checkpoints have not been conducted according to the owner; no checkpoint evidence is fabricated.",
+    "I have not completed the five teacher supervision checkpoints; no checkpoint evidence is fabricated.",
     "Browser evidence covers the in-app browser and actual Safari desktop language, search, reset, contact-navigation and reload checks. Chrome has a limited desktop load/render observation. No screen-reader test is claimed.",
-    "The friend test on3 December coveredVersion6. Later changes received current owner review and actual browser retesting.",
+    "My friend tested Version 6 on 3 December. I later reviewed current translations/data; automated browser retests are recorded separately.",
     "Three earlier Bolt attempts ended at the free quota. Their complete available progress is preserved alongside six completed exchanges.",
     "No public Bolt project share link is available; the optional platform-project URL is empty."
   ]

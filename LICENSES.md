@@ -2,9 +2,9 @@
 
 | Item | Source | Owner | License |
 | --- | --- | --- | --- |
-| Personal profile and interests | Owner-provided content, 2 December 2026 | Amantay Bekzat | Owner-authorized publication for this portfolio |
-| Subject codes and names | Owner-provided course names only | Course naming is attributed to KBTU; personal selection supplied by owner | Descriptive factual use; no transcript/document reproduced |
-| Public code and translations | Original TSIS implementation, with documented AI assistance | Project author Amantay Bekzat | Original generated project material authorized by the owner; no third-party UI package is used |
+| Personal profile and interests | My supplied profile content, 2 December 2026 | Amantay Bekzat | I approved publication for this portfolio |
+| Subject codes and names | My supplied course names only | Course naming is attributed to KBTU; personal selection supplied by me | Descriptive factual use; no transcript/document reproduced |
+| Public code and translations | Original TSIS implementation, with documented AI assistance | Project author Amantay Bekzat | Original generated project material I approved; no third-party UI package is used |
 | System fonts | Fonts installed on the visitor's device | Respective font owners | Not redistributed by this project |
 
 The actual exported website has no third-party photo, logo, icon package,
