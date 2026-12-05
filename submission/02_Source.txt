@@ -1,5 +1,7 @@
 Repository: https://github.com/AmantayBekzat/tsis01-24B031646
 Release tag: v1.0
-Vibe platform: Bolt.new
-Vibe platform project: https://bolt.new/~/sb1-zt7dbhm2
+Vibe platform: Bolt.new (https://bolt.new/)
+Public vibe platform project link: not available; access is restricted in Bolt.
+The optional Forms field and submission.json vibe_project_url are left empty.
+Actual prompts, responses and exported source are preserved in ai/ and docs/evidence/.
 Source folder: src/ (six static files matching the actual InfinityFree upload)

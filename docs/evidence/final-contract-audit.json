@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "method": "Repository/course-schema, document and bounded credential-pattern audit; no new browser/human test inferred",
+  "method": "Repository/revised-course-schema, document and bounded credential-pattern audit; real browser evidence is separately attributed",
   "checks": [
     {
       "name": "Exact required files exist",
@@ -12,6 +12,14 @@
     },
     {
       "name": "Manifest values and types",
+      "pass": true
+    },
+    {
+      "name": "Private Bolt editor is not a public share field",
+      "pass": true
+    },
+    {
+      "name": "Revised guide keeps manifest in root and out of form attachments",
       "pass": true
     },
     {
@@ -57,6 +65,14 @@
       "pass": true
     },
     {
+      "name": "Historical failure retained with completed correction",
+      "pass": true
+    },
+    {
+      "name": "Eight scoped Safari desktop records and evidence preserved",
+      "pass": true
+    },
+    {
       "name": "Nine real exchange records have required headings",
       "pass": true
     },
@@ -67,7 +83,7 @@
     {
       "name": "Reflection400-600 words",
       "pass": true,
-      "detail": 527
+      "detail": 541
     },
     {
       "name": "Editable diagrams and both planning wireframes",
@@ -89,8 +105,8 @@
       "name": "01_Report PDF text and geometry",
       "pass": true,
       "detail": {
-        "pages": 64,
-        "bytes": 371523
+        "pages": 69,
+        "bytes": 379737
       }
     },
     {
@@ -98,15 +114,27 @@
       "pass": true
     },
     {
+      "name": "01_Report scoped Safari observations included",
+      "pass": true
+    },
+    {
+      "name": "Report updated correction and exact test count",
+      "pass": true
+    },
+    {
       "name": "03_AI_Evidence PDF text and geometry",
       "pass": true,
       "detail": {
-        "pages": 80,
-        "bytes": 3972315
+        "pages": 82,
+        "bytes": 4486029
       }
     },
     {
       "name": "03_AI_Evidence current owner evidence present",
+      "pass": true
+    },
+    {
+      "name": "03_AI_Evidence scoped Safari observations included",
       "pass": true
     },
     {
@@ -125,15 +153,15 @@
       "name": "No credential/account patterns in current text/history",
       "pass": true,
       "detail": {
-        "currentTextFiles": 144,
-        "historicalTextBlobs": 205,
+        "currentTextFiles": 148,
+        "historicalTextBlobs": 227,
         "hits": []
       }
     }
   ],
-  "passed": 27,
+  "passed": 34,
   "failed": 0,
-  "testRows": 52,
-  "reflectionWords": 527,
-  "publication": "Read-only pre-publication audit; remote GitHub refs and Microsoft Forms submission are outside these checks."
+  "testRows": 60,
+  "reflectionWords": 541,
+  "publication": "Pre-publication file/schema audit. The owner explicitly authorized final publication; remote refs must be independently verified after push. Mandatory Microsoft Forms submission remains the owner action."
 }

@@ -3,36 +3,37 @@
   "files": [
     {
       "file": "submission/01_Report.pdf",
-      "bytes": 371523,
-      "sha256": "826cd835f5989e3c8f21c84e2ebdc401e19bb5ea4c79f8778569882552ab8024",
-      "pages": 64
+      "bytes": 379737,
+      "sha256": "63595deb624fe9d39e0e654a7c6c6f3c0f2fd4f554d35e0979d449a9b8d5814a",
+      "pages": 69
     },
     {
       "file": "submission/02_Source.txt",
-      "bytes": 238,
-      "sha256": "c126cc0507e2355b2291a57498a0a33a4a733b9ae4e795510a6f8d1f66684853"
+      "bytes": 448,
+      "sha256": "4bda694112fa56a8c76fe059576db197067ef8079a9367934eac2c6807bd02d5"
     },
     {
       "file": "submission/03_AI_Evidence.pdf",
-      "bytes": 3972315,
-      "sha256": "4810e3f122a0ce3068e660bcf72cfa9770914e0c0ccfd4e585406cf49cb276cf",
-      "pages": 80
+      "bytes": 4486029,
+      "sha256": "b581b1ab3f57dec98d2304070e69638fc3a8e34675ec6f828c94a23ab7da885e",
+      "pages": 82
     },
     {
       "file": "submission/04_Demo.txt",
-      "bytes": 392,
-      "sha256": "71d74e022058e7212b24478e1a016737b0016954866b3d8e026007f6e9cdba14"
+      "bytes": 517,
+      "sha256": "1e4365d60ee2804071edf17ced3608c1e2287ff951e0f776b440be65eccf4a08"
     },
     {
       "file": "submission/05_presentation.pptx",
-      "bytes": 48862,
-      "sha256": "c645a160556a8f9de2862817b2e8f99b902073496fda73c087767a86776048db"
+      "bytes": 49041,
+      "sha256": "62aa764b8a1ab9e401109b1bda81a6e89cc3cddc0659222203d61aaa125ab0e4"
     }
   ],
   "visualReview": {
-    "pdfPagesRenderedAndInspected": 144,
-    "method": "All64 report and80 evidence pages rendered with Poppler and reviewed in contact sheets, with full-size diagram/glyph checks. After copy-spacing cleanup all35 changed rendered pages compared/reviewed again.",
-    "pptxSlidesRenderedAndInspectedIndividually": 9,
+    "pdfPagesRenderedAndInspected": 151,
+    "method": "All69 report and82 evidence pages rendered with Poppler and reviewed in complete contact sheets. All14 changed report pages and two changed evidence pages inspected individually at full size. Unchanged pages retain previously reviewed content.",
+    "pptxSlidesRendered": 9,
+    "pptxMethod": "All9 slides rendered and overview reviewed. Six unchanged slide renders are pixel-identical to the previously individually reviewed slides; changed slides7-9 were inspected individually at full size.",
     "style": "White16:9 pages/slides, Arial-family black text, plain black-grid tables and genuine grayscale screenshot reproductions.",
     "visualDefectsRemaining": []
   },
@@ -43,6 +44,7 @@
     "structureLayoutFontFindings": 0,
     "nativePowerPointExecutionClaimed": false
   },
-  "sourceMatch": "Six current src files match actual BoltVersion9 export and uploaded source hashes. Only empty source scaffold removed.",
-  "scope": "Artifact and source audit, not a new website/user/teacher test."
+  "sourceMatch": "Six unchanged current src files match actual BoltVersion9 export and uploaded source hashes.",
+  "revision": "Updated revised-guide submission instructions and private-project URL handling; T-38 historical failure retained with completed T-39 correction; eight actual Safari desktop test records and genuine screenshot added.",
+  "scope": "Artifact/source audit; browser results are separately recorded; teacher checkpoint records unchanged."
 }

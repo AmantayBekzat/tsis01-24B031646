@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-05",
+  "site": "https://bekzat-amantay.freedev.app/",
+  "method": "Actual native browser UI observations through accessibility trees and screenshot, not a browser engine simulation",
+  "safari": {
+    "checks": [
+      {
+        "name": "Trusted HTTPS load and initial Kazakh content",
+        "result": "PASS"
+      },
+      {
+        "name": "Switch to English updates profile, navigation, course names, contact and window title",
+        "result": "PASS"
+      },
+      {
+        "name": "Search partial subject code 2104 returns CSCI2104 Databases with 1 subject found",
+        "result": "PASS"
+      },
+      {
+        "name": "Clear resets to 21 subjects found",
+        "result": "PASS"
+      },
+      {
+        "name": "Switch to Russian updates profile, contact subtitle and window title",
+        "result": "PASS"
+      },
+      {
+        "name": "Contact navigation reaches #contact and separate bordered email/GitHub cells render",
+        "result": "PASS"
+      },
+      {
+        "name": "English remains selected after actual reload",
+        "result": "PASS"
+      },
+      {
+        "name": "Return to Kazakh updates title and interface",
+        "result": "PASS"
+      }
+    ],
+    "evidence": [
+      "docs/evidence/safari-final-ax.txt",
+      "docs/evidence/safari-final-contact.png"
+    ],
+    "scope": "Desktop only; no Safari 375px, developer console or screen-reader check inferred; browser version not recorded"
+  },
+  "chrome": {
+    "result": "Current Russian desktop page visually loaded with new design, contact cells and privacy text",
+    "scope": "Limited load/render observation only. Native automation then lost the Chrome window; no Chrome language/search/mobile/console pass claimed."
+  },
+  "remaining": "No screen-reader result is claimed. Existing in-app-browser evidence separately covers 375px and 1280px."
+}

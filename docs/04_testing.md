@@ -39,6 +39,20 @@ approved profile and team project. Exact mailto recipient is checked in source a
 DOM. The owner personally confirmed that clicking email opened the correct
 recipient; the assistant did not send a message or work around browser policy.
 
+## Additional browser compatibility checks, 5 December
+Actual native Safari desktop checks verified trusted HTTPS loading, the Kazakh
+initial page, switching to English and Russian, translated profile/navigation/
+subject/contact text and window titles, subject search for 2104 returning
+CSCI2104 Databases, clearing back to21 subjects, contact navigation and separate
+contact cells, English preference after a real reload, and returning to Kazakh.
+Eight additional PASS records T-54 through T-61 bring the traceability log to60
+executed records (59 PASS and one preserved historical FAIL). Evidence:
+cross-browser-final-review.json, safari-final-ax.txt and safari-final-contact.png.
+Safari mobile dimensions, console and a screen reader were not checked.
+Chrome visibly loaded the current Russian desktop design, contact cells and
+privacy text. Native control then lost its window, so no further Chrome result
+is inferred. The detailed 1280px/375px walkthrough remains the in-app browser run.
+
 ## Real human testing and translation review
 3 December: the owner confirmed personally reading all 3Version6 versions, reported
 working functionality and requested better design/more information. He explicitly
@@ -74,5 +88,6 @@ exclude unapproved URLs, secrets and numeric academic marks. Only the exact
 owner-approved email is permitted as public contact. No login, form submission,
 API key, analytics or backend exists. Source/history are checked before release;
 a public tagged repository backs up source. These bounded checks are not a
-security certification. Compatibility evidence covers the in-app browser only;
-no independent Chrome/Safari or screen-reader result is claimed.
+security certification. Compatibility evidence covers the in-app browser and
+the scoped desktop Safari checks above, with a limited Chrome render observation.
+No screen-reader result is claimed.

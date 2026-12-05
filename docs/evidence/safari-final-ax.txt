@@ -1,0 +1,770 @@
+The following is a diff from the previous accessibility tree for Window: "Bekzat Amantay — personal page" with ~ and + representing changed and added elements, respectively. Removed elements are summarized by ID range.
+Removed element IDs: 101, 103-105, 108, 111, 119, 121, 123-124, 126, 128, 131-132, 136, 138, 140-181, 184-185, 187-191, 194, 198-199, 201, 203-206, 210-212, 214-219, 222-223, 228-231
+~0 стандартное окно Bekzat Amantay — personal page, ID: SafariWindow?IsSecure=true&UUID=922C3C41-4A9C-488D-957E-227D75D79DC4, Secondary Actions: Raise
+~				81 Содержимое HTML Description: Bekzat Amantay — personal page, URL: bekzat-amantay.freedev.app/?i=1
+~					82 link Skip to main content, Value: bekzat-amantay.freedev.app/?i=1#main
+~						84 link Bekzat Amantay, Value: bekzat-amantay.freedev.app/?i=1#intro
+~						85 container Main navigation
+~								87 link Intro, Value: bekzat-amantay.freedev.app/?i=1#intro
+~								88 link Education, Value: bekzat-amantay.freedev.app/?i=1#education
+~								89 link Subjects, Value: bekzat-amantay.freedev.app/?i=1#subjects
+~								90 link Activities, Value: bekzat-amantay.freedev.app/?i=1#activities
+~								91 link Projects, Value: bekzat-amantay.freedev.app/?i=1#projects
+~								92 link Plans, Value: bekzat-amantay.freedev.app/?i=1#plans
+~								93 link Contact, Value: bekzat-amantay.freedev.app/?i=1#contact
+~								94 link Privacy, Value: bekzat-amantay.freedev.app/?i=1#privacy
+~						95 container Language selection
+~							96 кнопка переключения Қазақша, Value: off
+~							98 кнопка переключения English, Value: on
+~						100 container Bekzat Amantay
++							235 текст HELLO, I AM
+~							102 заголовок Bekzat Amantay, Value: 1
++								236 текст Bekzat Amantay
++							237 текст Information Systems student
++							238 текст I am a third-year Information Systems student at KBTU. I am currently learning machine learning and considering it as a future career direction. My coursework has included statistics, linear algebra, algorithms and data structures, databases, object-oriented programming and web development. Before university I studied at Gymnasium No. 140 named after Mukagali Makatayev in Almaty.
+~							106 link View project, Value: bekzat-amantay.freedev.app/?i=1#projects
+~							107 link Get in touch, Value: bekzat-amantay.freedev.app/?i=1#contact
++							239 текст Currently learning machine learning.
+~							109 container Technologies
+~								110 заголовок TECHNOLOGIES, Value: 2
++									240 текст TECHNOLOGIES
+~						117 container Education
+~							118 заголовок Education, Value: 2
++								241 текст Education
+~							120 container Information Systems
++								242 текст KBTU
+~								122 заголовок Information Systems, Value: 3
++									243 текст Information Systems
++								244 текст Third year
+~							125 container Gymnasium No. 140 named after Mukagali Makatayev, Almaty
++								245 текст SCHOOL
+~								127 заголовок Gymnasium No. 140 named after Mukagali Makatayev, Almaty, Value: 3
++									246 текст Gymnasium No. 140 named after Mukagali Makatayev, Almaty
+~						129 container Subjects
+~							130 заголовок Subjects, Value: 2
++								247 текст Subjects
++							248 текст Codes and names of the courses I have taken (no grades or scores are published).
+~								134 текст Search subjects
+~								135 текстовое поле поиска (settable) Search subjects, Placeholder: Code or name
++									249 текст Code or name
+~								137 кнопка Clear the search query
++								250 текст 21 subjects found
+~							139 container Subject list
++								251 container
++									252 text LAN1196 Foreign Language: English, Basic A2
++								253 container
++									254 text INFT1101 Information and Communication Technologies
++								255 container
++									256 text HUM1101 History of Kazakhstan
++								257 container
++									258 text MAT1245 Calculus I
++								259 container
++									260 text MATH1203 Linear Algebra for Engineers
++								261 container
++									262 text CSCI1103 Programming Principles I
++								263 container
++									264 text CSCI1102 Discrete Structures
++								265 container
++									266 text MAT1246 Calculus II
++								267 container
++									268 text HUM1141 Social and Political Studies: Political Science, Sociology, Cultural Studies and Psychology
++								269 container
++									270 text CSCI1204 Programming Principles II
++								271 container
++									272 text CSCI2105 Algorithms and Data Structures
++								273 container
++									274 text CSCI3115 Computer Systems Architecture
++								275 container
++									276 text CSCI2104 Databases
++								277 container
++									278 text LAN1119 Russian Language
++								279 container
++									280 text STAT2201 Statistics
++								281 container
++									282 text PHE108 Physical Education
++								283 container
++									284 text INFT2205 Web Development
++								285 container
++									286 text INFT2102 IT Infrastructure and Computer Networks
++								287 container
++									288 text CSCI1403 Game Design I
++								289 container
++									290 text CSCI2106 Object-Oriented Programming and Design
++								291 container
++									292 text LAN1176 Professional Kazakh Language C2
+~						182 container Activities
+~							183 заголовок Activities, Value: 2
++								293 текст Activities
++							294 текст What I do outside my studies.
++								295 container Sport
++								296 container Music
++								297 container Learning guitar
++								298 container Reading
++								299 container Walking with friends
+~						192 container Projects
+~							193 заголовок Projects, Value: 2
++								300 текст Projects
++								301 текст Team project
++								302 текст A team OOP course project: a Java console application with UML use-case and class diagrams.
+~								200 заголовок CONFIRMED IN THE REPOSITORY, Value: 4
++									303 текст CONFIRMED IN THE REPOSITORY
++									304 container Java console application — a program that runs in the terminal, without a graphical interface.
++									305 container UML use-case diagram — a diagram showing the ways a user interacts with the system.
++									306 container UML class diagram — a diagram showing the system’s classes and how they relate.
++								307 текст Technology: Java
+~								207 link Open repository (GitHub), Value: github.com/AmantayBekzat/OOP-Project
+~						208 container Plans
+~							209 заголовок Plans, Value: 2
++								308 текст Plans
++							309 текст These are plans for the future, not completed work.
++							310 текст I want to grow in machine learning by strengthening my mathematics and programming foundations and gradually taking on practical work with data.
++								311 container Strengthen my mathematics and programming foundations
++									312 текст 1. Strengthen my mathematics and programming foundations
++								313 container Practise with small data problems
++									314 текст 2. Practise with small data problems
++								315 container Document my future learning projects
++									316 текст 3. Document my future learning projects
+~						220 container Contact
+~							221 заголовок Contact, Value: 2
++								317 текст Contact
++							318 текст Ways to get in touch
+~							224 link EMAIL amantaybekzat07@gmail.com, Value: mailto:amantaybekzat07@gmail.com
+~							225 link GITHUB PROFILE github.com/AmantayBekzat, Value: github.com/AmantayBekzat
+~						226 container Privacy
+~							227 заголовок Privacy, Value: 2
++								319 текст Privacy
++							320 текст This page shows only public profile information: my university, major, year of study, course codes and names, a study project, interests, a GitHub link, and an email address the owner has approved for publication. No grades, GPA, credit totals, student ID, other private contacts, photo or awards are published. The language buttons may store the chosen language only on your device (localStorage); the page collects no other data.
++							321 текст When you follow the GitHub link, that platform’s own terms apply.
++					322 текст Personal page. Last updated: December 2026.
+~			233 кнопка Меню страницы, ID: AssistantButton
+The focused UI element is 81 Содержимое HTML Description: Bekzat Amantay — personal page, URL: bekzat-amantay.freedev.app/?i=1
+
+The following is a diff from the previous accessibility tree for Window: "Bekzat Amantay — personal page" with ~ and + representing changed and added elements, respectively. Removed elements are summarized by ID range.
+Removed element IDs: 249-292
+~								135 текстовое поле поиска (settable) Search subjects, Value: 2104, Placeholder: Code or name
++									323 текст (settable) 2104
++									324 кнопка отменить
++								325 текст 1 subject found
++								326 container
++									327 text CSCI2104 Databases
+~				232 полоса прокрутки (settable, float) 0.06924384
+The focused UI element is 135 текстовое поле поиска (settable) Search subjects, Value: 2104, Placeholder: Code or name
+
+The following is a diff from the previous accessibility tree for Window: "Bekzat Amantay — personal page" with ~ and + representing changed and added elements, respectively. Removed elements are summarized by ID range.
+Removed element IDs: 324-327
+~								135 текстовое поле поиска (settable) Search subjects, Placeholder: Code or name
+~									323 текст Code or name
++								324 текст 21 subjects found
++								325 container
++									326 text LAN1196 Foreign Language: English, Basic A2
++								327 container
++									328 text INFT1101 Information and Communication Technologies
++								329 container
++									330 text HUM1101 History of Kazakhstan
++								331 container
++									332 text MAT1245 Calculus I
++								333 container
++									334 text MATH1203 Linear Algebra for Engineers
++								335 container
++									336 text CSCI1103 Programming Principles I
++								337 container
++									338 text CSCI1102 Discrete Structures
++								339 container
++									340 text MAT1246 Calculus II
++								341 container
++									342 text HUM1141 Social and Political Studies: Political Science, Sociology, Cultural Studies and Psychology
++								343 container
++									344 text CSCI1204 Programming Principles II
++								345 container
++									346 text CSCI2105 Algorithms and Data Structures
++								347 container
++									348 text CSCI3115 Computer Systems Architecture
++								349 container
++									350 text CSCI2104 Databases
++								351 container
++									352 text LAN1119 Russian Language
++								353 container
++									354 text STAT2201 Statistics
++								355 container
++									356 text PHE108 Physical Education
++								357 container
++									358 text INFT2205 Web Development
++								359 container
++									360 text INFT2102 IT Infrastructure and Computer Networks
++								361 container
++									362 text CSCI1403 Game Design I
++								363 container
++									364 text CSCI2106 Object-Oriented Programming and Design
++								365 container
++									366 text LAN1176 Professional Kazakh Language C2
+~				232 полоса прокрутки (settable, float) 0.05312907
+The focused UI element is 135 текстовое поле поиска (settable) Search subjects, Placeholder: Code or name
+
+The following is a diff from the previous accessibility tree for Window: "Бекзат Амантай — личная страница" with ~ and + representing changed and added elements, respectively. Removed elements are summarized by ID range.
+Removed element IDs: 323-366
+~0 стандартное окно Бекзат Амантай — личная страница, ID: SafariWindow?IsSecure=true&UUID=922C3C41-4A9C-488D-957E-227D75D79DC4, Secondary Actions: Raise
+~				81 Содержимое HTML Description: Бекзат Амантай — личная страница, URL: bekzat-amantay.freedev.app/?i=1
+~					82 link Перейти к основному содержанию, Value: bekzat-amantay.freedev.app/?i=1#main
+~						84 link Бекзат Амантай, Value: bekzat-amantay.freedev.app/?i=1#intro
+~						85 container Основная навигация
+~								87 link Вступление, Value: bekzat-amantay.freedev.app/?i=1#intro
+~								88 link Образование, Value: bekzat-amantay.freedev.app/?i=1#education
+~								89 link Предметы, Value: bekzat-amantay.freedev.app/?i=1#subjects
+~								90 link Интересы, Value: bekzat-amantay.freedev.app/?i=1#activities
+~								91 link Проекты, Value: bekzat-amantay.freedev.app/?i=1#projects
+~								92 link Планы, Value: bekzat-amantay.freedev.app/?i=1#plans
+~								93 link Контакт, Value: bekzat-amantay.freedev.app/?i=1#contact
+~								94 link Приватность, Value: bekzat-amantay.freedev.app/?i=1#privacy
+~						95 container Выбор языка
+~							97 кнопка переключения Русский, Value: on
+~							98 кнопка переключения English, Value: off
+~						100 container Бекзат Амантай
+~							235 текст ЗДРАВСТВУЙТЕ, Я
+~							102 заголовок Бекзат Амантай, Value: 1
+~								236 текст Бекзат Амантай
+~							237 текст Студент информационных систем
+~							238 текст Я учусь на третьем курсе КБТУ по специальности «Информационные системы». Сейчас изучаю машинное обучение и рассматриваю его как будущее профессиональное направление. В рамках учебной программы я изучил статистику, линейную алгебру, алгоритмы и структуры данных, базы данных, объектно-ориентированное программирование и веб-разработку. До университета учился в гимназии №140 имени Мукагали Макатаева в Алматы.
+~							106 link Посмотреть проект, Value: bekzat-amantay.freedev.app/?i=1#projects
+~							107 link Связаться, Value: bekzat-amantay.freedev.app/?i=1#contact
+~							239 текст Сейчас изучаю машинное обучение.
+~							109 container Технологии
+~								110 заголовок ТЕХНОЛОГИИ, Value: 2
+~									240 текст ТЕХНОЛОГИИ
+~						117 container Образование
+~							118 заголовок Образование, Value: 2
+~								241 текст Образование
+~							120 container Информационные системы
+~								242 текст КБТУ (KBTU)
+~								122 заголовок Информационные системы, Value: 3
+~									243 текст Информационные системы
+~								244 текст 3-й курс
+~							125 container Гимназия №140 имени Мукагали Макатаева, Алматы
+~								245 текст ШКОЛА
+~								127 заголовок Гимназия №140 имени Мукагали Макатаева, Алматы, Value: 3
+~									246 текст Гимназия №140 имени Мукагали Макатаева, Алматы
+~						129 container Предметы
+~							130 заголовок Предметы, Value: 2
+~								247 текст Предметы
+~							248 текст Коды и названия пройденных предметов (оценки и баллы не публикуются).
+~								134 текст Поиск по предметам
+~								135 текстовое поле поиска (settable) Поиск по предметам, Placeholder: Код или название
++									249 текст Код или название
+~								137 кнопка Очистить поисковый запрос
++								250 текст Найдено предметов: 21
+~							139 container Список предметов
++								251 container
++									252 text LAN1196 Иностранный язык: английский, базовый A2
++								253 container
++									254 text INFT1101 Информационно-коммуникационные технологии
++								255 container
++									256 text HUM1101 История Казахстана
++								257 container
++									258 text MAT1245 Исчисление I
++								259 container
++									260 text MATH1203 Линейная алгебра для инженеров
++								261 container
++									262 text CSCI1103 Принципы программирования I
++								263 container
++									264 text CSCI1102 Дискретные структуры
++								265 container
++									266 text MAT1246 Исчисление II
++								267 container
++									268 text HUM1141 Модуль социально-политических знаний: политология, социология, культурология, психология
++								269 container
++									270 text CSCI1204 Принципы программирования II
++								271 container
++									272 text CSCI2105 Алгоритмы и структуры данных
++								273 container
++									274 text CSCI3115 Архитектура компьютерных систем
++								275 container
++									276 text CSCI2104 Базы данных
++								277 container
++									278 text LAN1119 Русский язык
++								279 container
++									280 text STAT2201 Статистика
++								281 container
++									282 text PHE108 Физическая культура
++								283 container
++									284 text INFT2205 Web-разработка
++								285 container
++									286 text INFT2102 ИТ-инфраструктура и компьютерные сети
++								287 container
++									288 text CSCI1403 Игровой дизайн I
++								289 container
++									290 text CSCI2106 Объектно-ориентированное программирование и дизайн
++								291 container
++									292 text LAN1176 Профессиональный казахский язык C2
+~						182 container Интересы
+~							183 заголовок Интересы, Value: 2
+~								293 текст Интересы
+~							294 текст Чем я занимаюсь вне учёбы.
+~								295 container Спорт
+~								296 container Музыка
+~								297 container Учусь играть на гитаре
+~								298 container Чтение
+~								299 container Прогулки с друзьями
+~						192 container Проекты
+~							193 заголовок Проекты, Value: 2
+~								300 текст Проекты
+~								301 текст Командный проект
+~								302 текст Командный учебный проект по ООП: Java-консольное приложение, UML-диаграммы вариантов использования и классов.
+~								200 заголовок ПОДТВЕРЖДЕНО В РЕПОЗИТОРИИ, Value: 4
+~									303 текст ПОДТВЕРЖДЕНО В РЕПОЗИТОРИИ
+~									304 container Java-консольное приложение — программа, работающая в терминале, без графического интерфейса.
+~									305 container UML-диаграмма вариантов использования — схема, показывающая сценарии работы пользователя с системой.
+~									306 container UML-диаграмма классов — схема, показывающая классы системы и связи между ними.
+~								307 текст Технология: Java
+~								207 link Открыть репозиторий (GitHub), Value: github.com/AmantayBekzat/OOP-Project
+~						208 container Планы
+~							209 заголовок Планы, Value: 2
+~								308 текст Планы
+~							309 текст Это планы на будущее, а не уже выполненная работа.
+~							310 текст Хочу развиваться в машинном обучении: укреплять знания математики и программирования и постепенно переходить к практическим задачам с данными.
+~								311 container Укрепить основы математики и программирования
+~									312 текст 1. Укрепить основы математики и программирования
+~								313 container Практиковаться на небольших задачах с данными
+~									314 текст 2. Практиковаться на небольших задачах с данными
+~								315 container Документировать будущие учебные проекты
+~									316 текст 3. Документировать будущие учебные проекты
+~						220 container Контакт
+~							221 заголовок Контакт, Value: 2
+~								317 текст Контакт
+~							318 текст Варианты связи
+~							224 link ЭЛЕКТРОННАЯ ПОЧТА amantaybekzat07@gmail.com, Value: mailto:amantaybekzat07@gmail.com
+~							225 link ПРОФИЛЬ НА GITHUB github.com/AmantayBekzat, Value: github.com/AmantayBekzat
+~						226 container Приватность
+~							227 заголовок Приватность, Value: 2
+~								319 текст Приватность
+~							320 текст На этой странице приведены только сведения из открытого профиля: учебное заведение, специальность, курс, коды и названия предметов, учебный проект, интересы, ссылка на GitHub и адрес электронной почты, публикацию которого подтвердил владелец. Оценки, GPA, кредиты, номер студента, прочие личные контакты, фотография и награды не публикуются. Кнопка выбора языка может сохранить выбранный язык только в вашем устройстве (localStorage); страница не собирает другие данные.
+~							321 текст При переходе на GitHub действуют правила самой этой платформы.
+~					322 текст Личная страница. Последнее обновление: декабрь 2026 года.
+~				232 полоса прокрутки (settable, float) 0.03142857
+The focused UI element is 81 Содержимое HTML Description: Бекзат Амантай — личная страница, URL: bekzat-amantay.freedev.app/?i=1
+
+The following is a diff from the previous accessibility tree for Window: "Бекзат Амантай — личная страница" with ~ and + representing changed and added elements, respectively. Removed elements are summarized by ID range.
+~				81 Содержимое HTML Description: Бекзат Амантай — личная страница, URL: bekzat-amantay.freedev.app/?i=1#contact
+~				232 полоса прокрутки (settable, float) 0.7253968
+~			61 текстовое поле (settable) Description: поле смарт-поиска, Value: https://bekzat-amantay.freedev.app/?i=1#contact, ID: WEB_BROWSER_ADDRESS_AND_SEARCH_FIELD
+The focused UI element is 81 Содержимое HTML Description: Бекзат Амантай — личная страница, URL: bekzat-amantay.freedev.app/?i=1#contact
+
+EN AND RELOAD
+The following is a diff from the previous accessibility tree for Window: "Bekzat Amantay — personal page" with ~ and + representing changed and added elements, respectively. Removed elements are summarized by ID range.
+~0 стандартное окно Bekzat Amantay — personal page, ID: SafariWindow?IsSecure=true&UUID=922C3C41-4A9C-488D-957E-227D75D79DC4, Secondary Actions: Raise
+~				81 Содержимое HTML Description: Bekzat Amantay — personal page, URL: bekzat-amantay.freedev.app/?i=1#contact
+~					82 link Skip to main content, Value: bekzat-amantay.freedev.app/?i=1#main
+~						84 link Bekzat Amantay, Value: bekzat-amantay.freedev.app/?i=1#intro
+~						85 container Main navigation
+~								87 link Intro, Value: bekzat-amantay.freedev.app/?i=1#intro
+~								88 link Education, Value: bekzat-amantay.freedev.app/?i=1#education
+~								89 link Subjects, Value: bekzat-amantay.freedev.app/?i=1#subjects
+~								90 link Activities, Value: bekzat-amantay.freedev.app/?i=1#activities
+~								91 link Projects, Value: bekzat-amantay.freedev.app/?i=1#projects
+~								92 link Plans, Value: bekzat-amantay.freedev.app/?i=1#plans
+~								93 link Contact, Value: bekzat-amantay.freedev.app/?i=1#contact
+~								94 link Privacy, Value: bekzat-amantay.freedev.app/?i=1#privacy
+~						95 container Language selection
+~							97 кнопка переключения Русский, Value: off
+~							98 кнопка переключения English, Value: on
+~						100 container Bekzat Amantay
+~							235 текст HELLO, I AM
+~							102 заголовок Bekzat Amantay, Value: 1
+~								236 текст Bekzat Amantay
+~							237 текст Information Systems student
+~							238 текст I am a third-year Information Systems student at KBTU. I am currently learning machine learning and considering it as a future career direction. My coursework has included statistics, linear algebra, algorithms and data structures, databases, object-oriented programming and web development. Before university I studied at Gymnasium No. 140 named after Mukagali Makatayev in Almaty.
+~							106 link View project, Value: bekzat-amantay.freedev.app/?i=1#projects
+~							107 link Get in touch, Value: bekzat-amantay.freedev.app/?i=1#contact
+~							239 текст Currently learning machine learning.
+~							109 container Technologies
+~								110 заголовок TECHNOLOGIES, Value: 2
+~									240 текст TECHNOLOGIES
+~						117 container Education
+~							118 заголовок Education, Value: 2
+~								241 текст Education
+~							120 container Information Systems
+~								242 текст KBTU
+~								122 заголовок Information Systems, Value: 3
+~									243 текст Information Systems
+~								244 текст Third year
+~							125 container Gymnasium No. 140 named after Mukagali Makatayev, Almaty
+~								245 текст SCHOOL
+~								127 заголовок Gymnasium No. 140 named after Mukagali Makatayev, Almaty, Value: 3
+~									246 текст Gymnasium No. 140 named after Mukagali Makatayev, Almaty
+~						129 container Subjects
+~							130 заголовок Subjects, Value: 2
+~								247 текст Subjects
+~							248 текст Codes and names of the courses I have taken (no grades or scores are published).
+~								134 текст Search subjects
+~								135 текстовое поле поиска (settable) Search subjects, Placeholder: Code or name
+~									249 текст Code or name
+~								137 кнопка Clear the search query
+~								250 текст 21 subjects found
+~							139 container Subject list
+~									252 text LAN1196 Foreign Language: English, Basic A2
+~									254 text INFT1101 Information and Communication Technologies
+~									256 text HUM1101 History of Kazakhstan
+~									258 text MAT1245 Calculus I
+~									260 text MATH1203 Linear Algebra for Engineers
+~									262 text CSCI1103 Programming Principles I
+~									264 text CSCI1102 Discrete Structures
+~									266 text MAT1246 Calculus II
+~									268 text HUM1141 Social and Political Studies: Political Science, Sociology, Cultural Studies and Psychology
+~									270 text CSCI1204 Programming Principles II
+~									272 text CSCI2105 Algorithms and Data Structures
+~									274 text CSCI3115 Computer Systems Architecture
+~									276 text CSCI2104 Databases
+~									278 text LAN1119 Russian Language
+~									280 text STAT2201 Statistics
+~									282 text PHE108 Physical Education
+~									284 text INFT2205 Web Development
+~									286 text INFT2102 IT Infrastructure and Computer Networks
+~									288 text CSCI1403 Game Design I
+~									290 text CSCI2106 Object-Oriented Programming and Design
+~									292 text LAN1176 Professional Kazakh Language C2
+~						182 container Activities
+~							183 заголовок Activities, Value: 2
+~								293 текст Activities
+~							294 текст What I do outside my studies.
+~								295 container Sport
+~								296 container Music
+~								297 container Learning guitar
+~								298 container Reading
+~								299 container Walking with friends
+~						192 container Projects
+~							193 заголовок Projects, Value: 2
+~								300 текст Projects
+~								301 текст Team project
+~								302 текст A team OOP course project: a Java console application with UML use-case and class diagrams.
+~								200 заголовок CONFIRMED IN THE REPOSITORY, Value: 4
+~									303 текст CONFIRMED IN THE REPOSITORY
+~									304 container Java console application — a program that runs in the terminal, without a graphical interface.
+~									305 container UML use-case diagram — a diagram showing the ways a user interacts with the system.
+~									306 container UML class diagram — a diagram showing the system’s classes and how they relate.
+~								307 текст Technology: Java
+~								207 link Open repository (GitHub), Value: github.com/AmantayBekzat/OOP-Project
+~						208 container Plans
+~							209 заголовок Plans, Value: 2
+~								308 текст Plans
+~							309 текст These are plans for the future, not completed work.
+~							310 текст I want to grow in machine learning by strengthening my mathematics and programming foundations and gradually taking on practical work with data.
+~								311 container Strengthen my mathematics and programming foundations
+~									312 текст 1. Strengthen my mathematics and programming foundations
+~								313 container Practise with small data problems
+~									314 текст 2. Practise with small data problems
+~								315 container Document my future learning projects
+~									316 текст 3. Document my future learning projects
+~						220 container Contact
+~							221 заголовок Contact, Value: 2
+~								317 текст Contact
+~							318 текст Ways to get in touch
+~							224 link EMAIL amantaybekzat07@gmail.com, Value: mailto:amantaybekzat07@gmail.com
+~							225 link GITHUB PROFILE github.com/AmantayBekzat, Value: github.com/AmantayBekzat
+~						226 container Privacy
+~							227 заголовок Privacy, Value: 2
+~								319 текст Privacy
+~							320 текст This page shows only public profile information: my university, major, year of study, course codes and names, a study project, interests, a GitHub link, and an email address the owner has approved for publication. No grades, GPA, credit totals, student ID, other private contacts, photo or awards are published. The language buttons may store the chosen language only on your device (localStorage); the page collects no other data.
+~							321 текст When you follow the GitHub link, that platform’s own terms apply.
+~					322 текст Personal page. Last updated: December 2026.
+The focused UI element is 81 Содержимое HTML Description: Bekzat Amantay — personal page, URL: bekzat-amantay.freedev.app/?i=1#contact
+The following is a diff from the previous accessibility tree for Window: "Bekzat Amantay — personal page" with ~ and + representing changed and added elements, respectively. Removed elements are summarized by ID range.
+Removed element IDs: 80-100, 102, 106-107, 109-110, 112-118, 120, 122, 125, 127, 129-130, 133-135, 137, 139, 182-183, 186, 192-193, 195-197, 200, 202, 207-209, 213, 220-221, 224-227, 232, 235-322
++			235 область прокрутки
++				236 Содержимое HTML Description: Bekzat Amantay — personal page, URL: bekzat-amantay.freedev.app/?i=1#contact
++					237 link Skip to main content, Value: bekzat-amantay.freedev.app/?i=1#main
++					238 container
++						239 link Bekzat Amantay, Value: bekzat-amantay.freedev.app/?i=1#intro
++						240 container Main navigation
++							241 список содержимого
++								242 link Intro, Value: bekzat-amantay.freedev.app/?i=1#intro
++								243 link Education, Value: bekzat-amantay.freedev.app/?i=1#education
++								244 link Subjects, Value: bekzat-amantay.freedev.app/?i=1#subjects
++								245 link Activities, Value: bekzat-amantay.freedev.app/?i=1#activities
++								246 link Projects, Value: bekzat-amantay.freedev.app/?i=1#projects
++								247 link Plans, Value: bekzat-amantay.freedev.app/?i=1#plans
++								248 link Contact, Value: bekzat-amantay.freedev.app/?i=1#contact
++								249 link Privacy, Value: bekzat-amantay.freedev.app/?i=1#privacy
++						250 container Language selection
++							251 кнопка переключения Қазақша, Value: off
++							252 кнопка переключения Русский, Value: off
++							253 кнопка переключения English, Value: on
++					254 container
++						255 container Bekzat Amantay
++							256 текст HELLO, I AM
++							257 заголовок Bekzat Amantay, Value: 1
++								258 текст Bekzat Amantay
++							259 текст Information Systems student
++							260 текст I am a third-year Information Systems student at KBTU. I am currently learning machine learning and considering it as a future career direction. My coursework has included statistics, linear algebra, algorithms and data structures, databases, object-oriented programming and web development. Before university I studied at Gymnasium No. 140 named after Mukagali Makatayev in Almaty.
++							261 link View project, Value: bekzat-amantay.freedev.app/?i=1#projects
++							262 link Get in touch, Value: bekzat-amantay.freedev.app/?i=1#contact
++							263 текст Currently learning machine learning.
++							264 container Technologies
++								265 заголовок TECHNOLOGIES, Value: 2
++									266 текст TECHNOLOGIES
++								267 container
++									268 container Python
++									269 container SQL
++									270 container C++
++									271 container Java
++						272 container Education
++							273 заголовок Education, Value: 2
++								274 текст Education
++							275 container Information Systems
++								276 текст KBTU
++								277 заголовок Information Systems, Value: 3
++									278 текст Information Systems
++								279 текст Third year
++							280 container Gymnasium No. 140 named after Mukagali Makatayev, Almaty
++								281 текст SCHOOL
++								282 заголовок Gymnasium No. 140 named after Mukagali Makatayev, Almaty, Value: 3
++									283 текст Gymnasium No. 140 named after Mukagali Makatayev, Almaty
++						284 container Subjects
++							285 заголовок Subjects, Value: 2
++								286 текст Subjects
++							287 текст Codes and names of the courses I have taken (no grades or scores are published).
++							288 container
++								289 текст Search subjects
++								290 текстовое поле поиска (settable) Search subjects, Placeholder: Code or name
++									291 текст Code or name
++								292 кнопка Clear the search query
++								293 текст 21 subjects found
++							294 container Subject list
++								295 container
++									296 text LAN1196 Foreign Language: English, Basic A2
++								297 container
++									298 text INFT1101 Information and Communication Technologies
++								299 container
++									300 text HUM1101 History of Kazakhstan
++								301 container
++									302 text MAT1245 Calculus I
++								303 container
++									304 text MATH1203 Linear Algebra for Engineers
++								305 container
++									306 text CSCI1103 Programming Principles I
++								307 container
++									308 text CSCI1102 Discrete Structures
++								309 container
++									310 text MAT1246 Calculus II
++								311 container
++									312 text HUM1141 Social and Political Studies: Political Science, Sociology, Cultural Studies and Psychology
++								313 container
++									314 text CSCI1204 Programming Principles II
++								315 container
++									316 text CSCI2105 Algorithms and Data Structures
++								317 container
++									318 text CSCI3115 Computer Systems Architecture
++								319 container
++									320 text CSCI2104 Databases
++								321 container
++									322 text LAN1119 Russian Language
++								323 container
++									324 text STAT2201 Statistics
++								325 container
++									326 text PHE108 Physical Education
++								327 container
++									328 text INFT2205 Web Development
++								329 container
++									330 text INFT2102 IT Infrastructure and Computer Networks
++								331 container
++									332 text CSCI1403 Game Design I
++								333 container
++									334 text CSCI2106 Object-Oriented Programming and Design
++								335 container
++									336 text LAN1176 Professional Kazakh Language C2
++						337 container Activities
++							338 заголовок Activities, Value: 2
++								339 текст Activities
++							340 текст What I do outside my studies.
++							341 container
++								342 container Sport
++								343 container Music
++								344 container Learning guitar
++								345 container Reading
++								346 container Walking with friends
++						347 container Projects
++							348 заголовок Projects, Value: 2
++								349 текст Projects
++							350 container University System
++								351 заголовок University System, Value: 3
++									352 текст University System
++								353 текст Team project
++								354 текст A team OOP course project: a Java console application with UML use-case and class diagrams.
++								355 заголовок CONFIRMED IN THE REPOSITORY, Value: 4
++									356 текст CONFIRMED IN THE REPOSITORY
++								357 container
++									358 container Java console application — a program that runs in the terminal, without a graphical interface.
++									359 container UML use-case diagram — a diagram showing the ways a user interacts with the system.
++									360 container UML class diagram — a diagram showing the system’s classes and how they relate.
++								361 текст Technology: Java
++								362 link Open repository (GitHub), Value: github.com/AmantayBekzat/OOP-Project
++						363 container Plans
++							364 заголовок Plans, Value: 2
++								365 текст Plans
++							366 текст These are plans for the future, not completed work.
++							367 текст I want to grow in machine learning by strengthening my mathematics and programming foundations and gradually taking on practical work with data.
++							368 список содержимого
++								369 container Strengthen my mathematics and programming foundations
++									370 текст 1. Strengthen my mathematics and programming foundations
++								371 container Practise with small data problems
++									372 текст 2. Practise with small data problems
++								373 container Document my future learning projects
++									374 текст 3. Document my future learning projects
++						375 container Contact
++							376 заголовок Contact, Value: 2
++								377 текст Contact
++							378 текст Ways to get in touch
++							379 link EMAIL amantaybekzat07@gmail.com, Value: mailto:amantaybekzat07@gmail.com
++							380 link GITHUB PROFILE github.com/AmantayBekzat, Value: github.com/AmantayBekzat
++						381 container Privacy
++							382 заголовок Privacy, Value: 2
++								383 текст Privacy
++							384 текст This page shows only public profile information: my university, major, year of study, course codes and names, a study project, interests, a GitHub link, and an email address the owner has approved for publication. No grades, GPA, credit totals, student ID, other private contacts, photo or awards are published. The language buttons may store the chosen language only on your device (localStorage); the page collects no other data.
++							385 текст When you follow the GitHub link, that platform’s own terms apply.
++					386 текст Personal page. Last updated: December 2026.
++				387 полоса прокрутки (settable, float) 1
+~			233 кнопка Показать режим «Для чтения», ID: AssistantButton
++			388 кнопка Доступен перевод, ID: TranslationButton
+~			79 кнопка Остановить загрузку этой страницы, ID: ReloadButton
+The focused UI element is 236 Содержимое HTML Description: Bekzat Amantay — personal page, URL: bekzat-amantay.freedev.app/?i=1#contact
+
+KK RETURN
+The following is a diff from the previous accessibility tree for Window: "Бекзат Амантай — жеке парақ" with ~ and + representing changed and added elements, respectively. Removed elements are summarized by ID range.
+Removed element IDs: 256, 258-260, 263, 266, 274, 276, 278-279, 281, 283, 286-287, 291, 293, 295-336, 339-340, 342-346, 349, 353-354, 356, 358-361, 365-367, 369-374, 377-378, 383-386
+~0 стандартное окно Бекзат Амантай — жеке парақ, ID: SafariWindow?IsSecure=true&UUID=922C3C41-4A9C-488D-957E-227D75D79DC4, Secondary Actions: Raise
+~				236 Содержимое HTML Description: Бекзат Амантай — жеке парақ, URL: bekzat-amantay.freedev.app/?i=1#contact
+~					237 link Негізгі мазмұнға өту, Value: bekzat-amantay.freedev.app/?i=1#main
+~						239 link Бекзат Амантай, Value: bekzat-amantay.freedev.app/?i=1#intro
+~						240 container Негізгі навигация
+~								242 link Кіріспе, Value: bekzat-amantay.freedev.app/?i=1#intro
+~								243 link Білім, Value: bekzat-amantay.freedev.app/?i=1#education
+~								244 link Пәндер, Value: bekzat-amantay.freedev.app/?i=1#subjects
+~								245 link Қызығушылықтар, Value: bekzat-amantay.freedev.app/?i=1#activities
+~								246 link Жобалар, Value: bekzat-amantay.freedev.app/?i=1#projects
+~								247 link Жоспарлар, Value: bekzat-amantay.freedev.app/?i=1#plans
+~								248 link Байланыс, Value: bekzat-amantay.freedev.app/?i=1#contact
+~								249 link Құпиялық, Value: bekzat-amantay.freedev.app/?i=1#privacy
+~						250 container Тілді таңдау
+~							251 кнопка переключения Қазақша, Value: on
+~							253 кнопка переключения English, Value: off
+~						255 container Бекзат Амантай
++							389 текст СӘЛЕМЕТСІЗ БЕ, МЕН
+~							257 заголовок Бекзат Амантай, Value: 1
++								390 текст Бекзат Амантай
++							391 текст Ақпараттық жүйелер студенті
++							392 текст Мен ҚБТУ-да «Ақпараттық жүйелер» мамандығы бойынша үшінші курста оқимын. Қазір машиналық оқытуды үйреніп жүрмін және осы бағытта кәсіби дамуды ойластырып жүрмін. Оқу бағдарламасы бойынша статистика, сызықтық алгебра, алгоритмдер мен деректер құрылымдары, деректер базасы, объектіге бағытталған программалау және веб-әзірлеуді оқыдым. Оқуға дейін Алматы қаласындағы Мұқағали Мақатаев атындағы №140 гимназияда білім алдым.
+~							261 link Жобаны көру, Value: bekzat-amantay.freedev.app/?i=1#projects
+~							262 link Байланыс, Value: bekzat-amantay.freedev.app/?i=1#contact
++							393 текст Қазір машиналық оқытуды үйреніп жүрмін.
+~							264 container Технологиялар
+~								265 заголовок ТЕХНОЛОГИЯЛАР, Value: 2
++									394 текст ТЕХНОЛОГИЯЛАР
+~						272 container Білім
+~							273 заголовок Білім, Value: 2
++								395 текст Білім
+~							275 container Ақпараттық жүйелер
++								396 текст ҚБТУ (KBTU)
+~								277 заголовок Ақпараттық жүйелер, Value: 3
++									397 текст Ақпараттық жүйелер
++								398 текст 3-курс
+~							280 container Мұқағали Мақатаев атындағы №140 гимназия, Алматы
++								399 текст МЕКТЕП
+~								282 заголовок Мұқағали Мақатаев атындағы №140 гимназия, Алматы, Value: 3
++									400 текст Мұқағали Мақатаев атындағы №140 гимназия, Алматы
+~						284 container Пәндер
+~							285 заголовок Пәндер, Value: 2
++								401 текст Пәндер
++							402 текст Оқыған пәндердің кодтары мен атаулары (бағалар мен баллдар жарияланбайды).
+~								289 текст Пән бойынша іздеу
+~								290 текстовое поле поиска (settable) Пән бойынша іздеу, Placeholder: Код немесе атау
++									403 текст Код немесе атау
+~								292 кнопка Іздеу сұрауын тазалау
++								404 текст 21 пән табылды
+~							294 container Пән тізімі
++								405 container
++									406 text LAN1196 Шет тілі: ағылшын тілі, базалық A2
++								407 container
++									408 text INFT1101 Ақпараттық-коммуникациялық технологиялар
++								409 container
++									410 text HUM1101 Қазақстан тарихы
++								411 container
++									412 text MAT1245 Математикалық талдау I
++								413 container
++									414 text MATH1203 Инженерлерге арналған сызықтық алгебра
++								415 container
++									416 text CSCI1103 Программалау принциптері I
++								417 container
++									418 text CSCI1102 Дискретті құрылымдар
++								419 container
++									420 text MAT1246 Математикалық талдау II
++								421 container
++									422 text HUM1141 Әлеуметтік-саяси білім модулі: саясаттану, әлеуметтану, мәдениеттану, психология
++								423 container
++									424 text CSCI1204 Программалау принциптері II
++								425 container
++									426 text CSCI2105 Алгоритмдер мен деректер құрылымдары
++								427 container
++									428 text CSCI3115 Компьютерлік жүйелер архитектурасы
++								429 container
++									430 text CSCI2104 Деректер базасы
++								431 container
++									432 text LAN1119 Орыс тілі
++								433 container
++									434 text STAT2201 Статистика
++								435 container
++									436 text PHE108 Дене шынықтыру
++								437 container
++									438 text INFT2205 Веб-әзірлеу
++								439 container
++									440 text INFT2102 АТ-инфрақұрылымы және компьютерлік желілер
++								441 container
++									442 text CSCI1403 Ойын дизайны I
++								443 container
++									444 text CSCI2106 Объектіге бағытталған программалау және жобалау
++								445 container
++									446 text LAN1176 Кәсіби қазақ тілі C2
+~						337 container Қызығушылықтар
+~							338 заголовок Қызығушылықтар, Value: 2
++								447 текст Қызығушылықтар
++							448 текст Сабақтан тыс уақытта не істеймін.
++								449 container Спорт
++								450 container Музыка
++								451 container Гитарада ойнауды үйрену
++								452 container Кітап оқу
++								453 container Достармен серуендеу
+~						347 container Жобалар
+~							348 заголовок Жобалар, Value: 2
++								454 текст Жобалар
++								455 текст Топтық жоба
++								456 текст Объектіге бағытталған программалау бойынша топтық оқу жобасы: Java консольдік қосымшасы, UML қолдану нұсқалары мен кластар диаграммалары.
+~								355 заголовок РЕПОЗИТОРИЙДЕН РАСТАЛҒАН, Value: 4
++									457 текст РЕПОЗИТОРИЙДЕН РАСТАЛҒАН
++									458 container Java консольдік қосымша — терминалде жұмыс істейтін бағдарлама, графикалық интерфейссіз.
++									459 container UML қолдану нұсқалары диаграммасы — жүйенің пайдаланушы сценарийлерін көрсететін схема.
++									460 container UML кластар диаграммасы — жүйенің кластары мен олардың байланыстарын көрсететін схема.
++								461 текст Технология: Java
+~								362 link Репозиторийді көру (GitHub), Value: github.com/AmantayBekzat/OOP-Project
+~						363 container Жоспарлар
+~							364 заголовок Жоспарлар, Value: 2
++								462 текст Жоспарлар
++							463 текст Бұл — болашаққа арналған жоспарлар, әлі аяқталған жұмыстар емес.
++							464 текст Машиналық оқыту бағытында дамығым келеді: математика мен программалау білімімді нығайтып, деректермен практикалық жұмыс істеуге біртіндеп көшуді жоспарлаймын.
++								465 container Математика мен программалау негіздерін нығайту
++									466 текст 1. Математика мен программалау негіздерін нығайту
++								467 container Деректермен шағын практикалық есептер шығарып көру
++									468 текст 2. Деректермен шағын практикалық есептер шығарып көру
++								469 container Болашақ оқу жобаларын құжаттау
++									470 текст 3. Болашақ оқу жобаларын құжаттау
+~						375 container Байланыс
+~							376 заголовок Байланыс, Value: 2
++								471 текст Байланыс
++							472 текст Байланысу жолдары
+~							379 link ЭЛЕКТРОНДЫҚ ПОШТА amantaybekzat07@gmail.com, Value: mailto:amantaybekzat07@gmail.com
+~							380 link GITHUB ПРОФИЛІ github.com/AmantayBekzat, Value: github.com/AmantayBekzat
+~						381 container Құпиялық
+~							382 заголовок Құпиялық, Value: 2
++								473 текст Құпиялық
++							474 текст Бұл парақта тек ашық профиль ақпараты көрсетілген: оқу орны, мамандық, курс, оқыған пәндердің кодтары мен атаулары, оқу жобасы, қызығушылықтар, GitHub сілтемесі және иесі жариялауға келісім берген электрондық пошта. Бағалар, GPA, кредит саны, студенттік нөмір, өзге жеке байланыс деректері, фотосуреттер мен жетістіктер жарияланбайды. «Тіл таңдау» батырмасы таңдалған тілді тек сіздің құрылғыңызда (localStorage) сақтай алады; парақ басқа деректерді жинамайды.
++							475 текст GitHub сайтына өту кезінде сол платформаның өз ережелері қолданылады.
++					476 текст Жеке парақ. Соңғы жаңарту: 2026 жылдың желтоқсаны.
+~				387 полоса прокрутки (settable, float) 0.9714286
+~			233 кнопка Меню страницы, ID: AssistantButton
+~			79 кнопка Перезагрузить эту страницу, ID: ReloadButton
+The focused UI element is 236 Содержимое HTML Description: Бекзат Амантай — жеке парақ, URL: bekzat-amantay.freedev.app/?i=1#contact

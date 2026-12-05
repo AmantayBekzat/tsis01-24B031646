@@ -4,7 +4,9 @@
 Amantay Bekzat, 24B031646. Group: Thu, 14 - 17.
 Website: https://bekzat-amantay.freedev.app/
 Repository: https://github.com/AmantayBekzat/tsis01-24B031646
-Bolt project: https://bolt.new/~/sb1-zt7dbhm2
+Vibe-coding platform: Bolt.new (https://bolt.new/).
+Public platform project link: unavailable. Bolt currently restricts this project
+to people with access; the optional form field and manifest URL are left empty.
 Release reference: v1.0. The full commit identifier is obtained from the final tag.
 
 ## Scope
@@ -56,10 +58,15 @@ The owner personally approved current translations/data in all 3 languages on 5D
 A real friend test on 3Dec coveredVersion6's language/search/phone visibility/GitHub.
 
 ## Limits and submission
-Compatibility evidence covers the ChatGPT in-app browser. No independent
+Compatibility evidence covers the ChatGPT in-app browser and actual desktop
+Safari language, search, reset, contact-navigation and reload checks on 5 December.
+Chrome has a limited Russian desktop load/render observation only. No independent
 screen-reader result is claimed. The friend test's earlier version is identified.
 No teacher supervision checkpoints occurred according to the owner; records are
 truthfully marked not conducted. The public site contains no authentication, so
 no test login is required. Keep the final repository/tag public through the course.
-The owner submits the mandatory Microsoft Forms personally with submission.json
-and the final full40-character tag SHA; the assistant has submitted no form.
+The owner submits the mandatory Microsoft Forms personally with the final full
+40-character tag SHA and selects Bolt.new as the platform. Commit submission.json
+in the repository root before creating v1.0; do not attach it to the form. Leave
+the optional platform project link empty while it is not publicly shareable.
+Test login: Not required (no authentication). The assistant has submitted no form.

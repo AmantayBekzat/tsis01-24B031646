@@ -6,7 +6,7 @@
   "repo_url": "https://github.com/AmantayBekzat/tsis01-24B031646",
   "release_tag": "v1.0",
   "vibe_platform": "Bolt.new",
-  "vibe_project_url": "https://bolt.new/~/sb1-zt7dbhm2",
+  "vibe_project_url": "",
   "languages": [
     "kk",
     "ru",
@@ -15,8 +15,9 @@
   "has_auth": false,
   "known_limitations": [
     "Five teacher supervision checkpoints have not been conducted according to the owner; no checkpoint evidence is fabricated.",
-    "Compatibility testing covers the ChatGPT in-app browser. No independent Chrome/Safari or screen-reader result is claimed.",
+    "Browser evidence covers the in-app browser and actual Safari desktop language, search, reset, contact-navigation and reload checks. Chrome has a limited desktop load/render observation. No screen-reader test is claimed.",
     "The friend test on3 December coveredVersion6. Later changes received current owner review and actual browser retesting.",
-    "Three earlier Bolt attempts ended at the free quota. Their complete available progress is preserved alongside six completed exchanges."
+    "Three earlier Bolt attempts ended at the free quota. Their complete available progress is preserved alongside six completed exchanges.",
+    "No public Bolt project share link is available; the optional platform-project URL is empty."
   ]
 }

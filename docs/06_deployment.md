@@ -36,6 +36,13 @@ v9-hosted-mobile-kk/ru/en.jpg and actual contact screenshots under docs/evidence
 The separate source/VM checks are not presented as browser or human testing.
 No current HTTP status/MIME audit or additional browser result is inferred.
 
+On5 December a separate native Safari desktop walkthrough verified three-language
+switching and translated content/titles, subject search/reset, contact navigation,
+contact cells and persistence after reload. Chrome also visibly loaded the current
+Russian desktop page; its additional interactions were not completed. These scoped
+results are recorded in cross-browser-final-review.json and safari-final-ax.txt,
+with the actual Safari contact screenshot safari-final-contact.png.
+
 ## Human launch feedback
 On3 December the owner reviewedVersion6 and requested stronger design/more detail;
 a confirmed friend test reported working language/search/phone visibility/GitHub.
@@ -65,8 +72,17 @@ No form response has been submitted by the assistant. Test credentials are not
 required because the site has no authentication. Personal/hosting passwords are
 never test credentials and are excluded from public files/history.
 
-Compatibility scope is the available in-app browser; no separate Chrome/Safari or
-screen-reader test is claimed. The friend's test applies toVersion6; affected
+The revised Submission Guide requires submission.json in the repository root,
+committed before the final v1.0 tag, and explicitly says not to attach it to Forms.
+Use exactly Thu, 14 - 17 for the group and Bolt.new for the platform name. The
+optional shareable platform-project field is empty: the actual Bolt Share dialog
+states that only people with access can open the project. This editor link is
+not presented as a public share link. The platform itself is https://bolt.new/.
+The mandatory Forms response remains the owner's action after publication.
+
+Compatibility covers the in-app browser and scoped desktop Safari checks; Chrome
+has a limited load/render observation. No screen-reader test is claimed.
+The friend's test applies toVersion6; affected
 revisions received owner review and actual browser retests. Five teacher
 supervision checkpoints have not been conducted according to the owner.
 Free-host caching, availability and platform behavior remain outside app control.
