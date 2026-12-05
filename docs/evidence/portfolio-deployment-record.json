@@ -1,23 +1,24 @@
 {
-  "date": "2026-12-04",
-  "source": "Actual Bolt Version8 export",
-  "boltProject": "https://bolt.new/~/sb1-zt7dbhm2",
-  "exportZipSHA256": "28707e3bb85458f1ccad5edc620e22c8bd446cdca89ed3c5140b2316af76da0a",
+  "date": "2026-12-05",
+  "version": "Bolt Version9",
+  "project": "https://bolt.new/~/sb1-zt7dbhm2",
+  "source": "Actual downloaded Bolt export; deployable source copied verbatim",
+  "zipSHA256": "3b9158d2c777d3813bbdd58d302fb0873feda40bb047fbbd8a5e79e19b100eb8",
   "files": [
     {
       "path": "index.html",
-      "bytes": 11346,
-      "sha256": "0e843098b238c5c2cac894e6c19ff7de0d1898c214b712bb9a4713e32796d284"
+      "bytes": 11240,
+      "sha256": "88c4a25c5a49d2dc692ee7168aa54a129bdc292ce8683bb58a0257592f7358bd"
     },
     {
       "path": "styles.css",
-      "bytes": 11204,
-      "sha256": "7e1e6ec8d19f0773cea327cd566e105635c2a26213b264580097598fcb5428d0"
+      "bytes": 11269,
+      "sha256": "1100ebee3f636d0f9e8c354b6d254bb2627abcde809a5be82928175e7be96a17"
     },
     {
       "path": "content.js",
-      "bytes": 23270,
-      "sha256": "f1667aed8a6f65e35b89c518344b021cc976e72c0046070047d5b2cfee63ed06"
+      "bytes": 22966,
+      "sha256": "914416d1ed1296bb56f914c227c49589932fae611da8296cab324573d5a4d139"
     },
     {
       "path": "app-core.js",
@@ -35,16 +36,14 @@
       "sha256": "c5a0462f5dfdc6bacef18f35fd1f3a027c43bee6160c0d4411ca428a5f6bc665"
     }
   ],
-  "status": "Actual files uploaded through authenticated InfinityFree file manager; latest complete hosted-version verification pending because browser shows mixed cached assets.",
-  "limits": [
-    "Bolt stopped before final report; generated additions test exists but log file absent.",
-    "Brand accessible name is still hardcoded Kazakh; visible brand name translates."
-  ],
+  "status": "Uploaded through signed-in InfinityFree file manager and verified on the actual public root on5 December2026",
   "site": "https://bekzat-amantay.freedev.app/",
   "hosting": "InfinityFree Free",
   "documentRoot": "htdocs",
+  "uploadedFiles": 6,
   "credentialsIncluded": false,
-  "observation": "File-manager sizes match all six actual files. Public markup includes exact mailto; initial CSS/scripts still old in existing browser cache.",
-  "mailto": "Exact approved recipient verified; external-client launch blocked by browser policy.",
-  "codeOrigin": "Six deployable files copied verbatim from actual Bolt export; no production code authored outside Bolt."
+  "browserEvidence": "docs/evidence/v9-hosted-browser-qa.json",
+  "ownerReview": "docs/evidence/owner-final-review-2026-12-05.json",
+  "versionedAssets": "Local CSS and all three scripts use ?v=20261205-contact; actual hosted browser loads these URLs over HTTPS.",
+  "sourceMatch": "Each of the six src files matches the actual Bolt export SHA256; removed only the empty repository scaffold src/.gitkeep, never uploaded."
 }

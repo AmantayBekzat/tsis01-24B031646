@@ -40,16 +40,25 @@ All three suites pass and the log is saved to `contact-cards-output.txt`.
 
 The frozen `checks/verify-additions.mjs` was not run or rewritten, per instruction (non-bubbling fixture issue). These are Node checks plus source review, not browser tests; owner confirmed on 5 Dec that the new design and correct mailto recipient work, but has not approved all new translations. No services connected, nothing published.
 
-## Output used and evaluation
+## Output used
 Version9's six deployable files were exported and copied verbatim into src/ and a frozen evidence snapshot. The contact cells have1px borders,16px/20px padding and16px gap. At1280px the two cells occupy separate516px columns; at375px they are separate335px stacked cells. All three exact neutral subtitles render correctly. The email recipient and GitHub URL are unchanged. The brand now derives its accessible name from the translated visible name; the decorative monogram remains aria-hidden. Version query strings preserve relative static paths and request updated CSS/scripts rather than the old cached asset URLs.
 
-## Changes made outside Bolt
+## Changes made
 Only repository documentation, provenance and verification tooling were updated. The local static checker now strips a query string when comparing asset filenames while preserving the relative-path/external URL and privacy assertions. No production website code was authored outside Bolt. No agent, purchase or service connection was added.
 
 ## Verification sources
 Bolt's actual log records43 pure,37 static and12 original controller checks passed. Independent rerun records43 pure,37 static,18 controller,21 resolver/contrast and159 binding assertions passed. Real local browser observations at1280px/375px cover KK/RU/EN contact subtitles, two distinct cells, exact mailto,3 artifact/3 plan rows, no horizontal overflow and the removed hardcoded brand label. Captured console has no errors. Evidence: contact-cards-bolt-output.txt, contact-cards-independent-output.txt, contact-cards-local-qa.json and actual desktop/mobile screenshots under docs/evidence/.
 
-## Owner evidence and remaining limits
+## Problems found
 The owner's direct5 December reply confirms that the previous new design appeared and clicking email opened the correct recipient. His supplied screenshot nevertheless shows mixed old styles/translations, so this is not attributed as a full current translation review. The mail client is not opened again by the assistant after the earlier browser-policy block; no message is sent. No new friend/teacher review is invented.
 
 Version9 is locally verified but not yet uploaded: the hosting SSO opens the InfinityFree login page. User sign-in is required before upload. Final fresh hosted checks, affected owner translation review, synchronized final package, release tag/fullSHA and permitted GitHub publication remain open. The earlier GitHub push rejection is respected.
+
+## Subsequent verified launch,5 December2026
+After the owner renewed hosting sign-in, the six actualVersion9 files were uploaded
+and the current public root passed all3-language1280px/375px checks. Versioned
+assets now load correct styles and dictionaries. The owner then personally read
+KK/RU/EN and confirmed correct data/translations. See v9-hosted-browser-qa.json,
+portfolio-deployment-v9-record.json and owner-final-review-2026-12-05.json.
+The earlier not-yet-uploaded statement describes the state at the end of the
+Bolt exchange, before this later actual upload. Exact prompt/response remain unchanged.

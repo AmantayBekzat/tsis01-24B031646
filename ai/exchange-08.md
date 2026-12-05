@@ -24,7 +24,7 @@ Preserve eight data-section markers, lang-kk/lang-ru/lang-en testids, all21 cour
 Run existing checks/run-checks.mjs, checks/verify-static.mjs and tools/check-controller.mjs --source . without weakening old assertions; if the old privacy check rejects the newly approved exact email, narrowly allow only that email. Add regressions for the new3 artifact/3 plan items in all languages and exact mailto recipient. Save actual commands/stdout to design-contact-output.txt. Return a complete final response under300words with actual changed files, results and limits. Do not claim Node tests are browser/human tests. Complete work before optional features.
 ```
 
-## Complete available response
+## Complete response
 The copied response below contains the complete available progress text, not a completed final report. A free-quota dialog stopped the request after source edits and the additions test file were saved.
 
 All data exists. Now the batched edits: contact email + privacy in all three languages, then rendering and design.
@@ -45,10 +45,13 @@ Six actual Version8 deployable files were exported and copied verbatim into src/
 ## Problems found
 No design-contact-output.txt or completed final report was generated. The brand's visible child name translates, but its explicit accessible name still uses Kazakh in English. This remains a known small accessibility defect. The additional Bolt test defaults to src/ although the Bolt project uses root files: its documented --source . option is required. With that option seven of eight additions tests pass; A-7 fails because its minimal fixture fires a child click without event bubbling or closest(), while the actual handler delegates on the parent. The original independent C-15 and real local browser navigation both close the menu. The frozen generated test is preserved unchanged rather than misreported as green.
 
-## Changes and independent verification
+## Changes made
 The new explicitly approved email narrowly supersedes the earlier GitHub-only rule in AGENTS and the privacy inventory. The private-data checker permits only this exact address. Existing independent controller assertions remain unchanged; three focused additions cover artifact/plan rows in all languages and exact mailto recipient. Independent local results:43 pure,37 static,18 controller,21 resolver/actual-palette contrast and159 binding assertions pass. Real browser checks at1280px and375px show all3 artifacts/plans, complete visible contacts and no document overflow. Search/menu checks pass; an immediate Kazakh reset count read returned0, then a fresh DOM/retest confirmed21 and an empty query. No human approval is inferred.
 
 ## Publication and limits
 The six files were uploaded through InfinityFree's authenticated file manager on4 December, and its sizes match Version8. Initial public-browser observations combine new markup with old CSS/scripts; fresh current-version hosted verification remains pending. The browser security policy blocked opening the external mail client. The exact mailto target is verified; no workaround and no email sending occurred. Prior owner/friend reviews apply toVersion6 only. No teacher checkpoint, final tag, final SHA or new GitHub push is claimed.
 
 Evidence: design-contact-independent-output.txt, v8-local-browser-qa.json, bolt-v8-export-record.json and v8-upload-observation.json under docs/evidence/.
+
+## Verification sources
+Actual exported source and independent/local observations: docs/evidence/bolt-v8-export-record.json, design-contact-independent-output.txt and v8-local-browser-qa.json. Publication state is dated in v8-upload-observation.json; later Version9 resolves the defects.

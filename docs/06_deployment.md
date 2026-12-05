@@ -1,128 +1,73 @@
 # Deployment and launch
 
-## Public URL and environment
-https://bekzat-amantay.freedev.app/ is the actual InfinityFree Free hosting URL.
-Only index.html, styles.css, content.js, app-core.js, app.js and favicon.svg from
-src/ were uploaded to htdocs through the signed-in file manager on 3 December 2026.
-No Node server, package file, documentation, account identifier or credential was
-uploaded. The six files are the actual Bolt Version 6 source exported before the
-interrupted refactoring stage. No additional website code was written outside Bolt.
+## Published release source
+Public URL: https://bekzat-amantay.freedev.app/
+Hosting: InfinityFree Free with the supplied free subdomain and trusted HTTPS.
+Launch of the first portfolio:3 December 2026. Latest verified upload:5 December 2026.
+Document root: htdocs. The exact files are index.html, styles.css, content.js,
+app-core.js, app.js and favicon.svg. Their SHA256 values are recorded in
+portfolio-deployment-v9-record.json. The six src files match the real BoltVersion9
+export verbatim. No application dependency, development server, documentation,
+account identifier or credential was uploaded. An empty repository scaffold was
+removed from src; it was never a deployed file.
 
-## Launch history
-The owner created the free hosting account on 2 December 2026. The account was
-Active and the trusted HTTPS URL displayed the provider placeholder, as preserved
-in hosting-setup-status.json and hosting-https-placeholder.jpg. This was readiness
-only. On 3 December the owner renewed sign-in and the six verified static files
-were uploaded. The first root request still showed the previous placeholder;
-/index.html loaded the portfolio, and a subsequent root navigation also loaded it.
-The provider placeholder files remain on the server. An attempted Rename action
-produced no change, and no provider file was deleted or actually renamed.
+## Actual upload and verification
+After the owner renewed sign-in, all six files were selected through the official
+file-manager chooser and uploaded. The completed file list shows the updated
+index/style/content sizes. Public root reload then loaded all versioned local
+assets (?v=20261205-contact), the warm background and the correct new content.
+The earlier mixed-cache problem is resolved in this actual browser observation.
+No provider placeholder was deleted or renamed; an earlier Rename attempt caused
+no visible change. Unused provider files do not appear in src or public navigation.
 
-## Actual public browser checks
-The public root URL loaded over trusted HTTPS without any security interstitial.
-In the ChatGPT in-app browser, all three language selectors updated the profile,
-html lang, title, description and21-subject result count. Both1280px desktop and
-375x812px mobile checks had no horizontal document overflow. The opened menu
-retained its correct translated close label after a language switch and a section
-link closed it. Subject-name search, literal no-result feedback and clear reset
-worked in kk/ru/en. Reload retained the chosen English preference. The CSS
-background and all three local scripts were present and the functional interface
-ran without captured JavaScript console errors. Both GitHub links were followed
-and reached the approved profile and the OOP-Project repository.
+Real hosted checks in the ChatGPT in-app browser cover all 3 languages at 1280px
+and 375px. Each view has21 subject rows, three project artifacts and three future
+plan rows, matching translated titles/description and contact subtitles. Contact
+cells are separate desktop columns and stacked mobile cells. No horizontal
+scrolling occurred. Known-code search, literal no-result messages and clearing
+work in all 3 languages. The open menu retains its Russian close label after a
+language change; a section link closes it. English preference persists on reload.
+All essential stylesheet/script URLs shown in the DOM are local HTTPS assets.
+There are no captured JavaScript errors. Both approved GitHub destinations were
+followed during the earlier hosted walkthrough and the URLs remain unchanged.
 
-Evidence: docs/evidence/hosted-browser-qa.json, hosted-desktop-kk/ru/en.jpg,
-hosted-mobile-kk/ru/en.jpg and hosted-final-preview.jpg. Tests.csv records the
-executed scope. No HTTP status/MIME audit, second-browser check, owner translation
-approval or other-person usability test is inferred from these browser checks.
+Evidence: v9-hosted-browser-qa.json, v9-hosted-desktop-kk/ru/en.jpg,
+v9-hosted-mobile-kk/ru/en.jpg and actual contact screenshots under docs/evidence/.
+The separate source/VM checks are not presented as browser or human testing.
+No current HTTP status/MIME audit or additional browser result is inferred.
 
-## Release and submission status
-This is a working deployed prototype, not the final v1.0 release. New local commits
-await publication after a GitHub push permission request was declined. The exact
-40-character final commit must be supplied only after the final tag exists.
-The owner will submit the mandatory Microsoft Forms personally. No form response
-has been submitted by this assistant. Test credentials are not required because
-this portfolio has no authentication. Personal/hosting credentials are never test
-credentials and must never enter the repository or form test-login field.
+## Human launch feedback
+On3 December the owner reviewedVersion6 and requested stronger design/more detail;
+a confirmed friend test reported working language/search/phone visibility/GitHub.
+On5 December the owner confirmed that the updated design appeared and that email
+opened with the correct recipient. His screenshot identified remaining mixed
+cached styling/text. The final contact revision added explicit cells, neutral
+subtitles and versioned asset URLs. The owner then personally reviewed current
+KK/RU/EN and confirmed that the data and translations are correct.
+The assistant did not send an email, invent a user test or claim teacher approval.
 
-## Remaining limits and maintenance
-Five meaningful Bolt exchanges are complete; the sixth was interrupted by the free
-quota after source edits. Its empty final response and missing generated log are
-recorded honestly. Finish it in the real Bolt project after quota recovery.
-Owner review of all 3 versions and an actual friend test were confirmed on 3 December.
-The owner requested a design/content revision; review applies to currentVersion6.
-Teacher
-checkpoints have not been conducted according to the owner's latest report.
-The host may apply its own browser challenge, caching and free-service limits.
-No claim is made that application code controls those provider behaviours.
-Keep the repository public and preserve the final source/tag through the course.
+## Launch history and corrections
+2 December: free hosting account/subdomain created and trusted HTTPS placeholder
+observed; not yet a portfolio deployment.
+3 December: sixVersion6 files uploaded and hosted behavior checked. A later content
+candidate could not upload because authentication expired.
+4 December: actualVersion8 files uploaded. New HTML combined with cached older
+CSS/scripts, so complete current-version hosted verification was withheld.
+5 December: BoltVersion9 completed contact/cache/brand fixes, the owner renewed
+hosting sign-in, actual files uploaded and complete public checks passed.
+Prior failed/interrupted observations remain in their dated evidence records.
 
-## Selected Version7 content candidate, publication pending
-A subsequent real Bolt request was accepted and savedVersion7 before stopping.
-It expanded content.js and added incomplete HTML. The raw HTML creates empty
-artifact/plan lists; app.js and styles.css remain unchanged. That raw export is
-frozen in docs/evidence/bolt-v7-partial-output/ and is not deployed.
+## Release, credentials and remaining limits
+Use the final v1.0 tag to identify the submitted source and obtain its full
+40-character SHA for Microsoft Forms. The manifest and all five submission files
+belong with that commit. The owner will submit the mandatory form personally.
+No form response has been submitted by the assistant. Test credentials are not
+required because the site has no authentication. Personal/hosting passwords are
+never test credentials and are excluded from public files/history.
 
-Only the factual trilingual content.js is selected alongside verifiedVersion6
-markup, style and controller. Local checks pass43 pure,37 static,15 controller,
-21 resolver/contrast and147 binding assertions. Actual local browser checks at
-1280px and375px render the longer about text in all3 languages without overflow.
-The new descriptions include only the already supplied school and coursework.
-
-The upload did not succeed. The file manager reported an authentication error,
-and renewal opened the InfinityFree login page. The live website still displays
-Version6. Evidence: staged-content-update-status.json and content-update-local-qa.json.
-Do not label the staged src candidate as an uploaded release until public checks
-prove the new about text actually loaded.
-
-## Version8 design and contact revision,4 December2026
-The actual Bolt export completes the previously empty artifact/plan lists and
-adds the owner-approved email with exact mailto recipient. AGENTS, contact
-requirements and the privacy inventory now permit that exact public address;
-no other private contact is allowed. Independent checks pass43 pure,37 static,
-18 controller,21 resolver/actual warm-palette contrast and159 bindings.
-
-Actual local browser checks at1280px and375px cover all3 languages:21 subjects,
-3 artifacts,3 future steps, localized contact copy and no document overflow.
-Menu language switching retains the close label; choosing a link closes it.
-Known-code/no-result/clear search works; a fresh Kazakh DOM/retest resolves an
-initial immediate0-row read to21 rows and an empty query. Captured console has
-no errors. Images and detailed scope: v8-local-browser-qa.json and v8-local-*.jpg.
-
-The frozen generated additions check needs --source . for Bolt's root layout.
-Seven cases pass; its child-click case fails because its fixture does not bubble
-events or implement closest(). Independent C-15 and real local browser navigation
-verify the actual delegated handler. Do not weaken or misreport the frozen test.
-The English brand accessible name remains Kazakh despite translated visible text.
-This defect and lack of a completed Bolt final report remain recorded.
-
-All six files were uploaded; initial hosted observations show new markup with old
-cached scripts/styles. Fresh hosted verification remains open. The exact email
-href is verified. Browser policy blocks launching the external mail client, so
-no end-to-end email-client result is claimed and no message was sent. Previous
-owner/friend reviews apply toVersion6; obtain review of changed content.
-
-## Version9 contact correction,5 December2026
-The owner's actual reply confirms the new design appeared and the mail client
-opened with the correct recipient. The supplied screenshot still shows mixed
-old stylesheet/dictionary assets. Bolt Version9 therefore adds version queries
-to the local stylesheet/scripts, two bordered contact cells and a short subtitle:
-KK Байланысу жолдары / RU Варианты связи / EN Ways to get in touch.
-The English brand accessible name now follows the translated visible child;
-the hardcoded Kazakh aria-label is removed and the monogram remains decorative.
-
-All six actual export files are selected verbatim in src/. Independent checks
-pass43 pure,37 static,18 controller,21 resolver/contrast and159 bindings. Real
-local browser checks at1280px and375px in all3 languages confirm separate bordered
-cells (desktop side by side; phone stacked), exact subtitle/recipient,3 artifacts,
-3 plan rows and no document overflow. No console errors were captured. No new
-website code was authored outside Bolt. Exact evidence is in exchange-09.md,
-contact-cards-local-qa.json and the associated actual screenshots/logs.
-
-Publication is pending: fresh hosting SSO opens the InfinityFree login page.
-The last public upload isVersion8, with mixed cached assets still observed.
-The owner must sign in before Version9 upload and fresh hosted verification.
-The nine real Bolt exchanges now include six completed and three interrupted
-replies. Earlier interruption records remain unchanged. Final owner review of
-all changed translations, final package/tag/fullSHA and allowed GitHub push
-remain open. Previous owner/friend review coveredVersion6; only the email
-recipient/new-design observations were newly confirmed on5 December.
+Compatibility scope is the available in-app browser; no separate Chrome/Safari or
+screen-reader test is claimed. The friend's test applies toVersion6; affected
+revisions received owner review and actual browser retests. Five teacher
+supervision checkpoints have not been conducted according to the owner.
+Free-host caching, availability and platform behavior remain outside app control.
+Keep the public repository, source and tag available through the course.

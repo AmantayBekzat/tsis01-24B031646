@@ -14,11 +14,9 @@
   ],
   "has_auth": false,
   "known_limitations": [
-    "Working prototype; final v1.0 tag and synchronized final package not yet complete.",
-    "Nine real Bolt exchanges saved: six completed and three interrupted; all available responses preserved.",
-    "No teacher supervision checkpoints have been conducted according to the owner.",
-    "Local source/evidence commits await publication after a GitHub push permission request was declined.",
-    "Owner/friend review coversVersion6. Owner confirmed on5Dec that new design appears and email opens with correct recipient, but has not reviewed every revised translation.",
-    "Version9 contact/cache/brand fixes are locally verified. Publication awaits renewed InfinityFree sign-in, followed by fresh hosted verification."
+    "Five teacher supervision checkpoints have not been conducted according to the owner; no checkpoint evidence is fabricated.",
+    "Compatibility testing covers the ChatGPT in-app browser. No independent Chrome/Safari or screen-reader result is claimed.",
+    "The friend test on3 December coveredVersion6. Later changes received current owner review and actual browser retesting.",
+    "Three earlier Bolt attempts ended at the free quota. Their complete available progress is preserved alongside six completed exchanges."
   ]
 }

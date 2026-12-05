@@ -1,0 +1,139 @@
+{
+  "date": "2026-12-05",
+  "method": "Repository/course-schema, document and bounded credential-pattern audit; no new browser/human test inferred",
+  "checks": [
+    {
+      "name": "Exact required files exist",
+      "pass": true
+    },
+    {
+      "name": "Manifest exact schema keys",
+      "pass": true
+    },
+    {
+      "name": "Manifest values and types",
+      "pass": true
+    },
+    {
+      "name": "Requirement CSV exact columns",
+      "pass": true
+    },
+    {
+      "name": "Requirement IDs unique and patterned",
+      "pass": true
+    },
+    {
+      "name": "Minimum requirement/story counts",
+      "pass": true,
+      "detail": {
+        "FR": 10,
+        "NFR": 9,
+        "US": 8,
+        "AC": 16
+      }
+    },
+    {
+      "name": "All stories have Given/When/Then acceptance criteria",
+      "pass": true
+    },
+    {
+      "name": "Valid priorities and two iterations",
+      "pass": true
+    },
+    {
+      "name": "Tests CSV exact columns",
+      "pass": true
+    },
+    {
+      "name": "At least12 actual test rows and all AC mapped",
+      "pass": true
+    },
+    {
+      "name": "Unique test IDs and permitted outcomes",
+      "pass": true
+    },
+    {
+      "name": "Test evidence paths exist",
+      "pass": true
+    },
+    {
+      "name": "Nine real exchange records have required headings",
+      "pass": true
+    },
+    {
+      "name": "All six AI stages represented",
+      "pass": true
+    },
+    {
+      "name": "Reflection400-600 words",
+      "pass": true,
+      "detail": 527
+    },
+    {
+      "name": "Editable diagrams and both planning wireframes",
+      "pass": true
+    },
+    {
+      "name": "Review has >=3 accepted/1 corrected/1 rejected",
+      "pass": true
+    },
+    {
+      "name": "src contains exactly six deployed Bolt files",
+      "pass": true
+    },
+    {
+      "name": "Actual Bolt and upload source hashes match",
+      "pass": true
+    },
+    {
+      "name": "01_Report PDF text and geometry",
+      "pass": true,
+      "detail": {
+        "pages": 64,
+        "bytes": 371523
+      }
+    },
+    {
+      "name": "01_Report current owner evidence present",
+      "pass": true
+    },
+    {
+      "name": "03_AI_Evidence PDF text and geometry",
+      "pass": true,
+      "detail": {
+        "pages": 80,
+        "bytes": 3972315
+      }
+    },
+    {
+      "name": "03_AI_Evidence current owner evidence present",
+      "pass": true
+    },
+    {
+      "name": "PPTX nine slides and nine native notes",
+      "pass": true
+    },
+    {
+      "name": "PPTX current table/story and no stale draft",
+      "pass": true
+    },
+    {
+      "name": "PPTX notes headings and bullets",
+      "pass": true
+    },
+    {
+      "name": "No credential/account patterns in current text/history",
+      "pass": true,
+      "detail": {
+        "currentTextFiles": 144,
+        "historicalTextBlobs": 205,
+        "hits": []
+      }
+    }
+  ],
+  "passed": 27,
+  "failed": 0,
+  "testRows": 52,
+  "reflectionWords": 527,
+  "publication": "Read-only pre-publication audit; remote GitHub refs and Microsoft Forms submission are outside these checks."
+}

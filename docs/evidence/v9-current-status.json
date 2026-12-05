@@ -10,10 +10,12 @@
   },
   "browser": "Actual KK/RU/EN at1280px/375px; two bordered contact cells, exact neutral subtitles, no overflow; no captured errors.",
   "ownerEmailTest": "Confirmed correct mail recipient5Dec; no message sent by assistant.",
-  "uploaded": false,
-  "publicationBlock": "InfinityFree SSO redirects to login; owner sign-in needed.",
+  "uploaded": true,
+  "publicationBlock": null,
   "completedAIExchanges": 6,
   "interruptedAIExchanges": 3,
-  "finalRelease": false,
-  "githubPush": "Not retried after prior rejection."
+  "finalRelease": "Current website and all five submission artifacts verified; final commit/tag identify this prepared snapshot.",
+  "githubPush": "Not retried after prior rejection.",
+  "publicVerified": true,
+  "ownerReview": "Current KK/RU/EN personally reviewed and approved5Dec; exact reply recorded."
 }

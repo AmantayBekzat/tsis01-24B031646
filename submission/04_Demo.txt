@@ -1,4 +1,4 @@
 URL: https://bekzat-amantay.freedev.app/
-Commit: not released; final v1.0 pending
+Commit: v1.0
 Test credentials: not required (no authentication)
-Known limitations: working deployed prototype; interrupted sixth Bolt stage, requested design/content improvement pending; owner review and friend test recorded for deployedVersion6. Teacher checkpoints are not conducted. New local commits await GitHub publication. See submission.json and docs/06_deployment.md.
+Known limitations: five teacher checkpoints not conducted; compatibility evidence limited to the in-app browser; friend testedVersion6, with subsequent owner review and current browser retests; three interrupted Bolt attempts preserved with six completed exchanges. See submission.json.

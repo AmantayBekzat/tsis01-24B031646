@@ -7,7 +7,7 @@ understand the owner's education and current machine-learning interest quickly.
 
 ## User goals
 Read an accurate introduction, browse education and completed subjects, understand
-the Java OOP project, change language without losing context, and reach GitHub.
+the Java OOP project, change language without losing context, and reach the approved GitHub/email contacts.
 
 ## Scope
 One original responsive portfolio with eight required content blocks. All essential
@@ -55,3 +55,11 @@ verified coursework/project description and explicitly future ML-learning plans.
 Preserve all eight markers,21 subjects and the privacy boundary. Do not invent
 experience, project features, dates, awards or proficiency. Source changes remain
 in the actual Bolt workflow after free-quota recovery, followed by repeated checks.
+
+## Iteration2 outcome,5 December 2026
+Actual BoltVersion9 completes the richer factual biography, verified Java/UML
+artifacts, future ML plan and light design requested by the owner. Contact cells
+use the newly approved email and GitHub with short localized subtitles. Updated
+asset URLs resolve observed mixed-cache files. Repeated source/local/public tests
+and the owner's current3-language approval record the outcome. No teacher
+checkpoint or professional skill claim was invented.

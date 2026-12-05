@@ -1,0 +1,208 @@
+{
+  "date": "2026-12-05",
+  "url": "https://bekzat-amantay.freedev.app/",
+  "method": "Actual published website in ChatGPT in-app browser, UI clicks and DOM/layout observations",
+  "views": [
+    {
+      "artifacts": 3,
+      "assets": [
+        "https://bekzat-amantay.freedev.app/styles.css?v=20261205-contact",
+        "https://bekzat-amantay.freedev.app/content.js?v=20261205-contact",
+        "https://bekzat-amantay.freedev.app/app-core.js?v=20261205-contact",
+        "https://bekzat-amantay.freedev.app/app.js?v=20261205-contact"
+      ],
+      "brand": null,
+      "cards": [
+        {
+          "border": "1px",
+          "width": 516,
+          "x": 116,
+          "y": 3633.5546875
+        },
+        {
+          "border": "1px",
+          "width": 516,
+          "x": 648,
+          "y": 3633.5546875
+        }
+      ],
+      "description": "Бекзат Амантайдың жеке парағы: Ақпараттық жүйелер мамандығы, оқу пәндері, жобалар мен байланыс.",
+      "lang": "kk",
+      "mailto": "mailto:amantaybekzat07@gmail.com",
+      "overflow": false,
+      "plans": 3,
+      "subjects": 21,
+      "subtitle": "Байланысу жолдары",
+      "title": "Бекзат Амантай — жеке парақ",
+      "width": 1280
+    },
+    {
+      "artifacts": 3,
+      "assets": [
+        "https://bekzat-amantay.freedev.app/styles.css?v=20261205-contact",
+        "https://bekzat-amantay.freedev.app/content.js?v=20261205-contact",
+        "https://bekzat-amantay.freedev.app/app-core.js?v=20261205-contact",
+        "https://bekzat-amantay.freedev.app/app.js?v=20261205-contact"
+      ],
+      "brand": null,
+      "cards": [
+        {
+          "border": "1px",
+          "width": 516,
+          "x": 116,
+          "y": 3633.5546875
+        },
+        {
+          "border": "1px",
+          "width": 516,
+          "x": 648,
+          "y": 3633.5546875
+        }
+      ],
+      "description": "Личная страница Бекзата Амантая: информационные системы, учебные предметы, проект и контакт.",
+      "lang": "ru",
+      "mailto": "mailto:amantaybekzat07@gmail.com",
+      "overflow": false,
+      "plans": 3,
+      "subjects": 21,
+      "subtitle": "Варианты связи",
+      "title": "Бекзат Амантай — личная страница",
+      "width": 1280
+    },
+    {
+      "artifacts": 3,
+      "assets": [
+        "https://bekzat-amantay.freedev.app/styles.css?v=20261205-contact",
+        "https://bekzat-amantay.freedev.app/content.js?v=20261205-contact",
+        "https://bekzat-amantay.freedev.app/app-core.js?v=20261205-contact",
+        "https://bekzat-amantay.freedev.app/app.js?v=20261205-contact"
+      ],
+      "brand": null,
+      "cards": [
+        {
+          "border": "1px",
+          "width": 516,
+          "x": 116,
+          "y": 3577.375
+        },
+        {
+          "border": "1px",
+          "width": 516,
+          "x": 648,
+          "y": 3577.375
+        }
+      ],
+      "description": "Personal page of Bekzat Amantay: Information Systems, courses, a project and contact.",
+      "lang": "en",
+      "mailto": "mailto:amantaybekzat07@gmail.com",
+      "overflow": false,
+      "plans": 3,
+      "subjects": 21,
+      "subtitle": "Ways to get in touch",
+      "title": "Bekzat Amantay — personal page",
+      "width": 1280
+    },
+    {
+      "artifacts": 3,
+      "cards": [
+        {
+          "border": "1px",
+          "width": 335,
+          "x": 20,
+          "y": 5555.1953125
+        },
+        {
+          "border": "1px",
+          "width": 335,
+          "x": 20,
+          "y": 5656.0546875
+        }
+      ],
+      "lang": "kk",
+      "overflow": false,
+      "plans": 3,
+      "subtitle": "Байланысу жолдары",
+      "width": 375
+    },
+    {
+      "artifacts": 3,
+      "cards": [
+        {
+          "border": "1px",
+          "width": 335,
+          "x": 20,
+          "y": 4731.78125
+        },
+        {
+          "border": "1px",
+          "width": 335,
+          "x": 20,
+          "y": 4832.640625
+        }
+      ],
+      "lang": "ru",
+      "overflow": false,
+      "plans": 3,
+      "subtitle": "Варианты связи",
+      "width": 375
+    },
+    {
+      "artifacts": 3,
+      "cards": [
+        {
+          "border": "1px",
+          "width": 335,
+          "x": 20,
+          "y": 4300.8828125
+        },
+        {
+          "border": "1px",
+          "width": 335,
+          "x": 20,
+          "y": 4401.7421875
+        }
+      ],
+      "lang": "en",
+      "overflow": false,
+      "plans": 3,
+      "subtitle": "Ways to get in touch",
+      "width": 375
+    }
+  ],
+  "search": [
+    {
+      "lang": "kk",
+      "found": "CSCI2104\nДеректер базасы",
+      "none": "Ештеңе табылмады. Басқа сұрау енгізіңіз.",
+      "resetStatus": "21 пән табылды",
+      "resetCount": 21
+    },
+    {
+      "lang": "ru",
+      "found": "CSCI2104\nБазы данных",
+      "none": "Ничего не найдено. Введите другой запрос.",
+      "resetStatus": "Найдено предметов: 21",
+      "resetCount": 21
+    },
+    {
+      "lang": "en",
+      "found": "CSCI2104\nDatabases",
+      "none": "Nothing found. Try a different query.",
+      "resetStatus": "21 subjects found",
+      "resetCount": 21
+    }
+  ],
+  "menu": {
+    "openLabel": "Закрыть меню",
+    "expanded": "true",
+    "afterLink": "false"
+  },
+  "persistence": {
+    "lang": "en",
+    "mailto": "mailto:amantaybekzat07@gmail.com",
+    "subjects": 21,
+    "subtitle": "Ways to get in touch",
+    "title": "Bekzat Amantay — personal page"
+  },
+  "console": []
+}

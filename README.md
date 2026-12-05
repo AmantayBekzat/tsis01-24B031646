@@ -1,80 +1,65 @@
-# TSIS #01 personal website
+# TSIS #01 personal portfolio
 
 ## Student and links
-Amantay Bekzat,24B031646. Group: Thu, 14 - 17.
+Amantay Bekzat, 24B031646. Group: Thu, 14 - 17.
 Website: https://bekzat-amantay.freedev.app/
-Bolt project: https://bolt.new/~/sb1-zt7dbhm2
 Repository: https://github.com/AmantayBekzat/tsis01-24B031646
+Bolt project: https://bolt.new/~/sb1-zt7dbhm2
+Release reference: v1.0. The full commit identifier is obtained from the final tag.
 
 ## Scope
 Original Kazakh/Russian/English portfolio for a third-year Information Systems
 student at KBTU learning machine learning. Eight sections present education,
 21 unique subject codes/names, a team Java OOP project, interests, future plans,
-GitHub/email contacts and privacy. No backend, accounts, analytics or contact form.
-The owner explicitly requested public amantaybekzat07@gmail.com on4 December2026;
-its mailto link opens a draft addressed to him and does not send a message.
+GitHub/email contacts and privacy. There are no user accounts, analytics,
+application backend or contact form. The owner approved public email publication
+on 4 December and confirmed the correct mail-client recipient on 5 December 2026.
+The mailto link opens a draft; the website does not send a message.
 
-## Run and repository map
-Serve src/ with `node tools/serve.mjs`, then open http://127.0.0.1:1891/.
+## Commands and conventions
+Run `node tools/serve.mjs`, then open http://127.0.0.1:1891/.
 Run `node tools/check.mjs` with Node24. No application packages are required.
-VM controller checks are not a browser. Upload only the six static files in src/
-to InfinityFree htdocs; no documentation, credentials or development tools.
+The controller suite uses an in-memory DOM contract, not a browser. Keep UTF-8,
+semantic HTML and plain CSS/JavaScript. Separate content/translations, presentation
+and behaviour. Preserve stable requirement IDs and course-template filenames.
+Upload only the six static files in src/ to InfinityFree htdocs. Do not upload
+Node tooling, documentation, credentials or private data.
 
-- src/: actual Bolt-generated public website files.
-- docs/: requirements, privacy, design, tests, review, deployment and reflection.
-- docs/diagrams/: editable Mermaid diagrams, sitemap and wireframes.
-- docs/evidence/: genuine prompts, outputs, frozen versions, observations and images.
-- ai/: exact real prompts and all available responses, with independent evaluations.
-- submission/: required report, source/demo links, evidence and PPTX working drafts.
-- submission.json: course-schema manifest; v1.0 is the intended tag, not yet created.
+## Acceptance and repository map
+Every AC in docs/requirements.csv maps to executed records in docs/tests.csv.
+All8 data-section blocks and kk/ru/en testids are present. Desktop/mobile UI checks
+cover current publishedVersion9, including contacts, language, search and menus.
 
-## Current status,4 December2026
-Requirements/design were recorded before generation. Eight real Bolt exchanges are
-saved: five completed replies and three interrupted continuation attempts. Preserve
-the distinction; no final reply or successful test log is invented. First generated
-and first usable outputs are frozen separately. No website code was authored outside Bolt.
+- src/: the six actual Bolt-generated files, matching the latest upload.
+- docs/: requirements, privacy, design, testing, review, launch and reflection.
+- docs/diagrams/: editable Mermaid diagrams, sitemap and planning wireframes.
+- docs/evidence/: genuine captures, outputs, provenance and frozen source versions.
+- ai/: nine exact requests and all available real Bolt responses with evaluation.
+- submission/: the five required submission artifacts.
+- submission.json: the unchanged course-schema manifest.
 
-Actual Version8 completes the richer biography, three Java/UML artifacts, three ML
-learning-plan rows, warm light design, desktop course grid and approved email.
-Independent checks pass43 pure,37 static,18 controller,21 resolver/contrast and159
-binding assertions. Real local1280px/375px checks cover all three languages, contacts,
-lists, search/menu and no overflow. The frozen Bolt additions test has7 pass/1 fixture
-failure, separately documented. The English brand accessible name remains Kazakh.
+## Verified development history
+Requirements and planning preceded code generation. The first output and the
+first usableVersion5 are frozen separately. The first43 helper checks missed a
+real controller failure; independent12-case tests reproduced it before repair.
+Later checks retain those assertions and add targeted integration regressions.
+Six Bolt exchanges completed and three earlier attempts ended at the free quota.
+Interrupted text is preserved honestly. No alternate agent, paid service or
+production website implementation outside Bolt was used.
 
-The six Version8 files were uploaded on4 December; the initial public browser shows
-new markup with old cached scripts/styles. Final hosted verification remains pending.
-The mailto recipient is verified; launching an external mail client was blocked by
-browser policy and is not claimed tested. No message was sent.
+On5 December all six actualVersion9 files were uploaded. Real public-browser checks
+cover kk/ru/en at 1280px/375px, 21 subjects, three project artifacts/plan rows,
+separate contact cells, search/reset, mobile-menu language changes and preference
+persistence. No document overflow or captured JavaScript errors occurred. Local
+checks pass 43 pure,37 static,18 controller,21 resolver/contrast and 159 bindings.
+The owner personally approved current translations/data in all 3 languages on 5Dec.
+A real friend test on 3Dec coveredVersion6's language/search/phone visibility/GitHub.
 
-The owner and a friend reviewed deployedVersion6 on3 December; the new copy/design
-needs affected review. No teacher checkpoints occurred according to the owner.
-No final release/tag/fullSHA or completed MS Forms submission is claimed. Local
-commits await push after an earlier permission request was declined. The owner will
-fill mandatory MS Forms personally. Current submission PDFs/PPTX remain working
-drafts and must be synchronized after the final website/feedback are verified.
-
-## Version9 contact correction,5 December2026
-The owner's actual reply confirms the new design appeared and the mail client
-opened with the correct recipient. The supplied screenshot still shows mixed
-old stylesheet/dictionary assets. Bolt Version9 therefore adds version queries
-to the local stylesheet/scripts, two bordered contact cells and a short subtitle:
-KK Байланысу жолдары / RU Варианты связи / EN Ways to get in touch.
-The English brand accessible name now follows the translated visible child;
-the hardcoded Kazakh aria-label is removed and the monogram remains decorative.
-
-All six actual export files are selected verbatim in src/. Independent checks
-pass43 pure,37 static,18 controller,21 resolver/contrast and159 bindings. Real
-local browser checks at1280px and375px in all3 languages confirm separate bordered
-cells (desktop side by side; phone stacked), exact subtitle/recipient,3 artifacts,
-3 plan rows and no document overflow. No console errors were captured. No new
-website code was authored outside Bolt. Exact evidence is in exchange-09.md,
-contact-cards-local-qa.json and the associated actual screenshots/logs.
-
-Publication is pending: fresh hosting SSO opens the InfinityFree login page.
-The last public upload isVersion8, with mixed cached assets still observed.
-The owner must sign in before Version9 upload and fresh hosted verification.
-The nine real Bolt exchanges now include six completed and three interrupted
-replies. Earlier interruption records remain unchanged. Final owner review of
-all changed translations, final package/tag/fullSHA and allowed GitHub push
-remain open. Previous owner/friend review coveredVersion6; only the email
-recipient/new-design observations were newly confirmed on5 December.
+## Limits and submission
+Compatibility evidence covers the ChatGPT in-app browser. No independent
+screen-reader result is claimed. The friend test's earlier version is identified.
+No teacher supervision checkpoints occurred according to the owner; records are
+truthfully marked not conducted. The public site contains no authentication, so
+no test login is required. Keep the final repository/tag public through the course.
+The owner submits the mandatory Microsoft Forms personally with submission.json
+and the final full40-character tag SHA; the assistant has submitted no form.

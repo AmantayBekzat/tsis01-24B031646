@@ -47,3 +47,5 @@ is planned. Any platform-level hosting behaviour must be distinguished from app 
 On5 December the owner confirmed that the mail link opened with his correct
 recipient. This verifies the reported client behavior; no email was sent by the
 assistant and no new personal data or contact form was introduced.
+
+Current owner review completed on 5 December 2026: the owner personally checked KK/RU/EN and confirmed correct data/translations. The exact response is preserved in docs/evidence/owner-final-review-2026-12-05.json.
